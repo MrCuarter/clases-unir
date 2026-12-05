@@ -75,6 +75,8 @@ ${CSS}</style>
     </ul>
   </section>` : ""}
 
+  ${clases.length ? "" : `<p class="bloque">Todavía no hay ninguna clase resumida. Aparecerán aquí después de cada clase en directo.</p>`}
+
   ${clases.map((c) => `<section class="bloque clase" id="clase-${c.fecha}" data-texto="${esc(`${c.titulo} ${c.tema || ""} ${c.presentacion ? `presentación diapositivas ${c.presentacion.titulo || ""}` : ""} ${(c.resumen || []).join(" ")}`.toLowerCase())}">
     <p class="fecha">${esc(fechaLarga(c.fecha))}${c.tema ? ` · ${esc(c.tema)}` : ""}</p>
     <h2>${esc(c.titulo)}</h2>

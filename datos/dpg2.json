@@ -1,0 +1,125 @@
+{
+  "clave": "dpg2",
+  "publicar": {
+    "url": "https://lafortaleza.mistercuarter.es/DPG2_PER14765/",
+    "carpeta": "../dpg/web-camino/DPG2_PER14765"
+  },
+  "sigla": "DPG2",
+  "nombre": "Diseño de Proyectos Gamificados II",
+  "master": "Máster Universitario en Gamificación Educativa (MUGE) · curso 2026-27",
+  "aviso": "Aquí tienes lo que vemos en cada clase en directo y los enlaces que comparto. Guarda esta página: se actualiza después de cada clase.",
+  "siempre": [
+    {
+      "titulo": "GamificaPro: gestiona tu proyecto gamificado",
+      "url": "https://gamificapro.mistercuarter.es/",
+      "tipo": "herramienta"
+    },
+    {
+      "titulo": "Catálogo de componentes de Genially hechos con AI Builder",
+      "url": "https://view.genially.com/6ad722d02a94d0efde27cd2a",
+      "tipo": "ejemplo"
+    },
+    {
+      "titulo": "Genially en 1 minuto: curso exprés para docentes",
+      "url": "https://www.youtube.com/playlist?list=PLe_d5WTp9C80",
+      "tipo": "tutorial"
+    },
+    {
+      "titulo": "Mi laboratorio: todas mis herramientas",
+      "url": "https://mistercuarter.es/laboratorio",
+      "tipo": "herramienta"
+    },
+    {
+      "titulo": "Mi perfil en la comunidad de Genially: plantillas y ejemplos",
+      "url": "https://view.genially.com/ws/mrcuarter",
+      "tipo": "perfil"
+    },
+    {
+      "titulo": "Curso gratuito de gamificación (Edpuzzle)",
+      "url": "https://learn.edpuzzle.com/es/gamificacion",
+      "tipo": "lectura"
+    }
+  ],
+  "clases": [
+    {
+      "fecha": "2026-11-18",
+      "titulo": "Serendipia (1): un proyecto gamificado de 5.º de primaria",
+      "tema": "Un proyecto de referencia",
+      "resumen": [
+        "Un proyecto real de 5.º de primaria, premiado en las Jornadas de la gamificación y el juego: la nave Endurance viaja durante todo el curso hasta el planeta Serendipia (matemáticas, inglés y naturales).",
+        "El arranque: un tráiler en vídeo y misiones para aprender las herramientas de clase. Cada capítulo de la historia llegaba por Classroom.",
+        "Puntos en ClassDojo, sin puntos negativos; dólares de clase que se cambian por puntos para fomentar el ahorro; y capítulos en vez de niveles, para bajar la competitividad.",
+        "La clave es el equilibrio: más ventajas para quien va detrás, límites para quien va delante y cartas que solo valen hasta (o desde) cierto capítulo.",
+        "Lo analógico también gamifica: 108 cartas por colores, aliados, mercado, cargos para todo el alumnado, juegos de mesa bajo llave, ruleta de clase y clasificación con velcro.",
+        "Los exámenes, con la narrativa por encima. Consejo: no temas invertir mucho tiempo al principio; si lo montas bien, lo recuperas con creces."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Serendipia: el proyecto de curso completo, en vídeo",
+          "url": "https://youtu.be/l-sQc1cs0gY",
+          "tipo": "video"
+        },
+        {
+          "titulo": "ClassDojo: puntos y comunicación con las familias",
+          "url": "https://www.classdojo.com/es-es/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Inkarnate: mapas de fantasía para tu narrativa",
+          "url": "https://inkarnate.com/",
+          "tipo": "herramienta"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-26",
+      "titulo": "Serendipia (2): gremios, árbol de habilidades y proyectos de referencia",
+      "tema": "Un proyecto de referencia",
+      "resumen": [
+        "Narrativa en todo: el mismo problema de fracciones cambia si es la nave la que recorre Serendipia. Y metas colectivas: con X cristales entre todos, la nave llega más lejos.",
+        "El modelo RAMP de Marczewski para dar un propósito. A mitad de curso los ánimos caen: guárdate ases en la manga.",
+        "El revulsivo: al llegar al nivel 14, cada estudiante elige gremio (soldados, científicos, mercaderes o médicos), cada uno con su árbol de habilidades al estilo de un juego de rol.",
+        "El misterio como motor: el árbol no se veía entero y quien llegaba primero a un nivel descubría la habilidad. No lo enseñes todo: oculta lo que más les gusta.",
+        "Herramientas: Genially (ya permite contraseñas) y Dungeon Alchemist para mapas, con figuras de Hero Forge.",
+        "Proyectos de otros docentes como inspiración: Alianza STEAM (infantil), Alicia y la clase maravillosa (3.º de primaria), matemagia (secundaria), uno de ortografía (4.º de primaria) y Lecturas por sonrisas."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Dungeon Alchemist: mapas para tu aventura",
+          "url": "https://www.dungeonalchemist.com/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Hero Forge: diseña las figuras de tus personajes",
+          "url": "https://www.heroforge.com/",
+          "tipo": "herramienta"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-30",
+      "titulo": "Diseñar y lanzar un proyecto gamificado",
+      "tema": "Diseño e implementación",
+      "resumen": [
+        "Canción de repaso: mira a tu alumnado, objetivos claros, la tecnología al servicio del objetivo, una historia (el viaje del héroe) y sorpresa.",
+        "Antes de lanzar, comprueba: objetivos SMART (específicos, medibles, asignables, realistas y temporales), coherencia narrativa, mecánicas equilibradas y las dinámicas que quieres provocar.",
+        "El orden de diseño que propongo, y que practicamos en una actividad en Genially: contexto, objetivo, dinámicas, narrativa, componentes y mecánicas, y misiones.",
+        "El primer día, solo el tráiler y una actividad sencilla. Reglas claras como suelo, feedback inmediato, recompensas guardadas como plan B y un plan B por si falla el wifi.",
+        "Empieza en pequeño (un trimestre, o incluso una o dos semanas), observa y ajusta en vivo: pistas si hay frustración, más reto si es fácil. Y pasa de la competición a la cooperación y las metas de grupo.",
+        "Para gestionarlo: GamificaPro (con su nueva pregunta abierta para que propongáis temas), Itakai o FantasyClass. Las métricas de Genially ayudan a seguir el progreso, aunque se duplican si se cambia de dispositivo."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Itakai: gestión de proyectos gamificados con IA",
+          "url": "https://itakai.es/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "FantasyClass: tutoriales",
+          "url": "https://docentesgamificando.com/tutoriales-de-fantasyclass/",
+          "tipo": "tutorial"
+        }
+      ]
+    }
+  ]
+}

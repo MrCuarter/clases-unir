@@ -1,6 +1,9 @@
 {
   "clave": "ccd",
-  "publicar": { "url": "https://stargate.mistercuarter.es/PER16450/", "carpeta": "../stargate/web-stargate/PER16450" },
+  "publicar": {
+    "url": "https://stargate.mistercuarter.es/PER16450/",
+    "carpeta": "../stargate/web-stargate/PER16450"
+  },
   "sigla": "CCD",
   "nombre": "Creación de Contenidos, Mobile Learning y Gamificación en el Aula",
   "master": "Máster en Tecnología Educativa y Competencias Digitales (MUTECD) · curso 2026-27",
@@ -24,10 +27,47 @@
   ],
   "clases": [
     {
+      "fecha": "2026-11-30",
+      "titulo": "Evaluar con rúbricas: coRubrics en Google Sheets",
+      "tema": "Tema 5",
+      "presentacion": {
+        "url": "https://stargate.mistercuarter.es/sesion.html?embed=1&diferido=1&per=per-16450&sem=9",
+        "titulo": "Semana 9 · Tema 5 · Umbral · Evaluación y ePortfolio"
+      },
+      "resumen": [
+        "Para aprobar hay que entregar las dos actividades: la imagen con IA y el paisaje de aprendizaje, cada una con su reflexión en el ePortfolio. El resto de STARGATE es voluntario.",
+        "El ticket de salida es 100 % anónimo: contestadlo también si veis la clase en diferido.",
+        "Una buena rúbrica tiene criterios, cuatro niveles (para evitar el punto medio), pesos y descriptores que dicen cómo mejorar, no solo «mal, regular, bien». Se adapta a la edad: con caritas o emojis en infantil.",
+        "coRubrics, una extensión gratuita de Google Sheets (menú Extensiones): plantilla, rúbrica generada con IA, alumnado importado de Classroom y un formulario que reúne autoevaluación, coevaluación y nota docente, con pesos que puedes cambiar.",
+        "Lo que saca coRubrics: dianas de evaluación, un correo a cada estudiante con su resultado y la publicación en Classroom.",
+        "Para las imágenes de la actividad: la IA y los avatares de Genially, Leonardo (unas 20 imágenes al día gratis) o Gemini. Ojo con los personajes con derechos."
+      ],
+      "enlaces": [
+        {
+          "titulo": "coRubrics: guía y descarga",
+          "url": "https://corubrics-es.tecnocentres.org/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Leonardo: imágenes con IA",
+          "url": "https://leonardo.ai/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Gemini",
+          "url": "https://gemini.google.com/",
+          "tipo": "herramienta"
+        }
+      ]
+    },
+    {
       "fecha": "2026-11-25",
       "titulo": "Paisajes de aprendizaje en Genially y Google Classroom",
       "tema": "Tema 4 (2.ª parte)",
-      "presentacion": { "url": "https://stargate.mistercuarter.es/sesion.html?embed=1&diferido=1&per=per-16450&sem=8", "titulo": "Semana 8 · Tema 4 (cont.) · Reliae · El entorno digital de aula" },
+      "presentacion": {
+        "url": "https://stargate.mistercuarter.es/sesion.html?embed=1&diferido=1&per=per-16450&sem=8",
+        "titulo": "Semana 8 · Tema 4 (cont.) · Reliae · El entorno digital de aula"
+      },
       "resumen": [
         "Repasamos la Actividad 2. La matriz de programación y el paisaje son dos entregables distintos: la matriz es de uso interno (vale en Word sin que cambie la nota) y el diseño del paisaje es lo que más pesa.",
         "La evaluación y la temporalización del paisaje son libres (rúbrica, resultados de las actividades o lista de cotejo; sesiones en clase o dos semanas en casa): lo importante es que sirva a tu contexto real. Índice siempre, salvo en documentos de una o dos páginas, y el PDF en español aunque el paisaje esté en otro idioma.",

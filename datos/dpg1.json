@@ -1,0 +1,44 @@
+{
+  "clave": "dpg1",
+  "publicar": {
+    "url": "https://lafortaleza.mistercuarter.es/DPG1_PER16292/",
+    "carpeta": "../dpg/web-camino/DPG1_PER16292"
+  },
+  "sigla": "DPG1",
+  "nombre": "Diseño de Proyectos Gamificados I",
+  "master": "Máster Universitario en Gamificación Educativa (MUGE) · curso 2026-27",
+  "aviso": "Aquí tienes lo que vemos en cada clase en directo y los enlaces que comparto. Guarda esta página: se actualiza después de cada clase.",
+  "siempre": [
+    {
+      "titulo": "GamificaPro: gestiona tu proyecto gamificado",
+      "url": "https://gamificapro.mistercuarter.es/",
+      "tipo": "herramienta"
+    },
+    {
+      "titulo": "Catálogo de componentes de Genially hechos con AI Builder",
+      "url": "https://view.genially.com/6ad722d02a94d0efde27cd2a",
+      "tipo": "ejemplo"
+    },
+    {
+      "titulo": "Genially en 1 minuto: curso exprés para docentes",
+      "url": "https://www.youtube.com/playlist?list=PLe_d5WTp9C80",
+      "tipo": "tutorial"
+    },
+    {
+      "titulo": "Mi laboratorio: todas mis herramientas",
+      "url": "https://mistercuarter.es/laboratorio",
+      "tipo": "herramienta"
+    },
+    {
+      "titulo": "Mi perfil en la comunidad de Genially: plantillas y ejemplos",
+      "url": "https://view.genially.com/ws/mrcuarter",
+      "tipo": "perfil"
+    },
+    {
+      "titulo": "Curso gratuito de gamificación (Edpuzzle)",
+      "url": "https://learn.edpuzzle.com/es/gamificacion",
+      "tipo": "lectura"
+    }
+  ],
+  "clases": []
+}
