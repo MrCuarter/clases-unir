@@ -1,0 +1,37 @@
+{
+  "clave": "ccd",
+  "sigla": "CCD",
+  "nombre": "Creación de Contenidos, Mobile Learning y Gamificación en el Aula",
+  "master": "Máster en Tecnología Educativa y Competencias Digitales (MUTECD) · curso 2026-27",
+  "aviso": "Aquí tienes lo que vemos en cada clase en directo y todos los enlaces que comparto. Guarda esta página: se actualiza después de cada clase.",
+  "siempre": [
+    { "titulo": "Plantilla de ePortfolio (Genially)", "url": "https://view.genially.com/695f825d05cc22f3f7fac45b/interactive-content-portfolio-mutecd", "tipo": "plantilla" },
+    { "titulo": "Plantilla de la matriz de programación", "url": "https://view.genially.com/6829b625ff56e91aba84861d/horizontal-infographic-review-corregida-matriz-de-programacion", "tipo": "plantilla" },
+    { "titulo": "Mi perfil en la comunidad de Genially: más plantillas y ejemplos", "url": "https://view.genially.com/ws/mrcuarter", "tipo": "perfil" }
+  ],
+  "clases": [
+    {
+      "fecha": "2026-11-25",
+      "titulo": "Paisajes de aprendizaje en Genially y Google Classroom",
+      "tema": "Tema 4 (2.ª parte)",
+      "resumen": [
+        "Repasamos la Actividad 2. La matriz de programación y el paisaje son dos entregables distintos: la matriz es de uso interno (vale en Word sin que cambie la nota) y el diseño del paisaje es lo que más pesa.",
+        "La evaluación y la temporalización del paisaje son libres (rúbrica, resultados de las actividades o lista de cotejo; sesiones en clase o dos semanas en casa): lo importante es que sirva a tu contexto real. Índice siempre, salvo en documentos de una o dos páginas, y el PDF en español aunque el paisaje esté en otro idioma.",
+        "En Genially, un paisaje no se navega en línea: ponlo en modo microsite y añade botones para volver. Ojo con los enlaces a «última página»: son páginas fijas y se descolocan si añades o quitas páginas.",
+        "Derechos de autor: pasé mi plantilla de Pokémon a «Domadores de criaturas» para no usar personajes con copyright. Usa material propio o con permiso.",
+        "Google Classroom: ajustes recomendados, banner animado en GIF hecho con Canva, tareas con una copia para cada estudiante y rúbricas con IA y Gems (muchas opciones solo existen en cuentas educativas).",
+        "STARGATE: se abre el Zoco (comprar, cambiar cromos, poner cosas a la venta). Si no ves tu nave, entra con la cuenta de Google con la que la creaste o pregúntale a Nebula."
+      ],
+      "enlaces": [
+        { "titulo": "Domadores de criaturas: plantilla de paisaje de aprendizaje", "url": "https://view.genially.com/6b06f624b4c8013f3d30395b", "tipo": "plantilla", "nota": "Reutilizable desde el menú de los tres puntos." },
+        { "titulo": "Plantilla de gamificación Pokémon", "url": "https://view.genially.com/620404fb2c3df50011604e26", "tipo": "plantilla", "nota": "Solo para tu aula: los personajes tienen derechos. Domadores es la versión sin ese problema." }
+      ],
+      "relacionados": [
+        { "titulo": "Matriz y paisaje de un supuesto práctico", "url": "https://view.genially.com/66f153d7a70fbb90bdfcfa7e", "tipo": "ejemplo" },
+        { "titulo": "El viaje del Endurance: la matriz (para el equipo docente)", "url": "https://view.genially.com/6098e3cec9b3ff0d04037757", "tipo": "ejemplo" },
+        { "titulo": "El viaje del Endurance: el paisaje (lo que ve el alumnado)", "url": "https://view.genially.com/6098e4ecf72e040d45edd509", "tipo": "ejemplo" }
+      ],
+      "relacionados_de": "Ejemplos de la presentación del Tema 3"
+    }
+  ]
+}
