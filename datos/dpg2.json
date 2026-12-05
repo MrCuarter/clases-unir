@@ -69,6 +69,33 @@
           "url": "https://inkarnate.com/",
           "tipo": "herramienta"
         }
+      ],
+      "presentacion": {
+        "url": "https://view.genially.com/6a0c866bf718547213e0a725",
+        "titulo": "Clase 15 · Tema 7a"
+      },
+      "relacionados_de": "También en la presentación",
+      "relacionados": [
+        {
+          "titulo": "Taller DPG2: Forge Quest, en vídeo",
+          "url": "https://youtu.be/MyrsYngNKuk",
+          "tipo": "video"
+        },
+        {
+          "titulo": "Quest Forge (beta): forja tu aventura en Genially",
+          "url": "https://view.genially.com/69ecd0f1b7c8870c6fc36c7a",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Escenario de aprendizaje hecho con AI Builder",
+          "url": "https://view.genially.com/6a095ee98e3fb163db44ed4a",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "El viaje del héroe: documento de trabajo",
+          "url": "https://docs.google.com/document/d/1RAT8Q-_iQkjZ40Ey_eNQw9K0ThnrFzeGtVfo3xFOZEg/view",
+          "tipo": "lectura"
+        }
       ]
     },
     {
@@ -81,7 +108,7 @@
         "El revulsivo: al llegar al nivel 14, cada estudiante elige gremio (soldados, científicos, mercaderes o médicos), cada uno con su árbol de habilidades al estilo de un juego de rol.",
         "El misterio como motor: el árbol no se veía entero y quien llegaba primero a un nivel descubría la habilidad. No lo enseñes todo: oculta lo que más les gusta.",
         "Herramientas: Genially (ya permite contraseñas) y Dungeon Alchemist para mapas, con figuras de Hero Forge.",
-        "Proyectos de otros docentes como inspiración: Alianza STEAM (infantil), Alicia y la clase maravillosa (3.º de primaria), matemagia (secundaria), uno de ortografía (4.º de primaria) y Lecturas por sonrisas."
+        "Proyectos de otros docentes como inspiración: Alianza STEAM (infantil), Alicia y la clase maravillosa (3.º de primaria), matemáticas con cómics (secundaria), Sherlock Ort (ortografía, 4.º de primaria), Alianza Tierra-Koi (ODS) y Lecturas por sonrisas. Todos están en abierto."
       ],
       "enlaces": [
         {
@@ -93,6 +120,73 @@
           "titulo": "Hero Forge: diseña las figuras de tus personajes",
           "url": "https://www.heroforge.com/",
           "tipo": "herramienta"
+        }
+      ],
+      "presentacion": {
+        "url": "https://view.genially.com/6a153cd29c7107e94364e1e1",
+        "titulo": "Clase 16 · Tema 7b"
+      },
+      "relacionados_de": "Proyectos de referencia de otros docentes",
+      "relacionados": [
+        {
+          "titulo": "Alianza STEAM (infantil): el proyecto",
+          "url": "https://view.genially.com/646117e5dfd47800116ee632",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Alianza STEAM: vídeo de presentación",
+          "url": "https://www.youtube.com/watch?v=aoB7PJJRMMk",
+          "tipo": "video"
+        },
+        {
+          "titulo": "Alicia y la clase maravillosa (3.º de primaria): organización",
+          "url": "https://view.genially.com/662449af292e8300147cafc1",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Alicia y la clase maravillosa: galería de un capítulo",
+          "url": "https://view.genially.com/6624f5359feaa000142ff2ea",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Matemáticas con cómics para secundaria (1)",
+          "url": "https://view.genially.com/66b0eef35d1833456e5bdaf0",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Matemáticas con cómics para secundaria (2)",
+          "url": "https://view.genially.com/66b0f109fba7065216ff1c95",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Las aventuras de Sherlock Ort (ortografía, 4.º de primaria)",
+          "url": "https://view.genially.com/5f858ec29d6d260d614c0872",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Sherlock Ort: cuaderno de evidencias",
+          "url": "https://view.genially.com/66914e47d83bed41fc3ad152",
+          "tipo": "plantilla"
+        },
+        {
+          "titulo": "Alianza Tierra-Koi (ODS): el libro",
+          "url": "https://view.genially.com/651bbb603626570011647790",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Alianza Tierra-Koi: fotos del proyecto",
+          "url": "https://view.genially.com/665da12bf9f0ba0014de0552",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Lecturas por sonrisas: la gamificación",
+          "url": "https://view.genially.com/6666306e13ffae00141e6e66",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Lecturas por sonrisas: evidencias",
+          "url": "https://view.genially.com/666412b9fa8711001555e3fe",
+          "tipo": "ejemplo"
         }
       ]
     },
@@ -115,11 +209,20 @@
           "tipo": "herramienta"
         },
         {
+          "titulo": "FantasyClass: la plataforma",
+          "url": "https://fantasyclass.app/",
+          "tipo": "herramienta"
+        },
+        {
           "titulo": "FantasyClass: tutoriales",
           "url": "https://docentesgamificando.com/tutoriales-de-fantasyclass/",
           "tipo": "tutorial"
         }
-      ]
+      ],
+      "presentacion": {
+        "url": "https://view.genially.com/6a1ea9caf043154c8ec3547c",
+        "titulo": "Clase 17 · Tema 8a"
+      }
     }
   ]
 }

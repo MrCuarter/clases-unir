@@ -40,5 +40,35 @@
       "tipo": "lectura"
     }
   ],
-  "clases": []
+  "clases": [
+    {
+      "fecha": "2026-11-30",
+      "titulo": "Tema 5 (parte 1)",
+      "tema": "Tema 5",
+      "presentacion": {
+        "url": "https://view.genially.com/690c46b93229ffc1950e3a4d",
+        "titulo": "DPG1 · Tema 5"
+      },
+      "resumen": [
+        "La grabación de esta clase falló por un problema de sonido. Aquí tienes la presentación de la sesión y los vídeos que había preparados."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Daily Routine gamificada, en vídeo",
+          "url": "https://youtu.be/4DaDh4tyeSA",
+          "tipo": "video"
+        },
+        {
+          "titulo": "Cargos de la Daily Routine (plantilla en Genially)",
+          "url": "https://view.genially.com/5f12e1a72ea86c0d845ad53b",
+          "tipo": "plantilla"
+        },
+        {
+          "titulo": "Operación Everest, en vídeo",
+          "url": "https://youtu.be/XX_LfJDiIoo",
+          "tipo": "video"
+        }
+      ]
+    }
+  ]
 }
