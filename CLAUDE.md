@@ -15,7 +15,9 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
 1. Editar `datos/<asignatura>.json` (una entrada en `clases` por clase: `fecha`, `titulo`, `tema`, `resumen`, `enlaces`, `relacionados`).
 2. `node generar.mjs` → `public/<asignatura>/index.html`.
 3. Ver en local: servidor `clases-unir` (puerto **8827**, `launch.json` de `~/Trabajo/UNIR/DPG/.claude`).
-4. Publicar: **pendiente de decidir dónde** (5-dic).
+4. Publicar: commit y `push` a `main`. GitHub Actions (`.github/workflows/pages.yml`) genera y publica en GitHub Pages en ~1 min.
+   Web: https://mrcuarter.github.io/clases-unir/ · CCD: https://mrcuarter.github.io/clases-unir/ccd/ (repositorio público MrCuarter/clases-unir).
+   Después, comprobar que la web publicada sirve la sección nueva.
 
 ## Comprobado (5-dic)
 - CCD con la clase del 25-nov: sin desbordes ni zonas de pulsar de menos de 40 px en 320×640, 360×740, 375×667, 390×844, 412×915,
