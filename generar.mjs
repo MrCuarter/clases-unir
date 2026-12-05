@@ -10,7 +10,7 @@ const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "
 const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 const fechaLarga = (iso) => { const d = new Date(iso + "T12:00:00"); return `${DIAS[d.getDay()]} ${d.getDate()} de ${MESES[d.getMonth()]}`; };
 const fechaCorta = (iso) => { const d = new Date(iso + "T12:00:00"); return `${d.getDate()} ${MESES[d.getMonth()].slice(0, 3)}`; };
-const TIPOS = { plantilla: "Plantilla", ejemplo: "Ejemplo", herramienta: "Herramienta", lectura: "Lectura", video: "Vídeo", actividad: "Actividad", perfil: "Perfil", enlace: "Enlace" };
+const TIPOS = { plantilla: "Plantilla", ejemplo: "Ejemplo", herramienta: "Herramienta", lectura: "Lectura", tutorial: "Tutorial", video: "Vídeo", actividad: "Actividad", perfil: "Perfil", enlace: "Enlace" };
 const dominio = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
 function validar(a) {
