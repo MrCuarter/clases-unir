@@ -14,7 +14,7 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
 ## Cómo se actualiza
 1. Editar `datos/<asignatura>.json` (una entrada en `clases` por clase: `fecha`, `titulo`, `tema`, `resumen`, `enlaces`, `relacionados`).
 2. `node generar.mjs` → `public/<asignatura>/index.html`.
-3. Ver en local: servidor `clases-unir` (puerto **8827**, `/Users/nor/Trabajo/UNIR/DPG/.claude/launch.json`).
+3. Ver en local: servidor `clases-unir` (puerto **8827**, `launch.json` de `~/Trabajo/UNIR/DPG/.claude`).
 4. Publicar: **pendiente de decidir dónde** (5-dic).
 
 ## Comprobado (5-dic)
