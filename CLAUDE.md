@@ -23,6 +23,14 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
    (`node pruebas/run.js`). Ese repo es de STARGATE y lo tocan otras sesiones: solo `git add PER16450`.
    Este repo (MrCuarter/clases-unir, GitHub Pages) se sigue publicando con push a `main`: para CCD solo deja una redirección
    (https://mrcuarter.github.io/clases-unir/ccd/ → la de STARGATE). Una asignatura sin `publicar` se publica aquí.
+   **DPG1 y DPG2 viven en La Fortaleza** (5-dic): `../dpg/web-camino/DPG1_PER16292/` y `DPG2_PER14765/` →
+   https://lafortaleza.mistercuarter.es/DPG1_PER16292/ y …/DPG2_PER14765/. Ese repo es de DPG y lo comparten Norberto y Alfons:
+   `python3 turno.py ver` antes de tocar; commit solo de esas carpetas; publica Norberto (o su guardia) con `_publicar_git.py`,
+   que las incluye desde el 5-dic. Sus pruebas: `node pruebas/prueba_puras.cjs` y `python3 pruebas/prueba_publicar.py`.
+   **Presentación de cada clase** (`presentacion`): CCD → la sesión pública de STARGATE (`sesion.html?embed=1&diferido=1&per=…&sem=N`);
+   DPG → el genially de la clase en `https://view.genially.com/<id>` (espacio «6 Diseño II» o «4 Diseño I» del equipo MUGE).
+   Los enlaces que van dentro de un genially se sacan de `https://view.genially.com/api/view/<id>` (público; `curl -L`):
+   fuera los de edición, los formularios de la clase (ticket de salida), los embebidos de GamificaPro y cualquiera con `token=`.
    ⚠️ El disco del Mac no distingue mayúsculas: no crear un alias `per16450` (pisaría `PER16450`).
    Después, comprobar que la web publicada sirve la sección nueva.
 
