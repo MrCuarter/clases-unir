@@ -32,6 +32,11 @@ h1 { font-size: clamp(26px, 7vw, 34px); line-height: 1.15; margin: 0 0 8px; }
 .bloque h3 { font-size: 15px; text-transform: uppercase; letter-spacing: .05em; color: var(--suave); margin: 18px 0 8px; }
 .fecha { margin: 0 0 4px; color: var(--acento); font-weight: 600; font-size: 15px; }
 .fecha::first-letter { text-transform: uppercase; }
+.presentacion { display: grid; gap: 2px; margin: 4px 0 12px; padding: 12px 14px; min-height: 48px; border-radius: 12px;
+  background: var(--acento); color: #fff; text-decoration: none; }
+.presentacion .tipo, .presentacion .dominio { color: rgba(255,255,255,.88); }
+.presentacion:hover, .presentacion:focus-visible { outline: 2px solid var(--texto); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) { .presentacion { color: #0b1a20; } .presentacion .tipo, .presentacion .dominio { color: rgba(11,26,32,.8); } }
 .copiar { min-height: 40px; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--borde); background: transparent; color: var(--suave);
   font: inherit; font-size: 14px; cursor: pointer; }
 .resumen { margin: 0; padding-left: 20px; }

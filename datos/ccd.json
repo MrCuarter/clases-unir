@@ -1,5 +1,6 @@
 {
   "clave": "ccd",
+  "publicar": { "url": "https://stargate.mistercuarter.es/PER16450/", "carpeta": "../stargate/web-stargate/PER16450" },
   "sigla": "CCD",
   "nombre": "Creación de Contenidos, Mobile Learning y Gamificación en el Aula",
   "master": "Máster en Tecnología Educativa y Competencias Digitales (MUTECD) · curso 2026-27",
@@ -26,6 +27,7 @@
       "fecha": "2026-11-25",
       "titulo": "Paisajes de aprendizaje en Genially y Google Classroom",
       "tema": "Tema 4 (2.ª parte)",
+      "presentacion": { "url": "https://stargate.mistercuarter.es/sesion.html?embed=1&diferido=1&per=per-16450&sem=8", "titulo": "Semana 8 · Tema 4 (cont.) · Reliae · El entorno digital de aula" },
       "resumen": [
         "Repasamos la Actividad 2. La matriz de programación y el paisaje son dos entregables distintos: la matriz es de uso interno (vale en Word sin que cambie la nota) y el diseño del paisaje es lo que más pesa.",
         "La evaluación y la temporalización del paisaje son libres (rúbrica, resultados de las actividades o lista de cotejo; sesiones en clase o dos semanas en casa): lo importante es que sirva a tu contexto real. Índice siempre, salvo en documentos de una o dos páginas, y el PDF en español aunque el paisaje esté en otro idioma.",

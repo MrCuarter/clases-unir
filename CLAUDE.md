@@ -5,6 +5,8 @@ La lee el alumnado: se difunde una vez (mensaje fijo en el foro y QR en la últi
 anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
 
 ## Reglas
+- **Las clases son por Zoom** y Norberto **no puede añadir recursos en Moodle**: la página se difunde con un anuncio o mensaje fijo en el foro, nunca como recurso del aula.
+- Cada clase enlaza su **presentación pública de STARGATE** (`presentacion` en el JSON): `https://stargate.mistercuarter.es/sesion.html?embed=1&diferido=1&per=<per>&sem=<N>` (semanas de CCD desde el 5-oct; tabla en `~/Claude/vibewebs/stargate/mando/BIBLIA_STARGATE.md`).
 - 🔴 **Solo lo que se comparte con el alumnado**: nada de nombres, voces, transcripciones, notas ni datos de nadie. Las grabaciones
   y transcripciones viven en `~/Claude/reuniones` y no salen de allí (su `CLAUDE.md`).
 - Solo enlaces públicos de ver (`generar.mjs` rechaza enlaces de edición y los que no son https). Personajes con derechos, con nota.
@@ -15,8 +17,13 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
 1. Editar `datos/<asignatura>.json` (una entrada en `clases` por clase: `fecha`, `titulo`, `tema`, `resumen`, `enlaces`, `relacionados`).
 2. `node generar.mjs` → `public/<asignatura>/index.html`.
 3. Ver en local: servidor `clases-unir` (puerto **8827**, `launch.json` de `~/Trabajo/UNIR/DPG/.claude`).
-4. Publicar: commit y `push` a `main`. GitHub Actions (`.github/workflows/pages.yml`) genera y publica en GitHub Pages en ~1 min.
-   Web: https://mrcuarter.github.io/clases-unir/ · CCD: https://mrcuarter.github.io/clases-unir/ccd/ (repositorio público MrCuarter/clases-unir).
+4. Publicar. **CCD vive en STARGATE** (5-dic, Norberto: «todo quedaría en casa»): `publicar` en `datos/ccd.json` hace que
+   `generar.mjs` escriba la página en `../stargate/web-stargate/PER16450/index.html` → https://stargate.mistercuarter.es/PER16450/.
+   Se publica con commit y push de `web-stargate` (Hostinger despliega solo); antes, `git fetch`/`pull` y sus baterías
+   (`node pruebas/run.js`). Ese repo es de STARGATE y lo tocan otras sesiones: solo `git add PER16450`.
+   Este repo (MrCuarter/clases-unir, GitHub Pages) se sigue publicando con push a `main`: para CCD solo deja una redirección
+   (https://mrcuarter.github.io/clases-unir/ccd/ → la de STARGATE). Una asignatura sin `publicar` se publica aquí.
+   ⚠️ El disco del Mac no distingue mayúsculas: no crear un alias `per16450` (pisaría `PER16450`).
    Después, comprobar que la web publicada sirve la sección nueva.
 
 ## Comprobado (5-dic)

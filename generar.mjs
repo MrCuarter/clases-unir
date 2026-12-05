@@ -11,12 +11,14 @@ const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "
 const fechaLarga = (iso) => { const d = new Date(iso + "T12:00:00"); return `${DIAS[d.getDay()]} ${d.getDate()} de ${MESES[d.getMonth()]}`; };
 const fechaCorta = (iso) => { const d = new Date(iso + "T12:00:00"); return `${d.getDate()} ${MESES[d.getMonth()].slice(0, 3)}`; };
 const TIPOS = { plantilla: "Plantilla", ejemplo: "Ejemplo", herramienta: "Herramienta", lectura: "Lectura", tutorial: "Tutorial", video: "Vídeo", actividad: "Actividad", perfil: "Perfil", enlace: "Enlace" };
+const CSS = fs.readFileSync(path.join(RAIZ, "public", "estilo.css"), "utf8");
 const dominio = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
 function validar(a) {
   const err = [];
   for (const c of a.clases || []) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(c.fecha || "")) err.push(`fecha mal escrita: ${c.fecha}`);
+    if (c.presentacion && !/^https:\/\/stargate\.mistercuarter\.es\/sesion\.html\?/.test(c.presentacion.url || "")) err.push(`${c.fecha}: presentación que no es de STARGATE: ${c.presentacion.url}`);
     for (const e of [...(c.enlaces || []), ...(c.relacionados || [])]) {
       if (!/^https:\/\//.test(e.url || "")) err.push(`${c.fecha}: enlace no https: ${e.url}`);
       if (/\/edit|\/editor\/|app\.genially\.com/.test(e.url)) err.push(`${c.fecha}: enlace de edición: ${e.url}`);
@@ -38,7 +40,7 @@ function pagina(a) {
   const clases = [...(a.clases || [])].sort((x, y) => y.fecha.localeCompare(x.fecha));
   const hoy = new Date();
   const actualizada = `${hoy.getDate()} de ${MESES[hoy.getMonth()]} de ${hoy.getFullYear()}`;
-  const nEnlaces = clases.reduce((n, c) => n + (c.enlaces || []).length + (c.relacionados || []).length, 0);
+  const nEnlaces = clases.reduce((n, c) => n + (c.presentacion ? 1 : 0) + (c.enlaces || []).length + (c.relacionados || []).length, 0);
   return `<!doctype html>
 <html lang="es">
 <head>
@@ -46,7 +48,8 @@ function pagina(a) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>${esc(a.sigla)} · Resúmenes y enlaces de clase</title>
-<link rel="stylesheet" href="../estilo.css">
+<style>
+${CSS}</style>
 </head>
 <body>
 <header class="cab">
@@ -72,9 +75,14 @@ function pagina(a) {
     </ul>
   </section>` : ""}
 
-  ${clases.map((c) => `<section class="bloque clase" id="clase-${c.fecha}" data-texto="${esc(`${c.titulo} ${c.tema || ""} ${(c.resumen || []).join(" ")}`.toLowerCase())}">
+  ${clases.map((c) => `<section class="bloque clase" id="clase-${c.fecha}" data-texto="${esc(`${c.titulo} ${c.tema || ""} ${c.presentacion ? `presentación diapositivas ${c.presentacion.titulo || ""}` : ""} ${(c.resumen || []).join(" ")}`.toLowerCase())}">
     <p class="fecha">${esc(fechaLarga(c.fecha))}${c.tema ? ` · ${esc(c.tema)}` : ""}</p>
     <h2>${esc(c.titulo)}</h2>
+    ${c.presentacion ? `<a class="presentacion" href="${esc(c.presentacion.url)}" target="_blank" rel="noopener">
+      <span class="tipo">Presentación de la sesión</span>
+      <span class="titulo">${esc(c.presentacion.titulo || "Ver las diapositivas de esta clase")}</span>
+      <span class="dominio">Sin cuenta · stargate.mistercuarter.es ↗</span>
+    </a>` : ""}
     <button class="copiar" type="button" data-ancla="clase-${c.fecha}">Copiar enlace a esta clase</button>
     ${(c.resumen || []).length ? `<h3>Lo que vimos</h3>
     <ul class="resumen">
@@ -121,18 +129,45 @@ document.querySelectorAll(".copiar").forEach((b) => b.addEventListener("click", 
 `;
 }
 
+function redireccion(url, sigla) {
+  return `<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>${esc(sigla)} · Resúmenes de clase</title>
+<link rel="canonical" href="${esc(url)}"><meta http-equiv="refresh" content="0; url=${esc(url)}">
+<script>location.replace(${JSON.stringify(url)} + location.hash);</script></head>
+<body><p>La página se ha mudado a <a href="${esc(url)}">${esc(url)}</a>.</p></body></html>
+`;
+}
+
 const asignaturas = fs.readdirSync(path.join(RAIZ, "datos")).filter((f) => f.endsWith(".json"))
   .map((f) => JSON.parse(fs.readFileSync(path.join(RAIZ, "datos", f), "utf8")));
 for (const a of asignaturas) {
   validar(a);
   fs.mkdirSync(path.join(RAIZ, "public", a.clave), { recursive: true });
-  fs.writeFileSync(path.join(RAIZ, "public", a.clave, "index.html"), pagina(a));
-  console.log(`public/${a.clave}/index.html · ${a.clases.length} clases`);
+  if (a.publicar) {
+    // La página vive en otra web (CCD → stargate.mistercuarter.es/PER16450/). Aquí, en GitHub Pages, solo queda una redirección.
+    fs.writeFileSync(path.join(RAIZ, "public", a.clave, "index.html"), redireccion(a.publicar.url, a.sigla));
+    const destino = path.resolve(RAIZ, a.publicar.carpeta);
+    if (fs.existsSync(path.dirname(destino))) { // en el Mac sí; en GitHub Actions no está la otra web
+      fs.mkdirSync(destino, { recursive: true });
+      fs.writeFileSync(path.join(destino, "index.html"), pagina(a));
+      console.log(`${destino}/index.html · ${a.clases.length} clases`);
+      if (a.publicar.alias) {
+        const alias = path.resolve(RAIZ, a.publicar.alias);
+        fs.mkdirSync(alias, { recursive: true });
+        fs.writeFileSync(path.join(alias, "index.html"), redireccion(a.publicar.url, a.sigla));
+      }
+    }
+    console.log(`public/${a.clave}/index.html → ${a.publicar.url}`);
+  } else {
+    fs.writeFileSync(path.join(RAIZ, "public", a.clave, "index.html"), pagina(a));
+    console.log(`public/${a.clave}/index.html · ${a.clases.length} clases`);
+  }
 }
 fs.writeFileSync(path.join(RAIZ, "public", "index.html"), `<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><title>Resúmenes de clase</title><link rel="stylesheet" href="estilo.css"></head>
 <body><header class="cab"><h1>Resúmenes y enlaces de clase</h1></header><main><ul class="enlaces">
-${asignaturas.map((a) => `<li class="enlace"><a href="${a.clave}/"><span class="tipo">${esc(a.sigla)}</span><span class="titulo">${esc(a.nombre)}</span></a></li>`).join("\n")}
+${asignaturas.map((a) => `<li class="enlace"><a href="${esc(a.publicar?.url || `${a.clave}/`)}"><span class="tipo">${esc(a.sigla)}</span><span class="titulo">${esc(a.nombre)}</span></a></li>`).join("\n")}
 </ul></main></body></html>
 `);
