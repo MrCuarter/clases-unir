@@ -60,6 +60,21 @@
           "tipo": "video"
         },
         {
+          "titulo": "Serendipia: la presentación del proyecto, con su narrativa",
+          "url": "https://youtu.be/cdKUfnNAZjs",
+          "tipo": "video"
+        },
+        {
+          "titulo": "Serendipia: las 108 cartas",
+          "url": "https://view.genially.com/5c0810df9eec65254cdd98d7",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Una clase con vida: un ejemplo de gamificación con estudiantes",
+          "url": "https://youtu.be/yXTm-UT8jxk",
+          "tipo": "video"
+        },
+        {
           "titulo": "ClassDojo: puntos y comunicación con las familias",
           "url": "https://www.classdojo.com/es-es/",
           "tipo": "herramienta"
@@ -203,6 +218,11 @@
         "Para gestionarlo: GamificaPro (con su nueva pregunta abierta para que propongáis temas), Itakai o FantasyClass. Las métricas de Genially ayudan a seguir el progreso, aunque se duplican si se cambia de dispositivo."
       ],
       "enlaces": [
+        {
+          "titulo": "«Antes de zarpar»: la canción de repaso",
+          "url": "https://suno.com/song/6dbae087-bb2b-4f3e-b805-494fed5ccb2e",
+          "tipo": "cancion"
+        },
         {
           "titulo": "Itakai: gestión de proyectos gamificados con IA",
           "url": "https://itakai.es/",

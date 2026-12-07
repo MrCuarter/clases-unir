@@ -57,6 +57,16 @@
           "titulo": "Gemini",
           "url": "https://gemini.google.com/",
           "tipo": "herramienta"
+        },
+        {
+          "titulo": "Banco de personajes para tus geniallys",
+          "url": "https://view.genially.com/63f37fb03895e8001104b9ba",
+          "tipo": "plantilla"
+        },
+        {
+          "titulo": "Banco de imágenes y elementos para crear en Genially",
+          "url": "https://view.genially.com/622af1f0d300dc00123a1da5",
+          "tipo": "plantilla"
         }
       ]
     },
