@@ -124,6 +124,66 @@
         }
       ],
       "relacionados_de": "Ejemplos de la presentación del Tema 3"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titulo": "Juegos en el aula: de la mesa a Gimkit, Blooket, Flippity y Neural Quiz",
+      "tema": "Tema 6",
+      "presentacion": {
+        "url": "https://stargate.mistercuarter.es/sesion.html?embed=1&diferido=1&per=per-16450&sem=10",
+        "titulo": "Semana 10 · Tema 6 · Ludo · Aprendizaje Basado en el Juego"
+      },
+      "resumen": [
+        "Del juego de mesa al aula: cómo adaptar juegos que ya conocemos (cambiando una regla, una carta o una casilla) para que enseñen un contenido concreto.",
+        "Jugamos en directo a Gimkit y a Blooket. Los códigos de partida caducan, así que aquí solo van las webs: crea tu propia partida cuando la necesites.",
+        "Flippity convierte una hoja de cálculo de Google en un juego (Jeopardy, tarjetas, ruleta…). Tienes el tutorial en vídeo para empezar.",
+        "Neural Quiz genera un cuestionario con IA y lo exporta a varias plataformas (Blooket, Gimkit y otras), o lo convierte en un juego. Tiene una capa gratuita de IA limitada y permite usar tu propia clave de API.",
+        "Libros para seguir leyendo: «Play Like a Pirate», de Quinn Rollins, y «Explore Like a Pirate», de Michael Matera.",
+        "Reto de STARGATE de Ludo: el reto principal es un juego digital creado por ti, entero; el reto relámpago es encontrar un juego que ya exista. Vale el mismo enlace en los dos.",
+        "¿Sin créditos de IA en Genially? Busca en el correo de Comunidad UNIR la invitación al equipo MUTECD y acéptala; entra con el inicio de sesión SSO de la UNIR; si no aparece, escribe a tu mentora (la gestión puede tardar 3-4 días). Los geniallys se pueden mover entre tu espacio y el del equipo sin que cambie su enlace."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Flippity: juegos y tarjetas a partir de una hoja de cálculo",
+          "url": "https://www.flippity.net/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "¿Qué es Flippity? Primeros pasos",
+          "url": "https://www.youtube.com/watch?v=k2-FRQMXkJY",
+          "tipo": "tutorial",
+          "nota": "El tutorial en vídeo que prometí en clase."
+        },
+        {
+          "titulo": "Neural Quiz: cuestionarios con IA y exportación a otras plataformas",
+          "url": "https://neuralquiz.mistercuarter.es/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Gimkit",
+          "url": "https://www.gimkit.com/",
+          "tipo": "herramienta",
+          "nota": "Crea tu propia partida: los códigos de la clase ya han caducado."
+        },
+        {
+          "titulo": "Blooket",
+          "url": "https://www.blooket.com/",
+          "tipo": "herramienta",
+          "nota": "Crea tu propia partida: la de la clase ya se cerró."
+        },
+        {
+          "titulo": "Diciembre en juego: calendario de juegos",
+          "url": "https://view.genially.com/6b06cb8f393f590a17da7ad2",
+          "tipo": "actividad",
+          "nota": "Un juego nuevo cada día del 1 al 31 de diciembre. Juégalo, hazlo tuyo y compártelo."
+        },
+        {
+          "titulo": "@mrcuarter en Instagram",
+          "url": "https://www.instagram.com/mrcuarter/",
+          "tipo": "perfil",
+          "nota": "Donde publico cada día el juego del calendario."
+        }
+      ]
     }
   ]
 }
