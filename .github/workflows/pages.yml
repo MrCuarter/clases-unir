@@ -1,4 +1,7 @@
 # Publica public/ en GitHub Pages con cada push a main (5-dic-2026).
+# 9-dic-2026: acciones al día (deploy-pages v5, upload-pages-artifact v5…). Con deploy-pages v4 y
+# upload-pages-artifact v3 la subida salía bien pero la publicación no encontraba el paquete («No artifacts
+# named github-pages»): fallaron las publicaciones del 7 y el 9-dic.
 name: Publicar en GitHub Pages
 on:
   push:
@@ -18,14 +21,14 @@ jobs:
       name: github-pages
       url: ${{ steps.despliegue.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 24
       - run: node generar.mjs
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: public
       - id: despliegue
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
