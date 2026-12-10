@@ -1,0 +1,142 @@
+{
+  "clave": "tic2",
+  "sigla": "TIC II",
+  "nombre": "Tecnologías de la Información y la Comunicación Aplicadas a la Educación II",
+  "master": "Grado en Maestro en Educación Infantil · curso 2026-27",
+  "aviso": "Aquí tienes lo que vemos en cada clase en directo y los enlaces que comparto, clasificados. Las presentaciones van en enlace (no en PDF) para que funcionen los clics y los ejemplos. Guarda esta página: se actualiza después de cada clase.",
+  "siempre": [
+    {
+      "titulo": "Actividad 2 · Crea tu gamificación: la explicación paso a paso",
+      "url": "https://view.genially.com/6b17b07453d7027baa186b8c",
+      "tipo": "actividad",
+      "nota": "Entrega: 14 de enero de 2027, a las 23:59. Pasa el ratón (o toca) por cada apartado para ver los ejemplos."
+    },
+    {
+      "titulo": "Enunciado de la Actividad 2",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vT2Odqi34PSTAQ0SFzw0yDMPret7vq0sDIjRfXmkUyCR3cyU-N2ZNgTg8HzCAJ8Sw/pub",
+      "tipo": "lectura",
+      "nota": "Lo que manda es el enunciado: revisa los 6 criterios punto por punto antes de entregar."
+    },
+    {
+      "titulo": "Ejemplo resuelto: «El bosque que perdió sus colores» (PDF)",
+      "url": "https://mrcuarter.github.io/clases-unir/tic2/ejemplo-resuelto-actividad-2.pdf",
+      "tipo": "ejemplo",
+      "nota": "Una gamificación completa para 5 años, con la plantilla de la UNIR y en 4 páginas. Es un modelo: la tuya tiene que ser tuya."
+    },
+    {
+      "titulo": "@mrcuarter en Instagram: un juego nuevo cada día",
+      "url": "https://www.instagram.com/mrcuarter/",
+      "tipo": "perfil",
+      "nota": "Cada día de diciembre comparto un juego hecho con Genially. Te puede dar ideas para la actividad digital de tu gamificación."
+    },
+    {
+      "titulo": "Diciembre en juego: el calendario con todos los juegos",
+      "url": "https://view.genially.com/6b06cb8f393f590a17da7ad2",
+      "tipo": "ejemplo",
+      "nota": "Un juego por día del 1 al 31 de diciembre. Juégalo, cópialo y adáptalo a tu clase."
+    }
+  ],
+  "clases": [
+    {
+      "fecha": "2026-12-09",
+      "titulo": "Gamificación (Tema 6) y la Actividad 2, paso a paso",
+      "tema": "Tema 6",
+      "presentacion": {
+        "url": "https://view.genially.com/6b17b073f5b7161bbe4020b6",
+        "titulo": "Tema 6 · Gamificación, motivación y narrativa"
+      },
+      "resumen": [
+        "Gamificar no es jugar a un juego: es crear un entorno lúdico, con una historia que continúa, que envuelve las tareas de siempre. Jugar a la oca para contar del 1 al 6 es aprendizaje basado en el juego (ABJ); si la oca forma parte de una historia que avanza semana a semana, es gamificación.",
+        "Dar solo puntos (gomets, ClassDojo…) no es gamificar, y empuja a competir, algo poco deseable en Infantil.",
+        "Componentes, mecánicas y dinámicas. Componentes: las piezas (insignias, avatar, narrativa, retos, mapa, puntos). Mecánicas: las reglas, lo que dice cómo se consiguen y se usan las piezas (truco: llevan un verbo, como «conseguir» o «desbloquear»). Dinámicas: lo que queremos que sientan y hagan; el docente no las elige, solo las favorece.",
+        "Truco para clasificar: si una palabra suelta es ambigua, conviértela en frase. «Insignia» es un componente; «si completáis la misión, ganáis la insignia» es una mecánica; «me esfuerzo para conseguirla» es una dinámica.",
+        "Un escape room o un breakout son gamificación solo si forman parte de una narrativa continua; sueltos, son ABJ.",
+        "Ejemplo real: el arranque de Serendipia, un proyecto gamificado de 5.º de primaria. Con IA, hoy un tráiler así se hace en minutos.",
+        "La Actividad 2, apartado por apartado: contextualización, narrativa digital, dinámicas, mecánicas y componentes, actividad digital e insignia. Máximo 4 páginas con la plantilla de la UNIR; las capturas pueden ir en un anexo.",
+        "La narrativa tiene que ser digital: un vídeo, un audio, una presentación, un cómic o un póster que se abra con un clic. Si solo la escribes en el documento, no cuenta como digital.",
+        "Mejor un personaje inventado (con IA está chupado) que uno con derechos de autor, como la Patrulla Canina. Y si usas IA, dilo: no es trampa.",
+        "Consejo: piensa primero la dinámica que quieres despertar y después los componentes (tres como mucho). Funcionan muy bien las metas colectivas: el grupo avanza unido y no hay rankings.",
+        "Errores que más restan: hacer solo listas, no conectar con el currículo, enlaces privados (compruébalos en una ventana de incógnito), una insignia suelta que no tiene que ver con la historia y citar sin referencia (con dos referencias en APA basta).",
+        "La próxima clase: cómo crear la actividad digital y la insignia, con muchos ejemplos; terminamos gamificación y vemos el ABJ manual y digital."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Actividad 2 · Crea tu gamificación (presentación)",
+          "url": "https://view.genially.com/6b17b07453d7027baa186b8c",
+          "tipo": "actividad",
+          "nota": "Con el ejemplo de Lumo, el duende del bosque, los errores más comunes y cómo se corrige."
+        },
+        {
+          "titulo": "Serendipia · El despertar: tráiler de un proyecto gamificado",
+          "url": "https://youtu.be/cdKUfnNAZjs",
+          "tipo": "video",
+          "nota": "El vídeo que vimos en clase: así arranca la narrativa de un proyecto gamificado de 5.º de primaria."
+        },
+        {
+          "titulo": "Ejemplo resuelto de la Actividad 2 (PDF)",
+          "url": "https://mrcuarter.github.io/clases-unir/tic2/ejemplo-resuelto-actividad-2.pdf",
+          "tipo": "ejemplo",
+          "nota": "«El bosque que perdió sus colores»: 5 semanas, un reto por semana, y cada reto devuelve un color al bosque."
+        }
+      ],
+      "relacionados_de": "Juegos y herramientas del Tema 6 (para el ABJ de la próxima clase)",
+      "relacionados": [
+        {
+          "titulo": "Quiz Show tipo Jeopardy, hecho con Flippity",
+          "url": "https://www.flippity.net/qs.asp?k=1AdFf2xAJt08qOiPXZ6hsy5dwdfx7Ne4i-xq1mSkpq1E",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Juego de verbos irregulares en inglés (Genially)",
+          "url": "https://view.genially.com/5f01a8e2e02bd20dab12ced8",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Una para todas (Genially)",
+          "url": "https://view.genially.com/637886da521a1b001288a17f",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Kujenga quiz: plantilla de Genially",
+          "url": "https://genially.com/template/kujenga-quiz/",
+          "tipo": "plantilla"
+        },
+        {
+          "titulo": "Among Us en el aula: el impostor (Aula en Juego)",
+          "url": "https://aulaenjuego.com/2020/12/03/among-us-impostor/",
+          "tipo": "lectura"
+        },
+        {
+          "titulo": "Jenga educativo (Cuadernos de Heródoto)",
+          "url": "https://cuadernosdeherodoto.com/2019/03/19/jenga-educativo-en-la-eso/",
+          "tipo": "lectura"
+        },
+        {
+          "titulo": "Flippity: juegos a partir de una hoja de cálculo",
+          "url": "https://flippity.net/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Wordwall",
+          "url": "https://wordwall.net/es",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Educaplay",
+          "url": "https://es.educaplay.com/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Blooket",
+          "url": "https://www.blooket.com/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Gimkit",
+          "url": "https://www.gimkit.com/",
+          "tipo": "herramienta"
+        }
+      ]
+    }
+  ]
+}

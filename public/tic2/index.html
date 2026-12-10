@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>TIC II · Resúmenes y enlaces de clase</title>
+<style>
+:root {
+  --fondo: #f4f6f8; --tarjeta: #ffffff; --texto: #1b2430; --suave: #5b6676; --borde: #dde3ea;
+  --acento: #0a7ea4; --acento-suave: #e3f3f8; --nota: #8a5a00; --nota-fondo: #fff6e0;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fondo: #10151b; --tarjeta: #18202a; --texto: #e8edf2; --suave: #a3afbd; --borde: #2a3542;
+    --acento: #4cc3e6; --acento-suave: #12323d; --nota: #f3c46b; --nota-fondo: #2e2610; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 12px; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding-bottom: env(safe-area-inset-bottom); }
+main, .cab, .pie { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 16px; }
+.cab { padding-top: 28px; padding-bottom: 8px; }
+.sigla { display: inline-block; margin: 0 0 6px; padding: 2px 10px; border-radius: 999px; background: var(--acento); color: #fff;
+  font-weight: 700; font-size: 14px; letter-spacing: .04em; }
+h1 { font-size: clamp(26px, 7vw, 34px); line-height: 1.15; margin: 0 0 8px; }
+.asig { margin: 0 0 10px; font-weight: 600; }
+.asig span { font-weight: 400; color: var(--suave); font-size: 15px; }
+.aviso { margin: 0; color: var(--suave); }
+.indice { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; margin: 18px 0 14px; }
+.indice a { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 6px; border-radius: 10px;
+  background: var(--tarjeta); border: 1px solid var(--borde); color: var(--acento); text-decoration: none; font-weight: 600; font-size: 15px; }
+.buscar { display: block; margin: 0 0 16px; }
+.buscar span { display: block; font-size: 14px; color: var(--suave); margin-bottom: 4px; }
+.buscar input { width: 100%; min-height: 46px; padding: 10px 14px; font: inherit; border-radius: 12px; border: 1px solid var(--borde);
+  background: var(--tarjeta); color: var(--texto); }
+.vacio { color: var(--suave); }
+.bloque { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 16px; padding: 18px 16px; margin: 0 0 16px; min-width: 0; }
+.bloque h2 { font-size: 22px; line-height: 1.25; margin: 0 0 10px; }
+.bloque h3 { font-size: 15px; text-transform: uppercase; letter-spacing: .05em; color: var(--suave); margin: 18px 0 8px; }
+.fecha { margin: 0 0 4px; color: var(--acento); font-weight: 600; font-size: 15px; }
+.fecha::first-letter { text-transform: uppercase; }
+.presentacion { display: grid; gap: 2px; margin: 4px 0 12px; padding: 12px 14px; min-height: 48px; border-radius: 12px;
+  background: var(--acento); color: #fff; text-decoration: none; }
+.presentacion .tipo, .presentacion .dominio { color: rgba(255,255,255,.88); }
+.presentacion:hover, .presentacion:focus-visible { outline: 2px solid var(--texto); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) { .presentacion { color: #0b1a20; } .presentacion .tipo, .presentacion .dominio { color: rgba(11,26,32,.8); } }
+.copiar { min-height: 40px; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--borde); background: transparent; color: var(--suave);
+  font: inherit; font-size: 14px; cursor: pointer; }
+.resumen { margin: 0; padding-left: 20px; }
+.resumen li { margin: 0 0 8px; }
+.enlaces { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.enlace { min-width: 0; }
+.enlace a { display: grid; gap: 2px; padding: 12px 14px; min-height: 48px; border-radius: 12px; background: var(--acento-suave);
+  color: var(--texto); text-decoration: none; border: 1px solid transparent; }
+.enlace a:hover, .enlace a:focus-visible { border-color: var(--acento); }
+.tipo { justify-self: start; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--acento); }
+.titulo { font-weight: 600; overflow-wrap: anywhere; }
+.dominio { font-size: 14px; color: var(--suave); overflow-wrap: anywhere; }
+.nota { margin: 6px 2px 0; padding: 8px 12px; border-radius: 10px; background: var(--nota-fondo); color: var(--nota); font-size: 15px; }
+details { margin-top: 16px; }
+summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; font-weight: 600; color: var(--acento); }
+details .enlaces { margin-top: 8px; }
+.pie { color: var(--suave); font-size: 14px; padding-top: 4px; padding-bottom: 32px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header class="cab">
+  <p class="sigla">TIC II</p>
+  <h1>Resúmenes y enlaces de clase</h1>
+  <p class="asig">Tecnologías de la Información y la Comunicación Aplicadas a la Educación II<br><span>Grado en Maestro en Educación Infantil · curso 2026-27</span></p>
+  <p class="aviso">Aquí tienes lo que vemos en cada clase en directo y los enlaces que comparto, clasificados. Las presentaciones van en enlace (no en PDF) para que funcionen los clics y los ejemplos. Guarda esta página: se actualiza después de cada clase.</p>
+</header>
+<main>
+  <nav class="indice" aria-label="Clases">
+    <a href="#clase-2026-12-09">9 dic</a>
+  </nav>
+
+  <label class="buscar">
+    <span>Busca un enlace o un tema</span>
+    <input type="search" id="buscar" placeholder="Ej.: plantilla, Classroom, paisaje…" autocomplete="off">
+  </label>
+  <p class="vacio" id="vacio" hidden>No hay nada con esas palabras.</p>
+
+  <section class="bloque siempre" data-texto="">
+    <h2>Siempre a mano</h2>
+    <ul class="enlaces">
+        <li class="enlace" data-texto="actividad 2 · crea tu gamificación: la explicación paso a paso entrega: 14 de enero de 2027, a las 23:59. pasa el ratón (o toca) por cada apartado para ver los ejemplos. actividad view.genially.com">
+          <a href="https://view.genially.com/6b17b07453d7027baa186b8c" target="_blank" rel="noopener">
+            <span class="tipo t-actividad">Actividad</span>
+            <span class="titulo">Actividad 2 · Crea tu gamificación: la explicación paso a paso</span>
+            <span class="dominio">view.genially.com ↗</span>
+          </a>
+          <p class="nota">Entrega: 14 de enero de 2027, a las 23:59. Pasa el ratón (o toca) por cada apartado para ver los ejemplos.</p>
+        </li>
+        <li class="enlace" data-texto="enunciado de la actividad 2 lo que manda es el enunciado: revisa los 6 criterios punto por punto antes de entregar. lectura docs.google.com">
+          <a href="https://docs.google.com/document/d/e/2PACX-1vT2Odqi34PSTAQ0SFzw0yDMPret7vq0sDIjRfXmkUyCR3cyU-N2ZNgTg8HzCAJ8Sw/pub" target="_blank" rel="noopener">
+            <span class="tipo t-lectura">Lectura</span>
+            <span class="titulo">Enunciado de la Actividad 2</span>
+            <span class="dominio">docs.google.com ↗</span>
+          </a>
+          <p class="nota">Lo que manda es el enunciado: revisa los 6 criterios punto por punto antes de entregar.</p>
+        </li>
+        <li class="enlace" data-texto="ejemplo resuelto: «el bosque que perdió sus colores» (pdf) una gamificación completa para 5 años, con la plantilla de la unir y en 4 páginas. es un modelo: la tuya tiene que ser tuya. ejemplo mrcuarter.github.io">
+          <a href="https://mrcuarter.github.io/clases-unir/tic2/ejemplo-resuelto-actividad-2.pdf" target="_blank" rel="noopener">
+            <span class="tipo t-ejemplo">Ejemplo</span>
+            <span class="titulo">Ejemplo resuelto: «El bosque que perdió sus colores» (PDF)</span>
+            <span class="dominio">mrcuarter.github.io ↗</span>
+          </a>
+          <p class="nota">Una gamificación completa para 5 años, con la plantilla de la UNIR y en 4 páginas. Es un modelo: la tuya tiene que ser tuya.</p>
+        </li>
+        <li class="enlace" data-texto="@mrcuarter en instagram: un juego nuevo cada día cada día de diciembre comparto un juego hecho con genially. te puede dar ideas para la actividad digital de tu gamificación. perfil instagram.com">
+          <a href="https://www.instagram.com/mrcuarter/" target="_blank" rel="noopener">
+            <span class="tipo t-perfil">Perfil</span>
+            <span class="titulo">@mrcuarter en Instagram: un juego nuevo cada día</span>
+            <span class="dominio">instagram.com ↗</span>
+          </a>
+          <p class="nota">Cada día de diciembre comparto un juego hecho con Genially. Te puede dar ideas para la actividad digital de tu gamificación.</p>
+        </li>
+        <li class="enlace" data-texto="diciembre en juego: el calendario con todos los juegos un juego por día del 1 al 31 de diciembre. juégalo, cópialo y adáptalo a tu clase. ejemplo view.genially.com">
+          <a href="https://view.genially.com/6b06cb8f393f590a17da7ad2" target="_blank" rel="noopener">
+            <span class="tipo t-ejemplo">Ejemplo</span>
+            <span class="titulo">Diciembre en juego: el calendario con todos los juegos</span>
+            <span class="dominio">view.genially.com ↗</span>
+          </a>
+          <p class="nota">Un juego por día del 1 al 31 de diciembre. Juégalo, cópialo y adáptalo a tu clase.</p>
+        </li>
+    </ul>
+  </section>
+
+  
+
+  <section class="bloque clase" id="clase-2026-12-09" data-texto="gamificación (tema 6) y la actividad 2, paso a paso tema 6 presentación diapositivas tema 6 · gamificación, motivación y narrativa gamificar no es jugar a un juego: es crear un entorno lúdico, con una historia que continúa, que envuelve las tareas de siempre. jugar a la oca para contar del 1 al 6 es aprendizaje basado en el juego (abj); si la oca forma parte de una historia que avanza semana a semana, es gamificación. dar solo puntos (gomets, classdojo…) no es gamificar, y empuja a competir, algo poco deseable en infantil. componentes, mecánicas y dinámicas. componentes: las piezas (insignias, avatar, narrativa, retos, mapa, puntos). mecánicas: las reglas, lo que dice cómo se consiguen y se usan las piezas (truco: llevan un verbo, como «conseguir» o «desbloquear»). dinámicas: lo que queremos que sientan y hagan; el docente no las elige, solo las favorece. truco para clasificar: si una palabra suelta es ambigua, conviértela en frase. «insignia» es un componente; «si completáis la misión, ganáis la insignia» es una mecánica; «me esfuerzo para conseguirla» es una dinámica. un escape room o un breakout son gamificación solo si forman parte de una narrativa continua; sueltos, son abj. ejemplo real: el arranque de serendipia, un proyecto gamificado de 5.º de primaria. con ia, hoy un tráiler así se hace en minutos. la actividad 2, apartado por apartado: contextualización, narrativa digital, dinámicas, mecánicas y componentes, actividad digital e insignia. máximo 4 páginas con la plantilla de la unir; las capturas pueden ir en un anexo. la narrativa tiene que ser digital: un vídeo, un audio, una presentación, un cómic o un póster que se abra con un clic. si solo la escribes en el documento, no cuenta como digital. mejor un personaje inventado (con ia está chupado) que uno con derechos de autor, como la patrulla canina. y si usas ia, dilo: no es trampa. consejo: piensa primero la dinámica que quieres despertar y después los componentes (tres como mucho). funcionan muy bien las metas colectivas: el grupo avanza unido y no hay rankings. errores que más restan: hacer solo listas, no conectar con el currículo, enlaces privados (compruébalos en una ventana de incógnito), una insignia suelta que no tiene que ver con la historia y citar sin referencia (con dos referencias en apa basta). la próxima clase: cómo crear la actividad digital y la insignia, con muchos ejemplos; terminamos gamificación y vemos el abj manual y digital.">
+    <p class="fecha">miércoles 9 de diciembre · Tema 6</p>
+    <h2>Gamificación (Tema 6) y la Actividad 2, paso a paso</h2>
+    <a class="presentacion" href="https://view.genially.com/6b17b073f5b7161bbe4020b6" target="_blank" rel="noopener">
+      <span class="tipo">Presentación de la sesión</span>
+      <span class="titulo">Tema 6 · Gamificación, motivación y narrativa</span>
+      <span class="dominio">Sin cuenta · view.genially.com ↗</span>
+    </a>
+    <button class="copiar" type="button" data-ancla="clase-2026-12-09">Copiar enlace a esta clase</button>
+    <h3>Lo que vimos</h3>
+    <ul class="resumen">
+      <li>Gamificar no es jugar a un juego: es crear un entorno lúdico, con una historia que continúa, que envuelve las tareas de siempre. Jugar a la oca para contar del 1 al 6 es aprendizaje basado en el juego (ABJ); si la oca forma parte de una historia que avanza semana a semana, es gamificación.</li>
+      <li>Dar solo puntos (gomets, ClassDojo…) no es gamificar, y empuja a competir, algo poco deseable en Infantil.</li>
+      <li>Componentes, mecánicas y dinámicas. Componentes: las piezas (insignias, avatar, narrativa, retos, mapa, puntos). Mecánicas: las reglas, lo que dice cómo se consiguen y se usan las piezas (truco: llevan un verbo, como «conseguir» o «desbloquear»). Dinámicas: lo que queremos que sientan y hagan; el docente no las elige, solo las favorece.</li>
+      <li>Truco para clasificar: si una palabra suelta es ambigua, conviértela en frase. «Insignia» es un componente; «si completáis la misión, ganáis la insignia» es una mecánica; «me esfuerzo para conseguirla» es una dinámica.</li>
+      <li>Un escape room o un breakout son gamificación solo si forman parte de una narrativa continua; sueltos, son ABJ.</li>
+      <li>Ejemplo real: el arranque de Serendipia, un proyecto gamificado de 5.º de primaria. Con IA, hoy un tráiler así se hace en minutos.</li>
+      <li>La Actividad 2, apartado por apartado: contextualización, narrativa digital, dinámicas, mecánicas y componentes, actividad digital e insignia. Máximo 4 páginas con la plantilla de la UNIR; las capturas pueden ir en un anexo.</li>
+      <li>La narrativa tiene que ser digital: un vídeo, un audio, una presentación, un cómic o un póster que se abra con un clic. Si solo la escribes en el documento, no cuenta como digital.</li>
+      <li>Mejor un personaje inventado (con IA está chupado) que uno con derechos de autor, como la Patrulla Canina. Y si usas IA, dilo: no es trampa.</li>
+      <li>Consejo: piensa primero la dinámica que quieres despertar y después los componentes (tres como mucho). Funcionan muy bien las metas colectivas: el grupo avanza unido y no hay rankings.</li>
+      <li>Errores que más restan: hacer solo listas, no conectar con el currículo, enlaces privados (compruébalos en una ventana de incógnito), una insignia suelta que no tiene que ver con la historia y citar sin referencia (con dos referencias en APA basta).</li>
+      <li>La próxima clase: cómo crear la actividad digital y la insignia, con muchos ejemplos; terminamos gamificación y vemos el ABJ manual y digital.</li>
+    </ul>
+    <h3>Enlaces de la clase</h3>
+    <ul class="enlaces">
+        <li class="enlace" data-texto="actividad 2 · crea tu gamificación (presentación) con el ejemplo de lumo, el duende del bosque, los errores más comunes y cómo se corrige. actividad view.genially.com">
+          <a href="https://view.genially.com/6b17b07453d7027baa186b8c" target="_blank" rel="noopener">
+            <span class="tipo t-actividad">Actividad</span>
+            <span class="titulo">Actividad 2 · Crea tu gamificación (presentación)</span>
+            <span class="dominio">view.genially.com ↗</span>
+          </a>
+          <p class="nota">Con el ejemplo de Lumo, el duende del bosque, los errores más comunes y cómo se corrige.</p>
+        </li>
+        <li class="enlace" data-texto="serendipia · el despertar: tráiler de un proyecto gamificado el vídeo que vimos en clase: así arranca la narrativa de un proyecto gamificado de 5.º de primaria. vídeo youtu.be">
+          <a href="https://youtu.be/cdKUfnNAZjs" target="_blank" rel="noopener">
+            <span class="tipo t-video">Vídeo</span>
+            <span class="titulo">Serendipia · El despertar: tráiler de un proyecto gamificado</span>
+            <span class="dominio">youtu.be ↗</span>
+          </a>
+          <p class="nota">El vídeo que vimos en clase: así arranca la narrativa de un proyecto gamificado de 5.º de primaria.</p>
+        </li>
+        <li class="enlace" data-texto="ejemplo resuelto de la actividad 2 (pdf) «el bosque que perdió sus colores»: 5 semanas, un reto por semana, y cada reto devuelve un color al bosque. ejemplo mrcuarter.github.io">
+          <a href="https://mrcuarter.github.io/clases-unir/tic2/ejemplo-resuelto-actividad-2.pdf" target="_blank" rel="noopener">
+            <span class="tipo t-ejemplo">Ejemplo</span>
+            <span class="titulo">Ejemplo resuelto de la Actividad 2 (PDF)</span>
+            <span class="dominio">mrcuarter.github.io ↗</span>
+          </a>
+          <p class="nota">«El bosque que perdió sus colores»: 5 semanas, un reto por semana, y cada reto devuelve un color al bosque.</p>
+        </li>
+    </ul>
+    <details>
+      <summary>Juegos y herramientas del Tema 6 (para el ABJ de la próxima clase) (11)</summary>
+      <ul class="enlaces">
+        <li class="enlace" data-texto="quiz show tipo jeopardy, hecho con flippity  ejemplo flippity.net">
+          <a href="https://www.flippity.net/qs.asp?k=1AdFf2xAJt08qOiPXZ6hsy5dwdfx7Ne4i-xq1mSkpq1E" target="_blank" rel="noopener">
+            <span class="tipo t-ejemplo">Ejemplo</span>
+            <span class="titulo">Quiz Show tipo Jeopardy, hecho con Flippity</span>
+            <span class="dominio">flippity.net ↗</span>
+          </a>
+        </li>
+        <li class="enlace" data-texto="juego de verbos irregulares en inglés (genially)  ejemplo view.genially.com">
+          <a href="https://view.genially.com/5f01a8e2e02bd20dab12ced8" target="_blank" rel="noopener">
+            <span class="tipo t-ejemplo">Ejemplo</span>
+            <span class="titulo">Juego de verbos irregulares en inglés (Genially)</span>
+            <span class="dominio">view.genially.com ↗</span>
+          </a>
+        </li>
+        <li class="enlace" data-texto="una para todas (genially)  ejemplo view.genially.com">
+          <a href="https://view.genially.com/637886da521a1b001288a17f" target="_blank" rel="noopener">
+            <span class="tipo t-ejemplo">Ejemplo</span>
+            <span class="titulo">Una para todas (Genially)</span>
+            <span class="dominio">view.genially.com ↗</span>
+          </a>
+        </li>
+        <li class="enlace" data-texto="kujenga quiz: plantilla de genially  plantilla genially.com">
+          <a href="https://genially.com/template/kujenga-quiz/" target="_blank" rel="noopener">
+            <span class="tipo t-plantilla">Plantilla</span>
+            <span class="titulo">Kujenga quiz: plantilla de Genially</span>
+            <span class="dominio">genially.com ↗</span>
+          </a>
+        </li>
+        <li class="enlace" data-texto="among us en el aula: el impostor (aula en juego)  lectura aulaenjuego.com">
+          <a href="https://aulaenjuego.com/2020/12/03/among-us-impostor/" target="_blank" rel="noopener">
+            <span class="tipo t-lectura">Lectura</span>
+            <span class="titulo">Among Us en el aula: el impostor (Aula en Juego)</span>
+            <span class="dominio">aulaenjuego.com ↗</span>
+          </a>
+        </li>
+        <li class="enlace" data-texto="jenga educativo (cuadernos de heródoto)  lectura cuadernosdeherodoto.com">
+          <a href="https://cuadernosdeherodoto.com/2019/03/19/jenga-educativo-en-la-eso/" target="_blank" rel="noopener">
+            <span class="tipo t-lectura">Lectura</span>
+            <span class="titulo">Jenga educativo (Cuadernos de Heródoto)</span>
+            <span class="dominio">cuadernosdeherodoto.com ↗</span>
+          </a>
+        </li>
+        <li class="enlace" data-texto="flippity: juegos a partir de una hoja de cálculo  herramienta flippity.net">
+          <a href="https://flippity.net/" target="_blank" rel="noopener">
+            <span class="tipo t-herramienta">Herramienta</span>
+            <span class="titulo">Flippity: juegos a partir de una hoja de cálculo</span>
+            <span class="dominio">flippity.net ↗</span>
+          </a>
+        </li>
+        <li class="enlace" data-texto="wordwall  herramienta wordwall.net">
+          <a href="https://wordwall.net/es" target="_blank" rel="noopener">
+            <span class="tipo t-herramienta">Herramienta</span>
+            <span class="titulo">Wordwall</span>
+            <span class="dominio">wordwall.net ↗</span>
+          </a>
+        </li>
+        <li class="enlace" data-texto="educaplay  herramienta es.educaplay.com">
+          <a href="https://es.educaplay.com/" target="_blank" rel="noopener">
+            <span class="tipo t-herramienta">Herramienta</span>
+            <span class="titulo">Educaplay</span>
+            <span class="dominio">es.educaplay.com ↗</span>
+          </a>
+        </li>
+        <li class="enlace" data-texto="blooket  herramienta blooket.com">
+          <a href="https://www.blooket.com/" target="_blank" rel="noopener">
+            <span class="tipo t-herramienta">Herramienta</span>
+            <span class="titulo">Blooket</span>
+            <span class="dominio">blooket.com ↗</span>
+          </a>
+        </li>
+        <li class="enlace" data-texto="gimkit  herramienta gimkit.com">
+          <a href="https://www.gimkit.com/" target="_blank" rel="noopener">
+            <span class="tipo t-herramienta">Herramienta</span>
+            <span class="titulo">Gimkit</span>
+            <span class="dominio">gimkit.com ↗</span>
+          </a>
+        </li>
+      </ul>
+    </details>
+  </section>
+</main>
+<footer class="pie">
+  <p>1 clase · 15 enlaces · actualizada el 10 de diciembre de 2026.</p>
+  <p>¿Falta algún enlace que viste en clase? Pregúntalo en el foro «Pregúntale a tu profesor».</p>
+</footer>
+<script>
+const q = document.getElementById("buscar"), vacio = document.getElementById("vacio");
+const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+q.addEventListener("input", () => {
+  const t = norm(q.value.trim()); let algo = false;
+  document.querySelectorAll(".bloque").forEach((b) => {
+    const propio = t && norm(b.dataset.texto || "").includes(t);
+    let hijos = 0;
+    b.querySelectorAll(".enlace").forEach((e) => { const si = !t || propio || norm(e.dataset.texto).includes(t); e.hidden = !si; if (si) hijos++; });
+    const ver = !t || propio || hijos > 0;
+    b.hidden = !ver; if (ver) algo = true;
+    if (t && hijos) b.querySelectorAll("details").forEach((d) => { if (d.querySelector(".enlace:not([hidden])")) d.open = true; });
+  });
+  vacio.hidden = algo;
+});
+document.querySelectorAll(".copiar").forEach((b) => b.addEventListener("click", async () => {
+  const url = location.href.split("#")[0] + "#" + b.dataset.ancla;
+  try { await navigator.clipboard.writeText(url); b.textContent = "Enlace copiado ✓"; }
+  catch { location.hash = b.dataset.ancla; b.textContent = "Copia la dirección de la barra"; }
+  setTimeout(() => (b.textContent = "Copiar enlace a esta clase"), 2500);
+}));
+</script>
+</body>
+</html>
