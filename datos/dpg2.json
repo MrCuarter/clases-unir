@@ -248,6 +248,56 @@
         "url": "https://view.genially.com/6a1ea9caf043154c8ec3547c",
         "titulo": "Clase 17 · Tema 8a"
       }
+    },
+    {
+      "fecha": "2026-12-10",
+      "titulo": "Resolución de la Actividad 3, Neural Quiz y apps educativas con IA",
+      "tema": "Actividad 3 y herramientas",
+      "resumen": [
+        "Onboarding narrativo: el vídeo del Endurance remasterizado con IA (Claude, Magnific y ElevenLabs), y la diferencia con un tráiler que no cuenta la historia.",
+        "Neural Quiz en directo: juego cooperativo con objetos, creación de un cuestionario con IA, biblioteca, exportación a Google Slides y Blooket, e informes por pregunta y por estudiante. Os dejo un juego como tarea.",
+        "Actividad 3: 40 trabajos entre el 9 y el 10 (media 9,63). Brillaron la narrativa ligada al contenido, el feedback con mensaje y los sistemas sin penalizaciones ni rankings.",
+        "Para el examen y el TFM: feedback con un mensaje concreto, espíritu crítico (un límite real y cómo resolverlo), enlaces públicos probados en una ventana de incógnito, cada referencia con su cita en el texto, la IA también se cita (APA 7), capturas sin datos personales y dosificar el primer día.",
+        "Truco de Genially: una única página de error con «Volver atrás» como interacción te devuelve siempre a la pregunta desde la que llegaste. Con las preguntas interactivas, la acción «ir a página» solo funciona si hay temporizador.",
+        "Crear tu propia app educativa con IA (Claude, Gemini, Google AI Studio…) y publicarla gratis arrastrando un zip a Netlify Drop. Con contexto (una carpeta con tus materiales) el resultado cambia por completo.",
+        "Próxima y última clase: explicación del examen. Votad en GamificaPro qué queréis ver."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Neural Quiz: el juego de la evacuación (tarea de clase)",
+          "url": "https://neuralquiz.mistercuarter.es/j/ZEZXR",
+          "tipo": "juego"
+        },
+        {
+          "titulo": "Neural Quiz: la herramienta",
+          "url": "https://neuralquiz.mistercuarter.es/",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Ejemplo de la Actividad 3: preguntas con una página de error común",
+          "url": "https://view.genially.com/6b08454e5cd0ae09640d28ff",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "La Legión del Número: app de mates adaptativa hecha en clase con IA",
+          "url": "https://gilded-blancmange-c02264.netlify.app/",
+          "tipo": "juego"
+        },
+        {
+          "titulo": "Netlify Drop: publica tu app arrastrando un zip",
+          "url": "https://app.netlify.com/drop",
+          "tipo": "herramienta"
+        },
+        {
+          "titulo": "Google AI Studio",
+          "url": "https://aistudio.google.com/",
+          "tipo": "herramienta"
+        }
+      ],
+      "presentacion": {
+        "url": "https://view.genially.com/6a1f50a28e80f5aac1f5d0f1",
+        "titulo": "Clase 18 · Resolución de la Actividad 3"
+      }
     }
   ]
 }
