@@ -45,6 +45,10 @@
       "fecha": "2026-12-11",
       "titulo": "Reglas, engagement y la Actividad 2",
       "tema": "Clase doble",
+      "presentacion": {
+        "url": "https://lafortaleza.mistercuarter.es/clase.html?per=dpg1-2026-27&s=c10&diferido=1",
+        "titulo": "DPG1 · Clase 10 en La Fortaleza: mecánicas de juego y colaboración"
+      },
       "resumen": [
         "Cómo influyen las reglas en el engagement: las hay básicas, de restricción, condicionales y de victoria. Mejor pocas, claras y justas.",
         "Autonomía (también la «falsa»), con los randomizers trucados, y la curva de interés: enganche, meseta, revulsivo y cierre.",
@@ -57,6 +61,23 @@
         "Novedad en el torneo: el punto se consigue si lo hacen todos los miembros de la familia menos uno, el Gran Reto vale 2 puntos y el máximo son 4."
       ],
       "enlaces": [
+        {
+          "titulo": "Clase 11 en La Fortaleza: las reglas, la curva del interés y la Actividad 2",
+          "url": "https://lafortaleza.mistercuarter.es/clase.html?per=dpg1-2026-27&s=c11&diferido=1",
+          "tipo": "enlace",
+          "nota": "La segunda parte de la clase. Entra con tu cuenta de La Fortaleza."
+        },
+        {
+          "titulo": "La retaguardia de Torneal: el tower defense que enseñé al terminar",
+          "url": "https://lafortaleza.mistercuarter.es/retaguardia.html?motor=demo&semana=16&ciudad=t5",
+          "tipo": "ejemplo",
+          "nota": "Es la demo: se juega sin cuenta y no guarda tu progreso."
+        },
+        {
+          "titulo": "El tribunal vacío: el vídeo que cierra el tema",
+          "url": "https://youtu.be/1ck3krXzpzQ",
+          "tipo": "video"
+        },
         {
           "titulo": "Randomizers trucados y ponderados (puedes reutilizarlo)",
           "url": "https://view.genially.com/69aa76cdf4f5fff0a447e78c",

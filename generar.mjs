@@ -18,8 +18,8 @@ function validar(a) {
   const err = [];
   for (const c of a.clases || []) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(c.fecha || "")) err.push(`fecha mal escrita: ${c.fecha}`);
-    // Presentación pública: la sesión de STARGATE (CCD) o el genially de la clase (DPG), en modo vista
-    if (c.presentacion && !/^https:\/\/(stargate\.mistercuarter\.es\/sesion\.html\?|view\.genially\.com\/[0-9a-f]{24}$)/.test(c.presentacion.url || "")) err.push(`${c.fecha}: presentación que no es pública (STARGATE o view.genially.com): ${c.presentacion.url}`);
+    // Presentación: la sesión de STARGATE (CCD), el genially de la clase (DPG) o la clase en diferido de La Fortaleza (pide la cuenta del alumnado)
+    if (c.presentacion && !/^https:\/\/(stargate\.mistercuarter\.es\/sesion\.html\?|view\.genially\.com\/[0-9a-f]{24}$|lafortaleza\.mistercuarter\.es\/clase\.html\?per=[a-z0-9-]+&s=c\d+&diferido=1$)/.test(c.presentacion.url || "")) err.push(`${c.fecha}: presentación que no vale (STARGATE, view.genially.com o clase en diferido de La Fortaleza): ${c.presentacion.url}`);
     for (const e of [...(c.enlaces || []), ...(c.relacionados || [])]) {
       if (!/^https:\/\//.test(e.url || "")) err.push(`${c.fecha}: enlace no https: ${e.url}`);
       if (/\/edit|\/editor\/|app\.genially\.com/.test(e.url)) err.push(`${c.fecha}: enlace de edición: ${e.url}`);
@@ -85,7 +85,7 @@ ${CSS}</style>
     ${c.presentacion ? `<a class="presentacion" href="${esc(c.presentacion.url)}" target="_blank" rel="noopener">
       <span class="tipo">Presentación de la sesión</span>
       <span class="titulo">${esc(c.presentacion.titulo || "Ver las diapositivas de esta clase")}</span>
-      <span class="dominio">Sin cuenta · ${esc(dominio(c.presentacion.url))} ↗</span>
+      <span class="dominio">${dominio(c.presentacion.url) === "lafortaleza.mistercuarter.es" ? "Entra con tu cuenta" : "Sin cuenta"} · ${esc(dominio(c.presentacion.url))} ↗</span>
     </a>` : ""}
     <button class="copiar" type="button" data-ancla="clase-${c.fecha}">Copiar enlace a esta clase</button>
     ${(c.resumen || []).length ? `<h3>Lo que vimos</h3>
