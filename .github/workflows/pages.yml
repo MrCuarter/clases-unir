@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.despliegue.outputs.page_url }}
+      url: ${{ steps.despliegue.outputs.page_url || steps.despliegue2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -30,5 +30,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: public
+      # 11-dic-2026: la causa real de los fallos («No artifacts named github-pages») era una carrera: el paquete se
+      # sube bien y deploy-pages lo busca 0,3 s después, antes de que GitHub lo registre (fallaron el 7, el 9 y el
+      # 11-dic). Se espera un poco y, si aun así falla, se reintenta una vez tras otra espera.
+      - run: sleep 15
       - id: despliegue
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.despliegue.outcome == 'failure'
+        run: sleep 30
+      - id: despliegue2
+        if: steps.despliegue.outcome == 'failure'
         uses: actions/deploy-pages@v5
