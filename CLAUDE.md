@@ -41,3 +41,10 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
 ## Comprobado (5-dic)
 - CCD con la clase del 25-nov: sin desbordes ni zonas de pulsar de menos de 40 px en 320×640, 360×740, 375×667, 390×844, 412×915,
   430×932, 740×360, 768×1024, 1024×768 y 1366×768; claro y oscuro; buscador probado.
+
+## Errores y arreglos
+- 11-dic-2026 · La publicación en GitHub Pages fallaba a ratos con «No artifacts named github-pages»: el 7, el 9 y el 11-dic.
+  Lo del 9-dic (subir de versión las acciones) no lo arregló. La causa real era una carrera: el paquete se subía bien y
+  `deploy-pages` lo buscaba 0,3 s después, antes de que GitHub lo registrara. Arreglo (1d38ddd): espera de 15 s y un reintento
+  tras 30 s más. Comprobado en verde (ejecución 48769415905). Para deshacerlo, revertir 1d38ddd. Si vuelve a fallar, relanzar
+  con `gh run rerun <id>`.
