@@ -104,7 +104,7 @@ ${CSS}</style>
 </main>
 <footer class="pie">
   <p>${clases.length} ${clases.length === 1 ? "clase" : "clases"} · ${nEnlaces} enlaces · actualizada el ${esc(actualizada)}.</p>
-  <p>¿Falta algún enlace que viste en clase? Pregúntalo en el foro «Pregúntale a tu profesor».</p>
+  <p>¿Falta algún enlace que viste en clase? Pregúntalo en el foro «Pregúntale a tu profesor».${a.escondido && /^https:\/\//.test(a.escondido) ? ` <a class="escondido" href="${esc(a.escondido)}" title="">✦</a>` : ""}</p>
 </footer>
 <script>
 const q = document.getElementById("buscar"), vacio = document.getElementById("vacio");
