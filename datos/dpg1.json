@@ -42,6 +42,51 @@
   ],
   "clases": [
     {
+      "fecha": "2026-12-11",
+      "titulo": "Reglas, engagement y la Actividad 2",
+      "tema": "Clase doble",
+      "resumen": [
+        "Cómo influyen las reglas en el engagement: las hay básicas, de restricción, condicionales y de victoria. Mejor pocas, claras y justas.",
+        "Autonomía (también la «falsa»), con los randomizers trucados, y la curva de interés: enganche, meseta, revulsivo y cierre.",
+        "Actividad 2: es individual y vale 4 puntos.",
+        "Actividad 2, retos escalonados: vale una actividad con tres niveles, tres actividades de dificultad creciente o retos adaptados a distintos niveles, siempre que lo expliques bien.",
+        "Actividad 2, recompensas: pon tres, tangibles e intangibles, aunque la rúbrica diga dos.",
+        "Actividad 2, extensión: máximo 6 páginas de texto. Las capturas no cuentan: ponlas en un anexo o debajo de la explicación.",
+        "Actividad 2, si usas IA: cítala en APA, guarda el enlace de la conversación, verifica lo que te diga y no metas datos de tu alumnado.",
+        "En directo creamos un juego de notas musicales con IA, con Google AI Studio y con el AI Builder de Genially.",
+        "Novedad en el torneo: el punto se consigue si lo hacen todos los miembros de la familia menos uno, el Gran Reto vale 2 puntos y el máximo son 4."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Randomizers trucados y ponderados (puedes reutilizarlo)",
+          "url": "https://view.genially.com/69aa76cdf4f5fff0a447e78c",
+          "tipo": "plantilla"
+        },
+        {
+          "titulo": "La demo de la página de reglas",
+          "url": "https://view.genially.com/6b1bb86a800035fe49d236d2",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "El mismo genially, abierto directamente en una página concreta",
+          "url": "https://view.genially.com/6b1bb86a800035fe49d236d2?idSlide=deb52e2d-05c4-4d07-b383-e6bf06642fb4",
+          "tipo": "ejemplo",
+          "nota": "Para copiar un enlace así: Presentar, los tres puntos, Compartir y marca «Compartir desde esta página»."
+        },
+        {
+          "titulo": "El juego de notas musicales hecho con el AI Builder de Genially",
+          "url": "https://view.genially.com/6b1bc081847b50570c91ddd1",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Netlify Drop: arrastra tu archivo y tendrás una web",
+          "url": "https://app.netlify.com/drop",
+          "tipo": "herramienta",
+          "nota": "Sin cuenta, la web dura una hora. Si la reclamas con una cuenta gratuita, se queda."
+        }
+      ]
+    },
+    {
       "fecha": "2026-11-30",
       "titulo": "Tema 5 (parte 1)",
       "tema": "Tema 5",
