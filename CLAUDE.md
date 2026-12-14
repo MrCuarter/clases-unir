@@ -38,6 +38,17 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
    ⚠️ El disco del Mac no distingue mayúsculas: no crear un alias `per16450` (pisaría `PER16450`).
    Después, comprobar que la web publicada sirve la sección nueva.
 
+## Aspecto de cada web (14-dic)
+- **DPG1 y DPG2 llevan el tema «La Fortaleza»** (Norberto: «el aspecto visual de la fortaleza es el de stargate… ¿No puedes meter a algún
+  personaje?»): `"tema": {"nombre": "fortaleza", "personaje": {…}}` en `datos/dpg*.json` añade `public/tema-fortaleza.css` detrás de
+  `estilo.css` (siempre oscuro: Cinzel, piedra y oro; DPG2 con el estandarte granate de su piel bárbara) y un personaje con bocadillo
+  en la cabecera: **Correo** (`correo_escribe_hd`) en DPG1 y **Thrainne** (`thrainne_bienvenida_hd`) en DPG2. Fuentes, textura y
+  personajes se cargan de `../assets/` de La Fortaleza (no se copian): por eso se ven en local con el servidor `fortaleza-web`
+  (8793, `/DPG1_PER16292/`), no con el 8827. CCD y TIC II, sin tema (aspecto de siempre).
+- Para cambiar el personaje: otra imagen de `web-camino/assets/img/personajes/` (la validación solo admite esa carpeta).
+- Comprobado: 10 tamaños × 2 páginas sin desbordes, zonas de pulsar ≥ 40 px y el personaje cargando. Publicado en web-camino aa32e166.
+- Para deshacerlo: quitar la clave `tema` de los dos JSON y `node generar.mjs`.
+
 ## Comprobado (5-dic)
 - CCD con la clase del 25-nov: sin desbordes ni zonas de pulsar de menos de 40 px en 320×640, 360×740, 375×667, 390×844, 412×915,
   430×932, 740×360, 768×1024, 1024×768 y 1366×768; claro y oscuro; buscador probado.
@@ -48,3 +59,7 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
   `deploy-pages` lo buscaba 0,3 s después, antes de que GitHub lo registrara. Arreglo (1d38ddd): espera de 15 s y un reintento
   tras 30 s más. Comprobado en verde (ejecución 48769415905). Para deshacerlo, revertir 1d38ddd. Si vuelve a fallar, relanzar
   con `gh run rerun <id>`.
+
+- **14-dic-2026 · Anuncio anclado en las 3 aulas.** «Resumen clases + enlaces», fijado arriba en el foro Anuncios de CCD (f=53998),
+  DPG1 (f=51190) y DPG2 (f=54004). Norberto pidió embeber la página: **Moodle de la UNIR quita los `<iframe>` de los mensajes de
+  foro al guardar** (probado en DPG2), así que va como enlace. Las páginas sí se dejan embeber (no envían X-Frame-Options).

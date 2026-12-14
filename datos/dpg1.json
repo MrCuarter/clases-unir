@@ -8,6 +8,14 @@
   "nombre": "Diseño de Proyectos Gamificados I",
   "master": "Máster Universitario en Gamificación Educativa (MUGE) · curso 2026-27",
   "aviso": "Aquí tienes lo que vemos en cada clase en directo y los enlaces que comparto. Guarda esta página: se actualiza después de cada clase.",
+  "tema": {
+    "nombre": "fortaleza",
+    "personaje": {
+      "img": "../assets/img/personajes/correo_escribe_hd.webp",
+      "nombre": "Correo, el mensajero de la Fortaleza",
+      "voz": "Lo apunto todo, clase a clase: lo que vimos y cada enlace que compartimos. Guarda esta página, que la pongo al día después de cada directo."
+    }
+  },
   "siempre": [
     {
       "titulo": "GamificaPro: gestiona tu proyecto gamificado",

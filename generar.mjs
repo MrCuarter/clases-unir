@@ -12,6 +12,8 @@ const fechaLarga = (iso) => { const d = new Date(iso + "T12:00:00"); return `${D
 const fechaCorta = (iso) => { const d = new Date(iso + "T12:00:00"); return `${d.getDate()} ${MESES[d.getMonth()].slice(0, 3)}`; };
 const TIPOS = { plantilla: "Plantilla", ejemplo: "Ejemplo", herramienta: "Herramienta", lectura: "Lectura", tutorial: "Tutorial", video: "Vídeo", actividad: "Actividad", perfil: "Perfil", cancion: "Canción", enlace: "Enlace" };
 const CSS = fs.readFileSync(path.join(RAIZ, "public", "estilo.css"), "utf8");
+// Temas por web (14-dic): "fortaleza" viste las páginas de DPG con el aspecto de La Fortaleza (fuentes y arte de su carpeta assets)
+const TEMAS = { fortaleza: fs.readFileSync(path.join(RAIZ, "public", "tema-fortaleza.css"), "utf8") };
 const dominio = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
 function validar(a) {
@@ -26,6 +28,9 @@ function validar(a) {
       if (/[?&](token|key|code|sig)=/i.test(e.url)) err.push(`${c.fecha}: enlace con clave: ${e.url}`);
     }
   }
+  const t = a.tema;
+  if (t && !TEMAS[t.nombre]) err.push(`tema desconocido: ${t.nombre}`);
+  if (t?.personaje && !/^\.\.\/assets\/img\/personajes\/[a-z_]+\.webp$/.test(t.personaje.img || "")) err.push(`imagen de personaje que no vale: ${t.personaje.img}`);
   if (err.length) throw new Error(`${a.clave}: ${err.join(" · ")}`);
 }
 
@@ -44,21 +49,28 @@ function pagina(a) {
   const actualizada = `${hoy.getDate()} de ${MESES[hoy.getMonth()]} de ${hoy.getFullYear()}`;
   const nEnlaces = clases.reduce((n, c) => n + (c.presentacion ? 1 : 0) + (c.enlaces || []).length + (c.relacionados || []).length, 0);
   return `<!doctype html>
-<html lang="es">
+<html lang="es"${a.tema ? ` data-tema="${esc(a.tema.nombre)}" data-variante="${esc(a.clave)}"` : ""}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>${esc(a.sigla)} · Resúmenes y enlaces de clase</title>
 <style>
-${CSS}</style>
+${CSS}${a.tema ? TEMAS[a.tema.nombre] : ""}</style>
 </head>
 <body>
 <header class="cab">
   <p class="sigla">${esc(a.sigla)}</p>
   <h1>Resúmenes y enlaces de clase</h1>
   <p class="asig">${esc(a.nombre)}<br><span>${esc(a.master)}</span></p>
-  <p class="aviso">${esc(a.aviso)}</p>
+  <p class="aviso">${esc(a.aviso)}</p>${a.tema?.personaje ? `
+  <div class="heraldo">
+    <div class="bocadillo">
+      <p class="voz">${esc(a.tema.personaje.voz)}</p>
+      <p class="firma">${esc(a.tema.personaje.nombre)}</p>
+    </div>
+    <img src="${esc(a.tema.personaje.img)}" alt="${esc(a.tema.personaje.nombre.split(",")[0])}" width="505" height="1040" decoding="async">
+  </div>` : ""}
 </header>
 <main>
   <nav class="indice" aria-label="Clases">

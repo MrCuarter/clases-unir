@@ -1,0 +1,94 @@
+/* Tema «La Fortaleza» para las páginas de resúmenes de DPG1 y DPG2 (14-dic-2026, Norberto: «el aspecto visual de la
+   fortaleza es el de stargate… que tenga más coherencia con la fortaleza… meter a algún personaje»).
+   Va DESPUÉS de estilo.css y solo en las asignaturas con "tema": {"nombre": "fortaleza"} en datos/<asignatura>.json.
+   Las fuentes y el personaje se cargan de la propia web de La Fortaleza: la página vive en
+   lafortaleza.mistercuarter.es/DPG*_PER*/, así que «../assets/…» es la carpeta assets de web-camino.
+   Colores de web-camino/assets/css/camino.css (DPG1) y de la piel bárbara de DPG2 (piel_fortaleza.css). Siempre oscuro. */
+
+@font-face { font-family: "Cinzel"; src: url("../assets/fonts/cinzel.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Cinzel Decorative"; src: url("../assets/fonts/cinzel-deco.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url("../assets/fonts/garamond-italic-400.woff2") format("woff2"); font-style: italic; font-display: swap; }
+@font-face { font-family: "DM Sans"; font-weight: 400; font-display: swap; src: url("../assets/fonts/dmsans-latin.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-weight: 400; font-display: swap; src: url("../assets/fonts/dmsans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-024F, U+1E00-1EFF; }
+
+:root, html[data-tema="fortaleza"] {
+  color-scheme: dark;
+  --fondo: #0f0c0a; --tarjeta: #1c1612; --tarjeta2: #251c16; --texto: #efe4cf; --suave: #bfb19a; --borde: rgba(201, 162, 39, .24);
+  --acento: #e8c96a; --oro: #c9a227; --acento-suave: rgba(201, 162, 39, .08); --rescoldo: #d0733a;
+  --nota: #eb9a5e; --nota-fondo: rgba(208, 115, 58, .14);
+  --estandarte: #6b4a12;
+  --f-titulo: "Cinzel", "Trajan Pro", Georgia, serif;
+  --f-deco: "Cinzel Decorative", "Cinzel", Georgia, serif;
+  --f-voz: "EB Garamond", Garamond, "Iowan Old Style", Georgia, serif;
+  --f-texto: "DM Sans", "Segoe UI", system-ui, sans-serif;
+}
+/* DPG2: la piel bárbara (estandarte granate, hierro y antorcha) */
+html[data-variante="dpg2"] { --estandarte: #8e1f22; --acento: #ecc46a; --rescoldo: #e8792b; }
+
+body {
+  font-family: var(--f-texto);
+  background:
+    radial-gradient(ellipse 90% 40% at 50% -6%, rgba(232, 121, 43, .14), transparent 70%),
+    linear-gradient(rgba(15, 12, 10, .9), rgba(15, 12, 10, .96)),
+    url("../assets/img/piel/tex_piedra.webp") center top / 420px;
+  background-color: var(--fondo);
+  min-height: 100svh;
+}
+
+/* ── Cabecera: el estandarte con la sigla, el título en Cinzel y Correo apuntándolo todo */
+.cab { position: relative; padding-top: 22px; }
+.sigla { background: var(--estandarte); color: #f6e6c8; border-radius: 3px; font-family: var(--f-titulo); letter-spacing: .12em;
+  padding: 4px 14px 6px; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .35), 0 0 0 1px rgba(201, 162, 39, .45);
+  clip-path: polygon(0 0, 100% 0, 100% 78%, 50% 100%, 0 78%); }
+h1 { font-family: var(--f-deco); color: var(--acento); letter-spacing: .02em; font-size: clamp(25px, 6.4vw, 36px);
+  text-shadow: 0 2px 0 rgba(0, 0, 0, .6); text-wrap: balance; }
+.asig { color: var(--texto); font-family: var(--f-titulo); font-weight: 600; letter-spacing: .02em; }
+.bloque h2, .presentacion .titulo { font-family: var(--f-titulo); }
+
+.heraldo { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 6px 10px; margin: 14px 0 4px; }
+.heraldo .bocadillo { position: relative; margin: 0 0 22px; padding: 14px 16px; border-radius: 12px; min-width: 0;
+  background: linear-gradient(#f6e6c8, #e9d5ae); color: #2b1d10; border: 1px solid #b08a3e;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .45); }
+.heraldo .bocadillo::after { content: ""; position: absolute; right: -9px; bottom: 26px; width: 18px; height: 18px; transform: rotate(45deg);
+  background: #ead7b1; border-right: 1px solid #b08a3e; border-top: 1px solid #b08a3e; }
+.heraldo .voz { margin: 0; font-family: var(--f-voz); font-style: italic; font-size: 19px; line-height: 1.42; }
+.heraldo .firma { margin: 6px 0 0; font-family: var(--f-titulo); font-size: 13px; letter-spacing: .1em; color: #7a5521; text-transform: uppercase; }
+.heraldo img { width: clamp(104px, 28vw, 170px); height: auto; display: block; filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .6)); }
+.cab .aviso { display: none; } /* el aviso lo dice Correo */
+
+/* ── Índice de clases y buscador */
+.indice a { background: var(--tarjeta2); border-color: var(--borde); color: var(--acento); font-family: var(--f-titulo); }
+.indice a:hover, .indice a:focus-visible { border-color: var(--oro); }
+.buscar input { background: var(--tarjeta); border-color: var(--borde); color: var(--texto); }
+.buscar input:focus { outline: 2px solid var(--oro); outline-offset: 1px; }
+
+/* ── Bloques: paneles oscuros con filo dorado, como los de La Fortaleza */
+.bloque { background: linear-gradient(var(--tarjeta2), var(--tarjeta)); border-color: var(--borde); border-radius: 10px;
+  box-shadow: inset 0 1px 0 rgba(232, 201, 106, .08), 0 6px 18px rgba(0, 0, 0, .35); }
+html[data-variante="dpg2"] .bloque { border-top: 3px solid var(--estandarte); }
+.bloque h2 { color: var(--acento); }
+.bloque h3 { color: var(--suave); font-family: var(--f-titulo); letter-spacing: .1em; }
+.fecha { color: var(--rescoldo); }
+.resumen li::marker { color: var(--oro); }
+
+.presentacion { background: linear-gradient(#3a2a12, #271c0e); border: 1px solid var(--oro); color: var(--texto); }
+html[data-variante="dpg2"] .presentacion { background: linear-gradient(#6d1a1c, #4a1214); }
+.presentacion .tipo { color: var(--acento); }
+.presentacion .dominio { color: var(--suave); }
+.presentacion:hover, .presentacion:focus-visible { outline: 2px solid var(--acento); }
+@media (prefers-color-scheme: dark) { .presentacion { color: var(--texto); } .presentacion .tipo { color: var(--acento); } .presentacion .dominio { color: var(--suave); } }
+
+.enlace a { background: rgba(0, 0, 0, .22); border: 1px solid var(--borde); color: var(--texto); }
+.enlace a:hover, .enlace a:focus-visible { border-color: var(--oro); background: rgba(201, 162, 39, .08); }
+.tipo { color: var(--acento); }
+.copiar { border-color: var(--borde); color: var(--suave); }
+.copiar:hover { border-color: var(--oro); color: var(--texto); }
+summary { color: var(--acento); }
+.pie { color: var(--suave); }
+.pie a { color: var(--acento); }
+
+@media (max-width: 380px) {
+  .heraldo .voz { font-size: 17px; }
+  .heraldo .bocadillo { padding: 12px 13px; }
+}
