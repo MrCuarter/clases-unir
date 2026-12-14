@@ -38,6 +38,86 @@
   ],
   "clases": [
     {
+      "fecha": "2026-12-14",
+      "titulo": "Evaluar en Infantil (Tema 5): rúbricas, porfolios y ClassDojo",
+      "tema": "Tema 5",
+      "presentacion": {
+        "url": "https://view.genially.com/6b18fb95f5b7161bbe341aa0",
+        "titulo": "Tema 5 · Evaluar en Infantil"
+      },
+      "resumen": [
+        "Una rúbrica tiene criterios, niveles y descriptores. Sin descriptores no es una rúbrica: es una nota camuflada.",
+        "Como mucho, cuatro criterios y cuatro niveles, centrados en un aspecto concreto. Mejor cuatro niveles que tres, para no caer en el término medio. Lo demás (cómo coge la cera, la postura) va aparte, como anotación o lista de cotejo.",
+        "Descriptores observables: nada de «bien», «regular», «adecuado», «bonito» o «feo».",
+        "Dos rúbricas para lo mismo. La de la maestra: de tres a cinco criterios, lenguaje técnico y observable, para ver el progreso y decidir el siguiente paso. La del niño o la niña: de dos a cuatro filas, en primera persona, con pictogramas de ARASAAC, caritas, colores, pinzas o gomets, y se usa al final, en la asamblea.",
+        "Pasos para crear una rúbrica: elegir el criterio, el tipo y los niveles, escribir los descriptores, montar la tabla y comprobarla. Se retoca mientras se usa.",
+        "Ejemplo trabajado: el dibujo de la figura humana a los 4 o 5 años, con tres criterios (trazo, partes del cuerpo, espacio y color). Hitos orientativos: el círculo hacia los 3 años, la cruz a los 4, el cuadrado entre los 4 y medio y los 5, el triángulo a los 5 y medio. La figura «renacuajo» aparece entre los 3 y los 4 años.",
+        "Errores que hay que evitar: descriptores vagos, números o notas en Infantil, una rúbrica infantil con texto o con más de cuatro filas, sacar conclusiones de un solo dibujo y hacer fotos o vídeos con el móvil personal.",
+        "Herramientas: Rubistar (rúbricas ya hechas), CoRubrics (hojas de cálculo con autoevaluación y coevaluación; no tiene sentido en Infantil) y la IA, con el generador de prompts de la presentación.",
+        "Práctica: con el generador de prompts, crea con Gemini, Claude o ChatGPT la rúbrica de la maestra y la del niño para una rutina (por ejemplo, lavarse las manos a los 3 años) y compártelas en el Padlet de la clase.",
+        "Porfolio y e-porfolio, y sus tipos: de evaluación, de reflexión, de muestra y de transición. En Infantil funcionan muy bien los porfolios manipulativos.",
+        "ClassDojo, en directo: crear la clase, invitar a las familias con PDF o QR, publicar, dar puntos y llenar el porfolio. Cada niño o niña escanea su QR, hace una foto de su trabajo y la maestra la aprueba antes de que la vean las familias. Es la opción más sencilla para Infantil. Padlet, Wakelet o Google Sites piden más ayuda adulta y encajan mejor en 5.º y 6.º.",
+        "Para el examen (escrito): las preguntas se aplican a un aula de Infantil. Por ejemplo, qué tipos de porfolio conoces, cuál usarías en tu aula y por qué.",
+        "Cerramos con un quiz de 25 preguntas en Neural Quiz, que se puede hacer como deberes hasta el 21 de diciembre."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Quiz del Tema 5 (Neural Quiz)",
+          "url": "https://neuralquiz.mistercuarter.es/j/4AN7S",
+          "tipo": "actividad",
+          "nota": "25 preguntas para repasar rúbricas y porfolios. Abierto hasta el 21 de diciembre."
+        },
+        {
+          "titulo": "Padlet · Rúbricas en Infantil",
+          "url": "https://padlet.com/mutecdUNIR/rubricas-en-infantil-s026dj1gr4in9d5xg76f",
+          "tipo": "actividad",
+          "nota": "Comparte aquí tus dos rúbricas de la práctica (la de la maestra y la del niño). No hace falta cuenta: pulsa «+» y pega tus enlaces, compartidos para que cualquiera con el enlace pueda verlos."
+        },
+        {
+          "titulo": "ClassDojo",
+          "url": "https://www.classdojo.com/es-es/",
+          "tipo": "herramienta",
+          "nota": "Gratis para docentes. Clase, familias y porfolio digital en el móvil."
+        },
+        {
+          "titulo": "ClassDojo Portfolios (vídeo)",
+          "url": "https://www.youtube.com/watch?v=jN7RKzlPSn4",
+          "tipo": "video",
+          "nota": "Cómo funciona el porfolio: el alumnado sube foto, vídeo o dibujo y la maestra lo aprueba."
+        },
+        {
+          "titulo": "El portafolio digital (vídeo)",
+          "url": "https://www.youtube.com/watch?v=zHtzdfd-98A",
+          "tipo": "video",
+          "nota": "Qué es un e-porfolio y para qué sirve."
+        },
+        {
+          "titulo": "Rubistar",
+          "url": "https://rubistar.4teachers.org/index.php?skin=es&lang=es",
+          "tipo": "herramienta",
+          "nota": "Banco veterano de rúbricas ya hechas para adaptar."
+        },
+        {
+          "titulo": "CoRubrics",
+          "url": "https://corubrics-es.tecnocentres.org/",
+          "tipo": "herramienta",
+          "nota": "Complemento de Hojas de cálculo de Google para rúbricas con autoevaluación y coevaluación (mejor en cursos mayores)."
+        },
+        {
+          "titulo": "ARASAAC",
+          "url": "https://arasaac.org/",
+          "tipo": "herramienta",
+          "nota": "Pictogramas gratuitos para la rúbrica del niño o la niña."
+        },
+        {
+          "titulo": "Wakelet",
+          "url": "https://wakelet.com/",
+          "tipo": "herramienta",
+          "nota": "Alternativa para porfolios con colecciones de enlaces, más propia de cursos mayores."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-09",
       "titulo": "Gamificación (Tema 6) y la Actividad 2, paso a paso",
       "tema": "Tema 6",

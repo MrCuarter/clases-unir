@@ -1,0 +1,31 @@
+# TIC II · 14-dic-2026 · Evaluar en Infantil: rúbricas, porfolios y ClassDojo
+# Formato: una intervención por línea, «A:» (voz inventada-a) o «B:» (voz andres). Las líneas con # no se leen.
+# Fuente: el resumen de la clase (sin nombres, sin frases de nadie de la clase) y la página de resúmenes.
+A: Hola, y bienvenida, bienvenido a La clase en seis minutos, el resumen en audio de Tecnologías de la Información y la Comunicación Aplicadas a la Educación dos. Hoy repasamos la clase doble del catorce de diciembre, la del Tema cinco.
+B: Un tema muy práctico. Cómo evaluar en Infantil con rúbricas, con porfolios y con una herramienta que vimos en directo, ClassDojo.
+A: Empezamos por lo básico. Una rúbrica tiene tres piezas. Criterios, que dicen qué miras. Niveles, que dicen hasta dónde llega. Y descriptores, que explican cada nivel.
+B: Y aquí va la frase para recordar. Una rúbrica sin descriptores no es una rúbrica. Es una nota camuflada.
+A: ¿Y cuántos criterios pongo?
+B: Como mucho cuatro criterios y cuatro niveles, y centrados en un aspecto concreto. Mejor cuatro niveles que tres, porque con tres es muy fácil refugiarse en el término medio.
+A: Si quieres apuntar otras cosas, como cómo coge la cera o la postura, eso va aparte, como una anotación o una lista de cotejo. No lo metas todo en la misma tabla.
+B: Otro detalle que cuenta mucho. Los descriptores tienen que ser observables. Nada de bien, regular, adecuado, bonito o feo. Tiene que describir algo que se ve.
+A: Y ahora la idea más propia de Infantil. Para la misma tarea hay dos rúbricas.
+B: La de la maestra o el maestro, con tres a cinco criterios, lenguaje técnico y observable, para ver el progreso y decidir el siguiente paso.
+A: Y la del niño o la niña, con dos a cuatro filas, en primera persona, con pictogramas, caritas, colores, pinzas o gomets. Se usa al final, en la asamblea. Los pictogramas los tienes gratis en ARASAAC.
+B: Los pasos para crear una rúbrica son estos. Eliges el criterio, el tipo y los niveles, escribes los descriptores, montas la tabla y la compruebas. Y la vas retocando mientras la usas.
+A: El ejemplo que trabajamos fue el dibujo de la figura humana a los cuatro o cinco años, con tres criterios. El trazo, las partes del cuerpo, y el espacio y el color.
+B: Con unos hitos orientativos que conviene tener en la cabeza. El círculo hacia los tres años, la cruz a los cuatro, el cuadrado entre los cuatro y medio y los cinco, y el triángulo a los cinco y medio. Y la figura humana tipo renacuajo, entre los tres y los cuatro.
+A: Repasemos los errores que más se ven. Descriptores vagos. Poner números o notas en Infantil. Una rúbrica para el niño con texto o con más de cuatro filas. Y sacar conclusiones de un solo dibujo.
+B: Y uno muy importante para tu futuro trabajo. Las fotos y los vídeos del alumnado, mejor no con tu móvil personal.
+A: ¿Y con qué herramientas se hacen las rúbricas?
+B: Rubistar, que es veterana y tiene rúbricas ya hechas para adaptar. CoRubrics, que trabaja sobre hojas de cálculo con autoevaluación y coevaluación, aunque en Infantil no tiene mucho sentido. Y la inteligencia artificial.
+A: De hecho, esa fue la práctica. Con el generador de prompts de la presentación, creas con Gemini, Claude o ChatGPT la rúbrica de la maestra y la del niño para una rutina, por ejemplo lavarse las manos a los tres años, y la compartes en el Padlet de la clase.
+B: Segunda parte, los porfolios. Hay porfolio en papel y porfolio digital, y varios tipos. De evaluación, de reflexión, de muestra y de transición.
+A: En Infantil funcionan muy bien los porfolios manipulativos. Pero si vas a lo digital, la opción más sencilla que vimos es ClassDojo.
+B: Creas la clase, invitas a las familias con un PDF o un código QR, publicas, das puntos y vas llenando el porfolio. El niño o la niña escanea su código, hace una foto de su trabajo, y tú lo apruebas antes de que lo vean las familias.
+A: ¿Y Padlet, Wakelet o Google Sites?
+B: Valen, pero piden más ayuda adulta y encajan mejor en quinto y sexto de primaria. Para Infantil, cuanto más simple, mejor. Escanear y hacer una foto.
+A: Un aviso para el examen, que es escrito. Las preguntas van aplicadas a un aula de Infantil. Por ejemplo, qué tipos de porfolio conoces, cuál usarías en tu aula y por qué. No basta con definir, hay que decidir y justificar.
+B: Recapitulamos en treinta segundos. Uno. Rúbrica con criterios, niveles y descriptores observables, como mucho cuatro y cuatro. Dos. Dos rúbricas, la tuya y la del niño, con pictogramas y en primera persona. Tres. Nada de notas ni de conclusiones con un solo trabajo. Cuatro. ClassDojo, la vía más fácil para un porfolio digital en Infantil.
+A: Y para terminar, la clase acabó con un quiz de veinticinco preguntas en Neural Quiz para repasar todo esto. Lo puedes hacer hasta el veintiuno de diciembre, y el enlace está en la página de resúmenes.
+B: En esa página tienes también la presentación del tema, los vídeos de porfolios y todas las herramientas. Hasta la próxima clase.
