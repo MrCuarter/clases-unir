@@ -92,3 +92,7 @@ summary { color: var(--acento); }
   .heraldo .voz { font-size: 17px; }
   .heraldo .bocadillo { padding: 12px 13px; }
 }
+
+/* Pódcast de la clase */
+.podcast { background: rgba(0, 0, 0, .25); border-color: var(--borde); }
+.podcast-tit { font-family: var(--f-titulo); color: var(--acento); }

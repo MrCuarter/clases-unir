@@ -14,6 +14,14 @@ const TIPOS = { plantilla: "Plantilla", ejemplo: "Ejemplo", herramienta: "Herram
 const CSS = fs.readFileSync(path.join(RAIZ, "public", "estilo.css"), "utf8");
 // Temas por web (14-dic): "fortaleza" viste las páginas de DPG con el aspecto de La Fortaleza (fuentes y arte de su carpeta assets)
 const TEMAS = Object.fromEntries(["fortaleza", "stargate"].map((n) => [n, fs.readFileSync(path.join(RAIZ, "public", `tema-${n}.css`), "utf8")]));
+// Pódcast de cada clase (14-dic): public/podcast/<clave>-<fecha>.mp3 (lo graba podcast/grabar.py). Se sirve desde GitHub Pages de este repo
+// para no tocar la publicación de STARGATE ni de La Fortaleza.
+const PODCAST_URL = "https://mrcuarter.github.io/clases-unir/podcast/";
+const podcast = (clave, fecha) => {
+  const f = path.join(RAIZ, "public", "podcast", `${clave}-${fecha}.json`);
+  return fs.existsSync(f) ? { url: `${PODCAST_URL}${clave}-${fecha}.mp3`, ...JSON.parse(fs.readFileSync(f, "utf8")) } : null;
+};
+const minutos = (s) => `${Math.floor(s / 60)} min${s % 60 ? ` ${s % 60} s` : ""}`;
 const dominio = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
 function validar(a) {
@@ -91,7 +99,7 @@ ${CSS}${a.tema ? TEMAS[a.tema.nombre] : ""}</style>
 
   ${clases.length ? "" : `<p class="bloque">Todavía no hay ninguna clase resumida. Aparecerán aquí después de cada clase en directo.</p>`}
 
-  ${clases.map((c) => `<section class="bloque clase" id="clase-${c.fecha}" data-texto="${esc(`${c.titulo} ${c.tema || ""} ${c.presentacion ? `presentación diapositivas ${c.presentacion.titulo || ""}` : ""} ${(c.resumen || []).join(" ")}`.toLowerCase())}">
+  ${clases.map((c) => `<section class="bloque clase" id="clase-${c.fecha}" data-texto="${esc(`${c.titulo} ${c.tema || ""} ${c.presentacion ? `presentación diapositivas ${c.presentacion.titulo || ""}` : ""} ${podcast(a.clave, c.fecha) ? "podcast pódcast audio escuchar" : ""} ${(c.resumen || []).join(" ")}`.toLowerCase())}">
     <p class="fecha">${esc(fechaLarga(c.fecha))}${c.tema ? ` · ${esc(c.tema)}` : ""}</p>
     <h2>${esc(c.titulo)}</h2>
     ${c.presentacion ? `<a class="presentacion" href="${esc(c.presentacion.url)}" target="_blank" rel="noopener">
@@ -99,6 +107,11 @@ ${CSS}${a.tema ? TEMAS[a.tema.nombre] : ""}</style>
       <span class="titulo">${esc(c.presentacion.titulo || "Ver las diapositivas de esta clase")}</span>
       <span class="dominio">${dominio(c.presentacion.url) === "lafortaleza.mistercuarter.es" ? "Entra con tu cuenta" : "Sin cuenta"} · ${esc(dominio(c.presentacion.url))} ↗</span>
     </a>` : ""}
+    ${(() => { const p = podcast(a.clave, c.fecha); return p ? `<div class="podcast">
+      <p class="podcast-tit"><span aria-hidden="true">🎧</span> La clase en seis minutos <span>· resumen en audio · ${esc(minutos(p.segundos))}</span></p>
+      <audio controls preload="none" src="${esc(p.url)}"></audio>
+      <p class="podcast-nota">Lo esencial y lo que conviene recordar, para escuchar donde quieras. Voces sintéticas.</p>
+    </div>` : ""; })()}
     <button class="copiar" type="button" data-ancla="clase-${c.fecha}">Copiar enlace a esta clase</button>
     ${(c.resumen || []).length ? `<h3>Lo que vimos</h3>
     <ul class="resumen">

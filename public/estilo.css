@@ -55,3 +55,9 @@ summary { cursor: pointer; min-height: 40px; display: flex; align-items: center;
 details .enlaces { margin-top: 8px; }
 .pie { color: var(--suave); font-size: 14px; padding-top: 4px; padding-bottom: 32px; }
 [hidden] { display: none !important; }
+/* Pódcast de la clase (14-dic) */
+.podcast { margin: 4px 0 12px; padding: 12px 14px; border-radius: 12px; background: var(--acento-suave); border: 1px solid var(--borde); }
+.podcast-tit { margin: 0 0 8px; font-weight: 700; }
+.podcast-tit span:last-child { font-weight: 400; color: var(--suave); font-size: 14px; }
+.podcast audio { display: block; width: 100%; min-height: 44px; }
+.podcast-nota { margin: 6px 0 0; font-size: 14px; color: var(--suave); }

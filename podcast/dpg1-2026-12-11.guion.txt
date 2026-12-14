@@ -1,0 +1,33 @@
+# DPG1 · 11-dic-2026 · Reglas, engagement y la Actividad 2
+# Formato: una intervención por línea, «A:» (voz inventada-a) o «B:» (voz andres). Las líneas con # no se leen.
+# Fuente: el resumen de la clase (sin nombres, sin frases de nadie de la clase) y la página de resúmenes.
+A: Hola, y bienvenida, bienvenido a La clase en seis minutos, el resumen en audio de Diseño de Proyectos Gamificados uno. Hoy repasamos la clase doble del once de diciembre.
+B: Una clase con dos partes muy claras. La primera, cómo las reglas de un juego influyen en el engagement de tu alumnado. Y la segunda, la que seguramente más te interesa ahora mismo: la Actividad dos, contada punto por punto.
+A: Empezamos por las reglas. La idea de fondo es esta: las reglas no son una jaula, son un suelo firme. Si el alumnado sabe a qué juega, se atreve a jugar.
+B: Y para eso viene bien recordar tres capas. Los componentes son las piezas: puntos, insignias, cartas. Las mecánicas son las acciones: tirar, elegir, resolver un reto. Y las dinámicas son lo que la gente siente y hace: competir, colaborar, querer mejorar.
+A: Ojo con esto, porque cae en las actividades: las dinámicas no se imponen. Solo se propician. Tú diseñas mecánicas que hacen más probable una dinámica.
+B: El ejemplo de clase lo deja claro. Cuatro estudiantes repasan los verbos irregulares, y cada uno por un motivo distinto: uno por el ranking, otro por su equipo, otro para desbloquear el mapa y otro por la insignia. Misma tarea, cuatro motivaciones.
+A: Vale. Y las reglas, ¿de qué tipos hay?
+B: Cuatro, y conviene que tu juego tenga al menos una regla de cada tipo. Básicas, que dicen cómo se juega. De restricción, que dicen qué no se puede hacer. Condicionales, del tipo si pasa esto, entonces aquello. Y de victoria, que dicen cómo se gana.
+A: El error más típico es olvidar la de restricción. Y un truco que se comentó: ese alumno o alumna que siempre busca la grieta, fíchalo como aliado y que te pruebe el juego antes de lanzarlo.
+B: Más ideas para recordar. Mejor pocas reglas, claras y justas, que una regla nueva por cada problema. Y si te equivocas, respeta lo que ya se ha ganado y aplica el cambio desde ese momento, avisando.
+A: También hablamos de autonomía, y de la falsa autonomía. Con los randomizers de Genially puedes dar sensación de azar y, por dentro, controlar el resultado: trucado, en un orden fijo o ponderado. Tienes el genially en la página de resúmenes y lo puedes reutilizar.
+B: Y para terminar la parte de teoría, la curva de interés. Enganche al principio, una meseta en medio, un revulsivo cuando el interés baja y un cierre, que es obligatorio. Y un aviso: ve retirando poco a poco las recompensas fijas, para no criar mercenarios que solo juegan por el premio.
+A: Vamos con lo práctico. La Actividad dos. Apunta.
+B: Es individual y vale cuatro puntos. Partes de un contexto y un objetivo; puedes reutilizar el de la Actividad uno o cambiarlo.
+A: Primero, al menos una dinámica que quieras conseguir, y la mecánica que la propicia. Por ejemplo, en cálculo mental, premiar la mejora de cada uno y no solo el resultado.
+B: Segundo, tres retos escalonados, alineados con tu objetivo, cada uno con lo que se aprende, un ejemplo, los criterios y sus reglas. Y aquí hay tranquilidad: vale una actividad con tres niveles, tres actividades de dificultad creciente o retos adaptados a niveles distintos. Lo importante es que lo expliques bien.
+A: Tercero, las recompensas. El enunciado pide tres y la rúbrica habla de dos. Haz tres, mezclando tangibles e intangibles, con su descripción y su material.
+B: Y cuarto, dos estrategias concretas para equilibrar el juego, bien explicadas.
+A: Sobre el formato: APA, la plantilla, y un máximo de seis páginas de texto. Las capturas no cuentan; ponlas en un anexo o debajo de cada explicación.
+B: Y si usas inteligencia artificial, que se puede: cítala en APA, guarda el enlace de la conversación, comprueba lo que te diga y no metas nunca datos de tu alumnado.
+A: Una pista más: el gran reto de la Actividad dos en La Fortaleza te adelanta buena parte del trabajo. Si lo has hecho, ya tienes mucho camino andado.
+B: En clase también vimos en directo cómo pasar de una idea a un juego: un juego de notas musicales para segundo de primaria, hecho con Gemini, Google AI Studio y el AI Builder de Genially. Y para publicarlo, Netlify Drop: arrastras el archivo y tienes una web. Si no tienes cuenta, dura una hora; si te haces una cuenta gratuita, se queda para siempre.
+A: Y una novedad del torneo de familias: el punto ya se consigue si hacen el reto todos los miembros de la familia menos uno. El gran reto vale dos puntos, y el máximo son cuatro.
+B: Recapitulamos en treinta segundos.
+A: Uno. Las reglas son un suelo firme: básicas, de restricción, condicionales y de victoria. Pocas, claras y justas.
+B: Dos. Las dinámicas no se imponen; se propician con mecánicas.
+A: Tres. En la Actividad dos: una dinámica con su mecánica, tres retos escalonados, tres recompensas y dos estrategias de equilibrio.
+B: Y cuatro. Seis páginas de texto como máximo, capturas aparte, y la IA, citada.
+A: Todos los enlaces de esta clase están en la página de resúmenes, justo debajo de este audio. Si te queda alguna duda, pregúntala en el foro de la asignatura.
+B: Nos oímos en el próximo resumen. ¡Buen diseño!
