@@ -53,6 +53,24 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
 - Comprobado: 10 tamaños × 2 páginas sin desbordes, zonas de pulsar ≥ 40 px y el personaje cargando. Publicado en web-camino aa32e166.
 - Para deshacerlo: quitar la clave `tema` del JSON de la asignatura y `node generar.mjs`.
 
+## Pódcast «La clase en seis minutos» (14-dic)
+Norberto: «¿Y si preparamos un resumen rollo podcast de la clase? Desde el prisma del estudiante, lo más útil, a recordar». Piloto
+aprobado («Sí, todas») y publicado en las 9 clases (CCD 3, DPG1 2, DPG2 4), de 2 a 5,5 minutos cada uno.
+- **Guion**: `podcast/<clave>-<fecha>.guion.txt`, una intervención por línea, `A:` (voz `inventada-a`) y `B:` (`andres`). Se escribe desde
+  la página (`datos/*.json`, manda) y el `resumen.md` de la grabación en `~/Claude/reuniones/resultados/` (nunca la transcripción).
+  🔴 Sin nombres de nadie ni frases del alumnado, nada de promesas ni problemas de la clase, nada que no esté en las fuentes.
+  Para la voz sintética: sin dos puntos, números en letra, sin símbolos ni URLs, y ojo a lo que suena ambiguo («sin cuenta» = «cincuenta»).
+- **Grabar**: `podcast/grabar_cola.sh '<patrón>'` (de uno en uno; ~12 min de cálculo por pódcast, gratis, con `voz`). `grabar.py`
+  comprueba cada intervención con Whisper y la repite hasta 4 veces; las que pasan se reutilizan (`podcast/_trozos/`, fuera de git).
+  🔴 No juzgar el audio entero con Whisper: en audios largos se inventa huecos y repeticiones. Se comprueba frase a frase.
+  Pronunciación de nombres ingleses: `~/Herramientas/AI-Lab/refs/es-ES/pronunciacion.json` (ampliado hoy; vale también para el pódcast diario).
+- **Publicar**: el MP3 va en `public/podcast/` → GitHub Pages de este repo (`PODCAST_URL`); `generar.mjs` pone el reproductor en la clase
+  si existe `public/podcast/<clave>-<fecha>.json`. Después, publicar la página de cada web como siempre.
+- **Clase nueva**: guion → `grabar_cola.sh` → push aquí → `node generar.mjs` → publicar la web. Commits del 14-dic: 6211ef1, de1c1c1,
+  8db9ecd, 01228e3 (aquí), 243bddec (STARGATE), 5da1b48c y f590084b (La Fortaleza).
+- Errores hallados y arreglados: el motor se saltaba texto tras dos puntos y entraba en bucle («poco a poco» ×7) → segunda comprobación
+  con Whisper; la comprobación marcaba fallo en «treinta» porque Whisper escribe «30» → normaliza cifras.
+
 ## Comprobado (5-dic)
 - CCD con la clase del 25-nov: sin desbordes ni zonas de pulsar de menos de 40 px en 320×640, 360×740, 375×667, 390×844, 412×915,
   430×932, 740×360, 768×1024, 1024×768 y 1366×768; claro y oscuro; buscador probado.
