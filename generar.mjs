@@ -13,7 +13,7 @@ const fechaCorta = (iso) => { const d = new Date(iso + "T12:00:00"); return `${d
 const TIPOS = { plantilla: "Plantilla", ejemplo: "Ejemplo", herramienta: "Herramienta", lectura: "Lectura", tutorial: "Tutorial", video: "Vídeo", actividad: "Actividad", perfil: "Perfil", cancion: "Canción", enlace: "Enlace" };
 const CSS = fs.readFileSync(path.join(RAIZ, "public", "estilo.css"), "utf8");
 // Temas por web (14-dic): "fortaleza" viste las páginas de DPG con el aspecto de La Fortaleza (fuentes y arte de su carpeta assets)
-const TEMAS = { fortaleza: fs.readFileSync(path.join(RAIZ, "public", "tema-fortaleza.css"), "utf8") };
+const TEMAS = Object.fromEntries(["fortaleza", "stargate"].map((n) => [n, fs.readFileSync(path.join(RAIZ, "public", `tema-${n}.css`), "utf8")]));
 const dominio = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
 function validar(a) {
@@ -30,7 +30,7 @@ function validar(a) {
   }
   const t = a.tema;
   if (t && !TEMAS[t.nombre]) err.push(`tema desconocido: ${t.nombre}`);
-  if (t?.personaje && !/^\.\.\/assets\/img\/personajes\/[a-z_]+\.webp$/.test(t.personaje.img || "")) err.push(`imagen de personaje que no vale: ${t.personaje.img}`);
+  if (t?.personaje && !/^\.\.\/assets\/img\/(personajes|capitan)\/[a-z_]+\.(webp|png)$/.test(t.personaje.img || "")) err.push(`imagen de personaje que no vale: ${t.personaje.img}`);
   if (err.length) throw new Error(`${a.clave}: ${err.join(" · ")}`);
 }
 
@@ -69,7 +69,7 @@ ${CSS}${a.tema ? TEMAS[a.tema.nombre] : ""}</style>
       <p class="voz">${esc(a.tema.personaje.voz)}</p>
       <p class="firma">${esc(a.tema.personaje.nombre)}</p>
     </div>
-    <img src="${esc(a.tema.personaje.img)}" alt="${esc(a.tema.personaje.nombre.split(",")[0])}" width="505" height="1040" decoding="async">
+    <img src="${esc(a.tema.personaje.img)}" alt="${esc(a.tema.personaje.nombre.split(",")[0])}" width="${a.tema.personaje.ancho || 505}" height="${a.tema.personaje.alto || 1040}" decoding="async">
   </div>` : ""}
 </header>
 <main>

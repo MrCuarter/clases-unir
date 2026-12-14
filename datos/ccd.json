@@ -8,6 +8,16 @@
   "nombre": "Creación de Contenidos, Mobile Learning y Gamificación en el Aula",
   "master": "Máster en Tecnología Educativa y Competencias Digitales (MUTECD) · curso 2026-27",
   "aviso": "Aquí tienes lo que vemos en cada clase en directo y todos los enlaces que comparto. Guarda esta página: se actualiza después de cada clase.",
+  "tema": {
+    "nombre": "stargate",
+    "personaje": {
+      "img": "../assets/img/capitan/tablet.png",
+      "ancho": 478,
+      "alto": 640,
+      "nombre": "El Capitán",
+      "voz": "Registro cada sesión en esta bitácora: lo que vimos y todos los enlaces que compartimos. Guárdala, Comandante: la pongo al día después de cada directo."
+    }
+  },
   "siempre": [
     {
       "titulo": "Plantilla de ePortfolio (Genially)",

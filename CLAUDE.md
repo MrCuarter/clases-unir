@@ -44,10 +44,14 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
   `estilo.css` (siempre oscuro: Cinzel, piedra y oro; DPG2 con el estandarte granate de su piel bárbara) y un personaje con bocadillo
   en la cabecera: **Correo** (`correo_escribe_hd`) en DPG1 y **Thrainne** (`thrainne_bienvenida_hd`) en DPG2. Fuentes, textura y
   personajes se cargan de `../assets/` de La Fortaleza (no se copian): por eso se ven en local con el servidor `fortaleza-web`
-  (8793, `/DPG1_PER16292/`), no con el 8827. CCD y TIC II, sin tema (aspecto de siempre).
-- Para cambiar el personaje: otra imagen de `web-camino/assets/img/personajes/` (la validación solo admite esa carpeta).
+  (8793, `/DPG1_PER16292/`), no con el 8827. TIC II, sin tema (aspecto de siempre).
+- **CCD lleva el tema «STARGATE»** (14-dic, «haz lo mismo en stargate»): `public/tema-stargate.css` (Unbounded y DMSans, azul noche,
+  turquesa y ámbar, estrellas) y **el Capitán** con su tableta (`../assets/img/capitan/tablet.png`, 478×640: `ancho`/`alto` en el JSON)
+  en un bocadillo «◉ BITÁCORA» que llama «Comandante» al alumnado, como la web. Se ve en local con `stargate-web` (8791, `/PER16450/`).
+  Comprobado en los 10 tamaños; publicado en web-stargate b0452aae.
+- Para cambiar el personaje: otra imagen de `assets/img/personajes/` o `assets/img/capitan/` de su web (la validación solo admite esas carpetas).
 - Comprobado: 10 tamaños × 2 páginas sin desbordes, zonas de pulsar ≥ 40 px y el personaje cargando. Publicado en web-camino aa32e166.
-- Para deshacerlo: quitar la clave `tema` de los dos JSON y `node generar.mjs`.
+- Para deshacerlo: quitar la clave `tema` del JSON de la asignatura y `node generar.mjs`.
 
 ## Comprobado (5-dic)
 - CCD con la clase del 25-nov: sin desbordes ni zonas de pulsar de menos de 40 px en 320×640, 360×740, 375×667, 390×844, 412×915,
