@@ -1,0 +1,31 @@
+# CCD · 2026-12-09 · Juegos en el aula, de la mesa a Gimkit, Blooket, Flippity y Neural Quiz
+# Fuente: el resumen de la clase (sin nombres) y la página de resúmenes
+A: Hola, y bienvenida, bienvenido a La clase en seis minutos, el resumen en audio de Creación de Contenidos, Mobile Learning y Gamificación en el Aula. Hoy repasamos la clase del nueve de diciembre.
+B: Una clase para jugar y para llevarte muchas ideas. Del juego de mesa al aula, y de ahí a cuatro herramientas, Gimkit, Blooket, Flippity y Neural Quiz.
+A: Empezamos por la idea de fondo. Puedes adaptar juegos que ya conoces, cambiando una regla, una carta o una casilla, para que enseñen un contenido concreto. No hace falta inventar el juego desde cero.
+B: En directo se jugó a Gimkit y a Blooket. Un aviso importante. Los códigos de partida caducan, así que en la página de resúmenes solo hay las webs.
+A: Lo que tienes que hacer es crear tu propia partida cuando la necesites. Y de paso practicas antes de llevarlo al aula, que es cuando mejor se aprende cómo funciona cada una.
+B: Cada herramienta encaja en un momento. Gimkit y Blooket, para jugar en directo con la clase. Flippity, para convertir en juego un material que ya tienes. Y Neural Quiz, para crear cuestionarios y exportarlos.
+A: Siguiente herramienta, Flippity. Convierte una hoja de cálculo de Google en un juego. Puede ser un Jeopardy, unas tarjetas o una ruleta, y tu alumnado juega con el contenido que tú has escrito.
+B: Tienes el tutorial en vídeo para empezar, también en la página de resúmenes. Es una opción muy cómoda si ya trabajas con Google Sheets, porque tu material vive en una hoja de cálculo.
+A: Y Neural Quiz. Genera un cuestionario con inteligencia artificial y lo exporta a varias plataformas, como Blooket o Gimkit, o lo convierte en un juego. Es una forma rápida de pasar de un tema a un cuestionario listo para jugar.
+B: Tiene una capa gratuita de inteligencia artificial, aunque limitada. Y si necesitas más, permite usar tu propia clave, por ejemplo la de Gemini, que tiene una versión gratuita.
+A: Si quieres seguir leyendo, dos libros. Play Like a Pirate y Explore Like a Pirate. Los dos aparecen recomendados en la página de resúmenes, por si quieres más ideas para tu aula.
+B: Ahora lo que tienes que hacer. El reto de STARGATE de Ludo. El reto principal es un juego digital creado por ti, entero.
+A: Y el reto relámpago es encontrar un juego que ya exista. Lo bueno es que vale el mismo enlace para los dos retos, así que no tienes que hacer el trabajo dos veces.
+B: En clase se practicó creando un juego con la inteligencia artificial de Genially, y ese juego se entrega como reto en STARGATE.
+A: Ahora, un problema frecuente. Si no te quedan créditos de inteligencia artificial en Genially, es probable que no hayas aceptado la invitación al equipo MUTECD.
+B: Esa invitación llega al correo de Comunidad UNIR. Búscala y acéptala. Los créditos del equipo se comparten, así que sin esa invitación no ves el equipo.
+A: Entra con el inicio de sesión de la UNIR, el mismo que usas en el campus. Y si no aparece nada, escribe a tu mentora, porque la gestión puede tardar de tres a cuatro días.
+B: Un detalle útil. El equipo tiene limitada la generación de imágenes, pero los juegos con inteligencia artificial no dan problema.
+A: Eso significa que puedes crear en un sitio y moverlo a otro sin perder lo ya compartido.
+B: Y los geniallys se pueden mover entre tu espacio y el del equipo sin que cambie su enlace.
+A: Una idea más para tu aula. Diciembre en juego, un calendario con un juego nuevo cada día, del uno al treinta y uno de diciembre.
+B: Juégalo, hazlo tuyo y compártelo. Es una buena fuente de ideas para tus propios juegos y para tu aula. Cada día se publica el juego en Instagram, y tienes el calendario y el perfil en la página de resúmenes.
+A: Recapitulamos en treinta segundos.
+B: Uno. Adapta juegos que ya conoces, cambiando una regla, una carta o una casilla.
+A: Dos. Gimkit y Blooket, con tu propia partida. Flippity, desde una hoja de cálculo. Neural Quiz, con cuestionarios que se exportan.
+B: Tres. En el reto de Ludo, principal, un juego digital tuyo, y relámpago, uno que ya exista. Vale el mismo enlace.
+A: Y cuatro. Si no tienes créditos de Genially, acepta la invitación del equipo MUTECD o habla con tu mentora.
+B: Todos los enlaces de esta clase están en la página de resúmenes, justo debajo de este audio. Si te queda alguna duda, pregúntala en el foro de la asignatura.
+A: Nos oímos en el próximo resumen. ¡Y a jugar mucho!

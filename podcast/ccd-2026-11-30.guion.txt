@@ -1,0 +1,33 @@
+# CCD · 2026-11-30 · Evaluar con rúbricas, coRubrics en Google Sheets
+# Fuente: el resumen de la clase (sin nombres) y la página de resúmenes
+A: Hola, y bienvenida, bienvenido a La clase en seis minutos, el resumen en audio de Creación de Contenidos, Mobile Learning y Gamificación en el Aula. Hoy repasamos la clase del treinta de noviembre.
+B: Una clase muy práctica y muy útil para tu aula. Primero, qué hay que entregar para aprobar. Y después, cómo evaluar con rúbricas usando coRubrics, una herramienta que vive dentro de Google Sheets y que puedes empezar a usar hoy mismo.
+A: Empezamos por lo que importa. Para aprobar hay que entregar las dos actividades, la imagen con inteligencia artificial y el paisaje de aprendizaje.
+B: Cada una, con su reflexión en el ePortfolio. El resto de STARGATE es voluntario, así que no te agobies si no llegas a todo.
+A: Un recordatorio más. El ticket de salida es cien por cien anónimo. Contéstalo también si ves la clase en diferido, que tu respuesta cuenta igual y nadie sabrá quién contestó qué.
+B: Pasamos a la evaluación. En el vídeo del tema, evaluar se presentaba como medir a tiempo, con criterios claros, para saber si el aprendizaje va por buen camino y poder corregir el rumbo antes de que sea tarde.
+A: Y eso se concreta en una rúbrica. Una buena rúbrica tiene criterios, que son lo que se evalúa. Y tiene cuatro niveles, para evitar el punto medio.
+B: Además lleva pesos, porque no todos los criterios valen lo mismo. Y descriptores, que son el texto que explica cada nivel.
+A: Aquí está la clave. Un buen descriptor dice cómo mejorar, no se queda en mal, regular o bien. Tiene que dar pistas concretas, para que cada estudiante sepa qué hacer en su siguiente intento.
+B: En clase se pusieron ejemplos con una infografía del ciclo del agua y con las restas con llevadas. Piensa en una actividad tuya y prueba a escribir así los niveles.
+A: Y recuerda que la rúbrica sirve a tu alumnado antes de la entrega, no solo después. Si la conocen de antemano, saben qué se espera de ellos y cómo mejorar.
+B: Y adapta la rúbrica a la edad. Para los más pequeños, una versión sencilla, y en infantil, con caritas o emojis. La misma rúbrica, con un lenguaje que cada edad entienda.
+A: Ahora coRubrics. Es una extensión gratuita de Google Sheets, y la encuentras siempre en el menú Extensiones. En clase se enseñó la versión antigua, y se anunció una web nueva que se verá más adelante.
+B: El proceso va así. Primero creas la plantilla, que trae pestañas para la rúbrica, el alumnado y el profesorado.
+A: Después generas la rúbrica con inteligencia artificial, con un prompt en Gemini, y la llevas a la hoja de cálculo.
+B: El siguiente paso es importar a tu alumnado desde Google Classroom, y crear el formulario, que se envía por correo.
+A: Ese formulario reúne la autoevaluación, la coevaluación y la nota docente. Los pesos de cada una los puedes cambiar, según lo que te interese que cuente más en tu aula.
+B: El formulario detecta por el correo si quien responde es docente, estudiante o se está autoevaluando. Así el resultado combina las tres miradas.
+A: Y qué sacas al final. Dianas de evaluación, un correo a cada estudiante con su resultado y la publicación de las notas en Classroom.
+B: Un apunte práctico. Puedes usarlo en tu trabajo, pero se comentó que una rúbrica copiada tal cual no cuenta como trabajo propio extra. Adáptala a tu contexto y a la edad de tu alumnado.
+A: Último bloque, las imágenes para la actividad. Si en Genially no puedes generar con inteligencia artificial, tienes los avatares y personajes de Genially.
+B: Otras opciones. Leonardo, que da unas veinte imágenes al día gratis, o Gemini. Y dos bancos de Genially, uno de personajes y otro de imágenes y elementos.
+A: Y si tu actividad lleva personajes, piensa en quién es el dueño de esa imagen.
+B: Y un aviso importante. Ojo con los personajes que tienen derechos de autor. Evítalos en tu actividad, y usa material propio o con permiso.
+A: Recapitulamos en treinta segundos.
+B: Uno. Para aprobar, las dos actividades, cada una con su reflexión en el ePortfolio.
+A: Dos. Una buena rúbrica tiene criterios, cuatro niveles, pesos y descriptores que dicen cómo mejorar.
+B: Tres. coRubrics, desde el menú Extensiones de Google Sheets, junta autoevaluación, coevaluación y nota docente.
+A: Y cuatro. Para tus imágenes, Genially, Leonardo o Gemini, y sin personajes con derechos.
+B: Todos los enlaces de esta clase están en la página de resúmenes, justo debajo de este audio. Si te queda alguna duda, pregúntala en el foro de la asignatura.
+A: Nos oímos en el próximo resumen. ¡Que tengas una buena evaluación!

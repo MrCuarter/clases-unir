@@ -1,0 +1,31 @@
+# DPG2 · 10-dic-2026 · Resolución de la Actividad 3, Neural Quiz y apps educativas con IA
+# Fuente: el resumen de la clase (sin nombres) y la página de resúmenes
+A: Hola, y bienvenida, bienvenido a La clase en seis minutos, el resumen en audio de Diseño de Proyectos Gamificados dos. Hoy repasamos la clase del diez de diciembre.
+B: Una clase con tres bloques. La resolución de la Actividad tres, una demo de Neural Quiz, y cómo crear tu propia app educativa con inteligencia artificial.
+A: Empezamos con el onboarding narrativo. Se vio el vídeo del Endurance, remasterizado con inteligencia artificial, con Claude, Magnific y ElevenLabs.
+B: La idea que conviene recordar es la diferencia con un tráiler. Un tráiler engancha, pero no cuenta la historia. Un onboarding narrativo sí la cuenta, y deja ganas de saber más. Tras verlo, no se explicaron las mecánicas, precisamente para dejar al alumnado con curiosidad.
+A: Pasamos a Neural Quiz, que se vio en directo. Es un juego cooperativo con objetos de ayuda, que se juega cada uno desde su pantalla. Sirve para repasar contenidos de una forma mucho más viva que un cuestionario normal.
+B: Puedes crear un cuestionario con inteligencia artificial indicando el tema, la edad, el número de preguntas, el idioma y la dificultad. Incluso un tono o una historia para las preguntas, de modo que el cuestionario parezca parte de tu proyecto.
+A: Después lo guardas en una biblioteca y lo exportas a Google Slides y a Blooket. Así lo reutilizas en otras herramientas.
+B: Un consejo. Revisa siempre las preguntas que genera la inteligencia artificial, porque alguna puede salir mal planteada.
+A: Además, tiene informes por pregunta y por estudiante. Te dicen qué preguntas fallan más y cómo va cada persona. Es información muy útil para decidir qué repasar. Y también puedes importar cuestionarios que ya tengas, para no empezar de cero.
+B: Y hay una tarea, un juego de Neural Quiz sobre la evacuación. Está en la página de resúmenes. Pásate por él antes de la siguiente clase y comprueba cómo se siente un juego cooperativo desde el lado del alumnado.
+A: Pasamos a la Actividad tres. Se entregaron cuarenta trabajos entre el nueve y el diez, con una media de nueve con sesenta y tres.
+B: Brillaron tres cosas en los mejores trabajos. La narrativa ligada al contenido, el feedback con mensaje, y los sistemas sin penalizaciones ni rankings.
+A: Y ahora lo más útil para el examen y para el trabajo fin de máster. Un feedback con un mensaje concreto, no solo acierto o error.
+B: Espíritu crítico. Señala un límite real de tu propuesta y explica cómo lo resolverías.
+A: Prueba tus enlaces públicos en una ventana de incógnito, para comprobar que se abren sin tu sesión. Un enlace que no abre es un trabajo que no se puede evaluar. Y cada referencia, con su cita en el texto.
+B: Si has usado inteligencia artificial, también se cita, en APA siete. Y las capturas, sin datos personales. Revísalas una a una antes de entregar.
+A: Y dosifica el primer día, como se ha repetido en varias clases. No lo cuentes todo de golpe. Mejor un primer día sencillo y que la complejidad llegue poco a poco.
+B: Un truco de Genially. Usa una única página de error con la interacción Volver atrás, y siempre te devuelve a la pregunta de la que venías.
+A: Y un aviso que ahorra mucho tiempo. Con las preguntas interactivas, la acción de ir a página solo funciona si hay temporizador.
+B: Y el último bloque. Crear tu propia app educativa con Claude, Gemini o Google AI Studio, y publicarla gratis arrastrando un zip a Netlify Drop.
+A: Si le das contexto, por ejemplo una carpeta con tus materiales, el resultado cambia por completo. Cuanto más claro le des lo que necesitas, menos tendrás que corregir después. En la página tienes La Legión del Número, una app de matemáticas adaptativa hecha en clase.
+B: La próxima y última clase es la explicación del examen. Vota en GamificaPro qué quieres ver.
+A: Recapitulamos en treinta segundos.
+B: Uno. Un onboarding narrativo cuenta la historia, y un tráiler no.
+A: Dos. Neural Quiz crea cuestionarios con inteligencia artificial, y conviene revisarlos.
+B: Tres. Para el examen y el trabajo fin de máster, feedback concreto, espíritu crítico, enlaces probados y citas, también de la inteligencia artificial.
+A: Y cuatro. Con contexto, puedes crear tu propia app educativa y publicarla gratis. Y recuerda votar en GamificaPro.
+B: Todos los enlaces de esta clase están en la página de resúmenes, justo debajo de este audio. Si te queda alguna duda, pregúntala en el foro de la asignatura.
+A: Nos oímos en el próximo resumen. ¡Buen diseño!

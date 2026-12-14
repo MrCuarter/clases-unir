@@ -1,0 +1,32 @@
+# CCD · 2026-11-25 · Paisajes de aprendizaje en Genially y Google Classroom
+# Fuente: el resumen de la clase (sin nombres) y la página de resúmenes
+A: Hola, y bienvenida, bienvenido a La clase en seis minutos, el resumen en audio de Creación de Contenidos, Mobile Learning y Gamificación en el Aula. Hoy repasamos la clase del veinticinco de noviembre.
+B: Una clase con tres bloques. Primero, las dudas de la Actividad dos. Después, cómo montar un paisaje de aprendizaje en Genially. Y por último, Google Classroom, con varios ajustes que te van a ahorrar mucho tiempo.
+A: Empezamos por la Actividad dos. Lo primero que conviene tener claro es que la matriz de programación y el paisaje son dos entregables distintos.
+B: La matriz es de uso interno. Puedes hacerla en Word y la nota no cambia, porque lo que cuenta es el contenido. El diseño del paisaje es lo que más pesa.
+A: Sobre la evaluación del paisaje, tienes libertad. Puedes evaluar con una rúbrica, con los resultados de las actividades o con una lista de cotejo.
+B: Con la temporalización pasa lo mismo. Pueden ser sesiones en clase o dos semanas en casa. Lo importante es que le sirva a tu contexto real.
+A: Dos detalles de formato. Pon siempre un índice, salvo que tu documento tenga una o dos páginas. Y el documento que entregues va en español, aunque el paisaje esté en otro idioma.
+B: Pasamos a Genially. Un paisaje no se navega en línea recta, así que ponlo en modo microsite y añade botones para volver.
+A: Y ojo con los enlaces a la última página. Son páginas fijas. Si añades o quitas páginas, se descolocan y tendrás que revisarlos uno por uno.
+B: Otro aviso importante, los derechos de autor. En clase se transformó una plantilla con personajes de Pokémon en Domadores de criaturas, justo para no usar personajes con copyright.
+A: Tienes las dos plantillas en la página de resúmenes. La de Pokémon, solo para tu aula. La de Domadores de criaturas, que es reutilizable desde el menú de los tres puntos.
+B: Y si quieres ver cómo queda un paisaje terminado, hay ejemplos de matriz y paisaje, entre ellos el viaje del Endurance, uno para el equipo docente y otro para el alumnado.
+A: Por si dudas de cómo llevarlo a tu área, un ejemplo para Educación Física. Proyectas el paisaje en clase, el grupo vota la misión y la hacéis en el patio.
+B: Ahora Google Classroom. Primer ajuste recomendado, quitar las notificaciones por correo. Y que solo el profesorado pueda publicar en el tablón.
+A: El tablón, solo para avisos. Las tareas, en la pestaña de Tareas, porque así a tu alumnado le salen en el calendario. Y un código QR de invitación, impreso, para que entren rápido.
+B: Una idea de organización que se comentó. Trabajar por semanas, con una sección llamada Esta semana, que renombras con las fechas cuando termina.
+A: Para darle personalidad, un banner animado. Lo haces en Canva con el formato de banner de Google Classroom, lo descargas como imagen animada de menos de cinco megas y lo subes como foto del tema. A veces falla a la primera, insiste.
+B: En las tareas, usa la opción de hacer una copia para cada estudiante. Si solo pueden ver, no editan. Y si todos editan el mismo archivo, se pisan unos a otros.
+A: Esa opción también sirve para diferenciar. La misma tarea con tres Genially de distinto nivel, y cada versión asignada solo a quien le corresponda.
+B: Y las rúbricas. Ahora puedes generarlas con inteligencia artificial dentro de Classroom, y al corregir se abre la rúbrica a un lado de la entrega.
+A: También se enseñaron los Gems de Gemini, por ejemplo un corrector de inglés que da pistas. Eso sí, muchas de estas opciones solo existen en cuentas educativas. La cuenta personal de Google no tiene el enlace directo a Meet ni las novedades de inteligencia artificial.
+B: Y una novedad de STARGATE. Se abre el Zoco, donde puedes comprar, cambiar cromos y poner cosas a la venta.
+A: Si no ves tu nave, entra con la cuenta de Google con la que la creaste, o pregúntale a Nebula.
+B: Recapitulamos en treinta segundos.
+A: Uno. Matriz y paisaje son dos entregables distintos, y el diseño del paisaje es lo que más pesa.
+B: Dos. En Genially, modo microsite, botones para volver y mucho cuidado con los enlaces a la última página.
+A: Tres. Usa material propio o con permiso, y nada de personajes con derechos de autor.
+B: Y cuatro. En Classroom, una copia para cada estudiante y rúbricas con inteligencia artificial, si tu cuenta es educativa.
+A: Todos los enlaces de esta clase están en la página de resúmenes, justo debajo de este audio. Si te queda alguna duda, pregúntala en el foro de la asignatura.
+B: Nos oímos en el próximo resumen. ¡Buen diseño!

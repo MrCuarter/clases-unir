@@ -14,7 +14,12 @@ WHISPER = os.path.expanduser("~/Claude/reuniones/modelos/ggml-large-v3-turbo.bin
 PRON = json.load(open(os.path.expanduser("~/Herramientas/AI-Lab/refs/es-ES/pronunciacion.json"), encoding="utf-8"))
 
 
+NUM = {"1": "uno", "2": "dos", "3": "tres", "4": "cuatro", "5": "cinco", "6": "seis", "7": "siete", "8": "ocho", "9": "nueve", "10": "diez",
+       "11": "once", "12": "doce", "14": "catorce", "15": "quince", "16": "dieciseis", "20": "veinte", "30": "treinta", "40": "cuarenta", "50": "cincuenta"}
+
+
 def palabras(t):
+    t = re.sub(r"\d+", lambda m: f" {NUM.get(m.group(), m.group())} ", t)   # Whisper escribe «30» donde el guion dice «treinta»
     t = unicodedata.normalize("NFD", t.lower())
     t = "".join(c for c in t if unicodedata.category(c) != "Mn")
     return re.findall(r"[a-z0-9]+", t)
