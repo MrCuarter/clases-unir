@@ -306,6 +306,49 @@
         "url": "https://view.genially.com/6a1f50a28e80f5aac1f5d0f1",
         "titulo": "Clase 18 · Resolución de la Actividad 3"
       }
+    },
+    {
+      "fecha": "2026-12-14",
+      "titulo": "Última clase: cómo será el examen, sorteo de licencias de Genially y vídeo con IA",
+      "tema": "Examen y cierre",
+      "presentacion": {
+        "url": "https://view.genially.com/6a25885ec150f8ce59e12bc6",
+        "titulo": "Clase 20 · FINAL"
+      },
+      "resumen": [
+        "Examen: vale el 60 % de la nota (el otro 40 %, trabajos, clases y tests). Son dos preguntas de 5 puntos; cada una tiene una cuestión teórica (1,5) y una práctica (3,5), y la parte práctica pesa 7 de 10. Dura 90 minutos y es de libro abierto. Ya no hay cuestión de reflexión.",
+        "Sin IA generativa ni chatbots durante el examen (tampoco el resumen de IA de Google: Smowl detecta las páginas y hace capturas). Quitar el fondo a una imagen con IA, en Genially o Canva, sí vale.",
+        "Qué se valora: coherencia, justificar tus decisiones (no hay respuesta correcta, sino bien o mal justificada), claridad al redactar y ortografía.",
+        "Consejos: lleva preparados tu banco de personajes, insignias y plantillas; reutiliza y duplica lo que ya tienes (en Genially, duplica el día del examen para que la fecha de creación sea la del examen); pon los enlaces en acceso público y pruébalos con un perfil de invitado; y haz capturas de pantalla como salvavidas. No pierdas tiempo en detalles como el personaje perfecto o el mapa.",
+        "Ejemplos de preguntas: elegir una plataforma de gestión y argumentarlo, gamificar sin dispositivos (displays, un mapa que se desbloquea, cartas físicas, monedas como piedras de colores) y narrativa (meseta de interés, giro a mitad de gamificación, misiones con contexto narrativo).",
+        "Dudas resueltas: por qué no sale «reiniciar» en Genially (solo ordena) y cómo hacer vídeos con IA con Claude Code (Suno, Magnific y OpenArt, ElevenLabs y FFmpeg).",
+        "Sorteo de dos licencias anuales de Genially (Expert), en la tienda de GamificaPro: boletos con un 50 % de descuento para las 20 primeras compras. El sorteo se hace en directo, grabado, en Nochebuena (24 de diciembre).",
+        "En directo se lanzó un vídeo de despedida hecho con Claude Code, Suno y Magnific/OpenArt: ya está terminado, míralo abajo."
+      ],
+      "enlaces": [
+        {
+          "titulo": "El viaje no ha hecho más que empezar · el vídeo de despedida de DPG2",
+          "url": "https://youtu.be/ubLz3-XRNqM",
+          "tipo": "video",
+          "nota": "Hecho con Claude Code, Suno y Magnific/OpenArt."
+        },
+        {
+          "titulo": "El sorteo de las licencias de Genially, en GamificaPro",
+          "url": "https://gamificapro.mistercuarter.es/embed/lottery/OSvfKvWb9oOMkU8S5MH7/V27Q1CeMJvX4zb34DXLN",
+          "tipo": "enlace",
+          "nota": "Los boletos se compran en la tienda de GamificaPro, con tu cuenta."
+        },
+        {
+          "titulo": "Banco de personajes (Characters)",
+          "url": "https://view.genially.com/63f37fb03895e8001104b9ba",
+          "tipo": "plantilla"
+        },
+        {
+          "titulo": "Elementos de creación",
+          "url": "https://view.genially.com/622af1f0d300dc00123a1da5",
+          "tipo": "plantilla"
+        }
+      ]
     }
   ]
 }

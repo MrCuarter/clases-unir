@@ -50,6 +50,45 @@
   ],
   "clases": [
     {
+      "fecha": "2026-12-14",
+      "titulo": "El progreso se toca: puntos, niveles y muescas",
+      "tema": "Mecánicas básicas",
+      "presentacion": {
+        "url": "https://lafortaleza.mistercuarter.es/clase.html?per=dpg1-2026-27&s=c12&diferido=1",
+        "titulo": "DPG1 · Clase 12 en La Fortaleza: el progreso se toca"
+      },
+      "resumen": [
+        "Examen: hay 7 modelos para la convocatoria ordinaria y 7 para la extraordinaria. Se puede hacer desde casa o en sede, con la fecha a elegir (se puede cambiar hasta una semana antes) y sin auriculares ni tapones. Habrá una sesión entera sobre el examen.",
+        "Randomizer trucado de Genially: modos tarjeta y ruleta, resultado forzado, orden forzado, ponderado (peso 0 = no sale nunca), teclas secretas, sin repetir y guardado de tiradas.",
+        "Actividad 1: cita la IA en APA 7 (pídele a la propia IA cómo citarla), comparte bien los enlaces y pruébalos en una ventana de incógnito o con un perfil de invitado: en un examen, un enlace mal compartido arruina la nota.",
+        "Consejo de diseño: si una pregunta bloquea el avance, activa «repetir hasta el acierto» (con «no se repetirán» el alumno queda atrapado) y añade un elemento de «Error» que desaparezca a los 15 segundos para que nadie conteste al tuntún.",
+        "Punto, mecánica y dinámica: el punto es el componente, ganar puntos es la mecánica (las reglas) y lo que hace la persona para conseguirlos es la dinámica. Los puntos solo suben, como la edad; la moneda se gasta.",
+        "Mecánicas básicas: subir de nivel, acumular puntos, superar retos, competir y cooperar (más cooperación en edades pequeñas), ver el progreso e insignias. Ejemplo para un proyecto de historia: progreso medido por años, niveles con nombres temáticos (archivero, historiador) y puntos con nombre propio.",
+        "En La Fortaleza: las ventajas de nivel y el «viento a favor» (más leguas en la misión semanal si vas tres niveles o más por debajo de la mediana). Las ventajas de nivel se ven en Recompensas → «Tu nivel», y ahí también las leguas que te faltan para el siguiente.",
+        "Torneo por familias: se relajó la regla para que hubiera ganador y quedó explicado en una diapositiva. Ganó la familia El Agarra, con 9 puntos.",
+        "Tarea: «Busca tu muesca» (mira tu nivel y las leguas que faltan para el siguiente). Si en clase no la encontrabas, ya está arreglado: entra en La Fortaleza y mira Recompensas → «Tu nivel»."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Granuja · randomizer trucado (escaparate)",
+          "url": "https://view.genially.com/6b1c0029c5dc6f71a9119e97",
+          "tipo": "ejemplo"
+        },
+        {
+          "titulo": "Randomizers trucados y ponderados (puedes reutilizarlo)",
+          "url": "https://view.genially.com/69aa76cdf4f5fff0a447e78c",
+          "tipo": "plantilla",
+          "nota": "El de la clase del 11-dic."
+        },
+        {
+          "titulo": "Tu nivel y tus leguas, en La Fortaleza",
+          "url": "https://lafortaleza.mistercuarter.es/",
+          "tipo": "enlace",
+          "nota": "Entra con tu cuenta y ve a Recompensas → «Tu nivel»."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-11",
       "titulo": "Reglas, engagement y la Actividad 2",
       "tema": "Clase doble",
