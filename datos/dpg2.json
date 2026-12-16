@@ -323,7 +323,8 @@
         "Ejemplos de preguntas: elegir una plataforma de gestión y argumentarlo, gamificar sin dispositivos (displays, un mapa que se desbloquea, cartas físicas, monedas como piedras de colores) y narrativa (meseta de interés, giro a mitad de gamificación, misiones con contexto narrativo).",
         "Dudas resueltas: por qué no sale «reiniciar» en Genially (solo ordena) y cómo hacer vídeos con IA con Claude Code (Suno, Magnific y OpenArt, ElevenLabs y FFmpeg).",
         "Sorteo de dos licencias anuales de Genially (Expert), en la tienda de GamificaPro: boletos con un 50 % de descuento para las 20 primeras compras. El sorteo se hace en directo, grabado, en Nochebuena (24 de diciembre).",
-        "En directo se lanzó un vídeo de despedida hecho con Claude Code, Suno y Magnific/OpenArt: ya está terminado, míralo abajo."
+        "En directo se lanzó un vídeo de despedida hecho con Claude Code, Suno y Magnific/OpenArt: ya está terminado, míralo abajo.",
+        "Ha sido un placer acompañaros en DPG2. Para seguir en contacto, aquí tenéis mis redes."
       ],
       "enlaces": [
         {
@@ -347,6 +348,21 @@
           "titulo": "Elementos de creación",
           "url": "https://view.genially.com/622af1f0d300dc00123a1da5",
           "tipo": "plantilla"
+        },
+        {
+          "titulo": "Mis redes · X (@MrCuarter)",
+          "url": "https://x.com/MrCuarter",
+          "tipo": "enlace"
+        },
+        {
+          "titulo": "Mis redes · Instagram (@mrcuarter)",
+          "url": "https://www.instagram.com/mrcuarter/",
+          "tipo": "enlace"
+        },
+        {
+          "titulo": "Mis redes · Canal de YouTube Mr. Cuarter",
+          "url": "https://www.youtube.com/@MrCuarter",
+          "tipo": "enlace"
         }
       ]
     }
