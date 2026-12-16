@@ -38,6 +38,69 @@
   ],
   "clases": [
     {
+      "fecha": "2026-12-16",
+      "titulo": "Presentaciones y juegos con IA: Gamma y Genially",
+      "tema": "Tema 4",
+      "presentacion": {
+        "url": "https://view.genially.com/6b2281b0b3fe66129a9d4131",
+        "titulo": "Crear con Gamma, Genially, Google Slides y Canva"
+      },
+      "resumen": [
+        "Vimos en directo cómo hacer la misma presentación, sobre el modelo Flipped Classroom, con Gamma y con Genially. Canva y Google Slides ya los conocíais; los tienes como guía en la presentación de la clase.",
+        "Gamma: escribes lo que quieres, respondes sobre el público y la interacción, revisas el esquema con sus fuentes y en 3 o 4 minutos tienes la presentación. Se edita después y tiene vista del presentador con notas. Muy útil si tienes que dar algo de un día para otro.",
+        "Gamma se puede exportar a Google Slides para seguir editándola allí. La marca «hecho con Gamma» la tapamos con una forma del color del fondo y sin línea. Revisa siempre el contenido: a nosotros nos anunció cuatro pilares y nos puso seis.",
+        "Genially: puedes partir de una plantilla (hay muchas gratis), importar un diseño de Canva o generarla con IA eligiendo longitud y estilo. El resultado es muy editable. El plan gratuito tiene límite de creaciones y unos 500 créditos de IA (una presentación gasta unos 100).",
+        "Para darle vida: un personaje sin fondo, locución con IA (con inicio automático y el reproductor oculto), un bocadillo y animaciones de entrada.",
+        "Juegos sin programar: en Componentes › Actividades tienes el ahorcado o el rosco de palabras, y con «Editar con IA» les cambias el tema, el idioma o el estilo.",
+        "Truco para ahorrar créditos: adaptar con IA una plantilla de juego cuesta 100, pero reutilizar un juego que alguien ya ha adaptado no cuesta nada (en los tres puntitos, «Reutilizar»).",
+        "Modo ranking: compartes el enlace o el QR, el alumnado juega desde su dispositivo y veis la clasificación. Lo probamos con los dos juegos que tienes aquí abajo."
+      ],
+      "enlaces": [
+        {
+          "titulo": "La Gran Carrera Polar (el juego del trineo)",
+          "url": "https://view.genially.com/6b05f18db48d77e46069dda2",
+          "tipo": "actividad",
+          "nota": "El que te prometí para jugar luego en el aula. Es de mi calendario de juegos."
+        },
+        {
+          "titulo": "Batalla de nieve: gastronomía internacional",
+          "url": "https://view.genially.com/6b22b3b4f9041891dbba846c",
+          "tipo": "actividad",
+          "nota": "El que adaptamos con IA en directo durante la clase."
+        },
+        {
+          "titulo": "Gamma",
+          "url": "https://gamma.app",
+          "tipo": "herramienta",
+          "nota": "Presentaciones generadas con IA a partir de un texto."
+        },
+        {
+          "titulo": "Genially",
+          "url": "https://genially.com/es/",
+          "tipo": "herramienta",
+          "nota": "Presentaciones interactivas, juegos, locuciones e IA."
+        },
+        {
+          "titulo": "Tutoriales de Genially (lista de reproducción)",
+          "url": "https://www.youtube.com/playlist?list=PLamjxZYYhXX0ouIHxcARVKbfEeuRCZ7VA",
+          "tipo": "video",
+          "nota": "Para practicar a tu ritmo lo que vimos."
+        },
+        {
+          "titulo": "Google Slides",
+          "url": "https://slides.new",
+          "tipo": "herramienta",
+          "nota": "Se abre una presentación nueva. Aquí puedes seguir editando lo que exportes de Gamma."
+        },
+        {
+          "titulo": "Canva para Educación",
+          "url": "https://www.canva.com/es_es/educacion/",
+          "tipo": "herramienta",
+          "nota": "Gratis para docentes. Sus diseños se pueden importar a Genially."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-14",
       "titulo": "Evaluar en Infantil (Tema 5): rúbricas, porfolios y ClassDojo",
       "tema": "Tema 5",
