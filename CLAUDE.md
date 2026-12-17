@@ -91,4 +91,4 @@ aprobado («Sí, todas») y publicado en las 9 clases (CCD 3, DPG1 2, DPG2 4), d
 ## Criterios decididos por Nor
 - **17-dic-2026 · Segunda voz del pódcast: `narrador`** (hombre, voz inventada con la IA de Genially y clonada en local; referencia en
   `~/Herramientas/AI-Lab/refs/es-ES/voces/narrador.wav`). Por qué: `andres` le sonaba mal y la inventada en local con VoiceDesign, latina aunque se
-  le pida acento de España. Regrabado el de TIC II; los de CCD, DPG1 y DPG2 ya publicados siguen con `andres` hasta que lo pida. Los nuevos salen con `narrador`.
+  le pida acento de España. Regrabado el de TIC II; el mismo día pidió regrabar también los 9 de CCD, DPG1 y DPG2, así que los 10 y los nuevos van con `narrador`.

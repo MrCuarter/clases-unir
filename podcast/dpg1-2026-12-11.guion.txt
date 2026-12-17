@@ -1,5 +1,5 @@
 # DPG1 · 11-dic-2026 · Reglas, engagement y la Actividad 2
-# Formato: una intervención por línea, «A:» (voz inventada-a) o «B:» (voz andres). Las líneas con # no se leen.
+# Formato: una intervención por línea, «A:» (voz inventada-a) o «B:» (voz narrador). Las líneas con # no se leen.
 # Fuente: el resumen de la clase (sin nombres, sin frases de nadie de la clase) y la página de resúmenes.
 A: Hola, y bienvenida, bienvenido a La clase en seis minutos, el resumen en audio de Diseño de Proyectos Gamificados uno. Hoy repasamos la clase doble del once de diciembre.
 B: Una clase con dos partes muy claras. La primera, cómo las reglas de un juego influyen en el engagement de tu alumnado. Y la segunda, la que seguramente más te interesa ahora mismo: la Actividad dos, contada punto por punto.
