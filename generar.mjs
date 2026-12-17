@@ -36,6 +36,16 @@ function validar(a) {
       if (/[?&](token|key|code|sig)=/i.test(e.url)) err.push(`${c.fecha}: enlace con clave: ${e.url}`);
     }
   }
+  // Asignaturas ordenadas por temas en vez de por clases (TIC II, 17-dic)
+  for (const m of a.temas || []) {
+    if (!/^[a-z0-9-]+$/.test(m.id || "")) err.push(`id de tema mal escrito: ${m.id}`);
+    if (m.presentacion && !/^https:\/\/view\.genially\.com\/[0-9a-f]{24}$/.test(m.presentacion.url || "")) err.push(`${m.id}: presentación que no vale`);
+    for (const e of [...(m.bloques || []).flatMap((b) => b.enlaces), ...(m.relacionados || [])]) {
+      if (!/^https:\/\//.test(e.url || "")) err.push(`${m.id}: enlace no https: ${e.url}`);
+      if (/\/edit|\/editor\/|app\.genially\.com/.test(e.url)) err.push(`${m.id}: enlace de edición: ${e.url}`);
+      if (/[?&](token|key|code|sig)=/i.test(e.url)) err.push(`${m.id}: enlace con clave: ${e.url}`);
+    }
+  }
   const t = a.tema;
   if (t && !TEMAS[t.nombre]) err.push(`tema desconocido: ${t.nombre}`);
   if (t?.personaje && !/^\.\.\/assets\/img\/(personajes|capitan)\/[a-z_]+\.(webp|png)$/.test(t.personaje.img || "")) err.push(`imagen de personaje que no vale: ${t.personaje.img}`);
@@ -51,11 +61,45 @@ const tarjeta = (e) => `
           </a>${e.nota ? `\n          <p class="nota">${esc(e.nota)}</p>` : ""}
         </li>`;
 
+const seccionTema = (a, m) => {
+  const p = m.podcast ? podcast(a.clave, m.podcast) : null;
+  const texto = `${m.etiqueta} ${m.titulo} ${m.presentacion ? `presentación diapositivas ${m.presentacion.titulo || ""}` : ""} ${p ? "podcast pódcast audio" : ""} ${(m.resumen || []).join(" ")}`;
+  return `<section class="bloque clase" id="${esc(m.id)}" data-texto="${esc(texto.toLowerCase())}">
+    ${(m.anclas || []).map((x) => `<span id="${esc(x)}"></span>`).join("")}
+    <p class="fecha">${esc(m.etiqueta)}</p>
+    <h2>${esc(m.titulo)}</h2>
+    ${m.presentacion ? `<a class="presentacion" href="${esc(m.presentacion.url)}" target="_blank" rel="noopener">
+      <span class="tipo">Presentación del tema</span>
+      <span class="titulo">${esc(m.presentacion.titulo || "Ver las diapositivas")}</span>
+      <span class="dominio">Sin cuenta · ${esc(dominio(m.presentacion.url))} ↗</span>
+    </a>` : ""}
+    ${p ? `<div class="podcast">
+      <p class="podcast-tit"><span aria-hidden="true">🎧</span> La clase en seis minutos <span>· resumen en audio · ${esc(minutos(p.segundos))}</span></p>
+      <audio controls preload="none" src="${esc(p.url)}"></audio>
+      <p class="podcast-nota">Lo esencial y lo que conviene recordar, para escuchar donde quieras. Voces sintéticas.</p>
+    </div>` : ""}
+    <button class="copiar" type="button" data-ancla="${esc(m.id)}" data-que="tema">Copiar enlace a este tema</button>
+    ${(m.bloques || []).map((b) => `<h3>${esc(b.titulo)}</h3>
+    <ul class="enlaces">${b.enlaces.map(tarjeta).join("")}
+    </ul>`).join("\n    ")}
+    ${(m.resumen || []).length ? `<h3>Lo que vimos</h3>
+    <ul class="resumen">
+      ${m.resumen.map((r) => `<li>${esc(r)}</li>`).join("\n      ")}
+    </ul>` : ""}
+    ${(m.relacionados || []).length ? `<details>
+      <summary>${esc(m.relacionados_de || "Relacionado")} (${m.relacionados.length})</summary>
+      <ul class="enlaces">${m.relacionados.map(tarjeta).join("")}
+      </ul>
+    </details>` : ""}
+  </section>`;
+};
+
 function pagina(a) {
   const clases = [...(a.clases || [])].sort((x, y) => y.fecha.localeCompare(x.fecha));
   const hoy = new Date();
   const actualizada = `${hoy.getDate()} de ${MESES[hoy.getMonth()]} de ${hoy.getFullYear()}`;
-  const nEnlaces = clases.reduce((n, c) => n + (c.presentacion ? 1 : 0) + (c.enlaces || []).length + (c.relacionados || []).length, 0);
+  const temas = a.temas || [];
+  const nEnlaces = temas.reduce((n, m) => n + (m.presentacion ? 1 : 0) + (m.bloques || []).reduce((k, b) => k + b.enlaces.length, 0) + (m.relacionados || []).length, 0) + clases.reduce((n, c) => n + (c.presentacion ? 1 : 0) + (c.enlaces || []).length + (c.relacionados || []).length, 0);
   return `<!doctype html>
 <html lang="es"${a.tema ? ` data-tema="${esc(a.tema.nombre)}" data-variante="${esc(a.clave)}"` : ""}>
 <head>
@@ -81,8 +125,8 @@ ${CSS}${a.tema ? TEMAS[a.tema.nombre] : ""}</style>
   </div>` : ""}
 </header>
 <main>
-  <nav class="indice" aria-label="Clases">
-    ${clases.map((c) => `<a href="#clase-${c.fecha}">${esc(fechaCorta(c.fecha))}</a>`).join("\n    ")}
+  <nav class="indice" aria-label="${temas.length ? "Temas" : "Clases"}">
+    ${temas.map((m) => `<a href="#${esc(m.id)}">${esc(m.etiqueta)}</a>`).join("\n    ")}${clases.map((c) => `<a href="#clase-${c.fecha}">${esc(fechaCorta(c.fecha))}</a>`).join("\n    ")}
   </nav>
 
   <label class="buscar">
@@ -97,7 +141,9 @@ ${CSS}${a.tema ? TEMAS[a.tema.nombre] : ""}</style>
     </ul>
   </section>` : ""}
 
-  ${clases.length ? "" : `<p class="bloque">Todavía no hay ninguna clase resumida. Aparecerán aquí después de cada clase en directo.</p>`}
+  ${temas.map((m) => seccionTema(a, m)).join("\n\n  ")}
+
+  ${clases.length || temas.length ? "" : `<p class="bloque">Todavía no hay ninguna clase resumida. Aparecerán aquí después de cada clase en directo.</p>`}
 
   ${clases.map((c) => `<section class="bloque clase" id="clase-${c.fecha}" data-texto="${esc(`${c.titulo} ${c.tema || ""} ${c.presentacion ? `presentación diapositivas ${c.presentacion.titulo || ""}` : ""} ${podcast(a.clave, c.fecha) ? "podcast pódcast audio escuchar" : ""} ${(c.resumen || []).join(" ")}`.toLowerCase())}">
     <p class="fecha">${esc(fechaLarga(c.fecha))}${c.tema ? ` · ${esc(c.tema)}` : ""}</p>
@@ -128,7 +174,7 @@ ${CSS}${a.tema ? TEMAS[a.tema.nombre] : ""}</style>
   </section>`).join("\n\n  ")}
 </main>
 <footer class="pie">
-  <p>${clases.length} ${clases.length === 1 ? "clase" : "clases"} · ${nEnlaces} enlaces · actualizada el ${esc(actualizada)}.</p>
+  <p>${temas.length ? `${temas.length} temas` : `${clases.length} ${clases.length === 1 ? "clase" : "clases"}`} · ${nEnlaces} enlaces · actualizada el ${esc(actualizada)}.</p>
   <p>¿Falta algún enlace que viste en clase? Pregúntalo en el foro «Pregúntale a tu profesor».${a.escondido && /^https:\/\//.test(a.escondido) ? ` <a class="escondido" href="${esc(a.escondido)}" title="">✦</a>` : ""}</p>
 </footer>
 <script>
@@ -150,7 +196,7 @@ document.querySelectorAll(".copiar").forEach((b) => b.addEventListener("click", 
   const url = location.href.split("#")[0] + "#" + b.dataset.ancla;
   try { await navigator.clipboard.writeText(url); b.textContent = "Enlace copiado ✓"; }
   catch { location.hash = b.dataset.ancla; b.textContent = "Copia la dirección de la barra"; }
-  setTimeout(() => (b.textContent = "Copiar enlace a esta clase"), 2500);
+  setTimeout(() => (b.textContent = "Copiar enlace a " + (b.dataset.que === "tema" ? "este tema" : "esta clase")), 2500);
 }));
 </script>
 </body>
@@ -190,7 +236,7 @@ for (const a of asignaturas) {
     console.log(`public/${a.clave}/index.html → ${a.publicar.url}`);
   } else {
     fs.writeFileSync(path.join(RAIZ, "public", a.clave, "index.html"), pagina(a));
-    console.log(`public/${a.clave}/index.html · ${a.clases.length} clases`);
+    console.log(`public/${a.clave}/index.html · ${a.temas ? `${a.temas.length} temas` : `${a.clases.length} clases`}`);
   }
 }
 fs.writeFileSync(path.join(RAIZ, "public", "index.html"), `<!doctype html>

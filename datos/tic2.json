@@ -3,26 +3,8 @@
   "sigla": "TIC II",
   "nombre": "Tecnologías de la Información y la Comunicación Aplicadas a la Educación II",
   "master": "Grado en Maestro en Educación Infantil · curso 2026-27",
-  "aviso": "Aquí tienes lo que vemos en cada clase en directo y los enlaces que comparto, clasificados. Las presentaciones van en enlace (no en PDF) para que funcionen los clics y los ejemplos. Guarda esta página: se actualiza después de cada clase.",
+  "aviso": "Aquí tienes, ordenado por temas, lo que vemos en las clases en directo: la presentación, la actividad y los recursos de cada tema. Da igual de qué grupo seas o qué día te tocara. Las presentaciones van en enlace (no en PDF) para que funcionen los clics y los ejemplos.",
   "siempre": [
-    {
-      "titulo": "Actividad 2 · Crea tu gamificación: la explicación paso a paso",
-      "url": "https://view.genially.com/6b17b07453d7027baa186b8c",
-      "tipo": "actividad",
-      "nota": "Entrega: 14 de enero de 2027, a las 23:59. Pasa el ratón (o toca) por cada apartado para ver los ejemplos."
-    },
-    {
-      "titulo": "Enunciado de la Actividad 2",
-      "url": "https://docs.google.com/document/d/e/2PACX-1vT2Odqi34PSTAQ0SFzw0yDMPret7vq0sDIjRfXmkUyCR3cyU-N2ZNgTg8HzCAJ8Sw/pub",
-      "tipo": "lectura",
-      "nota": "Lo que manda es el enunciado: revisa los 6 criterios punto por punto antes de entregar."
-    },
-    {
-      "titulo": "Ejemplo resuelto: «El bosque que perdió sus colores» (PDF)",
-      "url": "https://mrcuarter.github.io/clases-unir/tic2/ejemplo-resuelto-actividad-2.pdf",
-      "tipo": "ejemplo",
-      "nota": "Una gamificación completa para 5 años, con la plantilla de la UNIR y en 4 páginas. Es un modelo: la tuya tiene que ser tuya."
-    },
     {
       "titulo": "@mrcuarter en Instagram: un juego nuevo cada día",
       "url": "https://www.instagram.com/mrcuarter/",
@@ -36,15 +18,72 @@
       "nota": "Un juego por día del 1 al 31 de diciembre. Juégalo, cópialo y adáptalo a tu clase."
     }
   ],
-  "clases": [
+  "temas": [
     {
-      "fecha": "2026-12-16",
+      "id": "tema-4",
+      "etiqueta": "Tema 4 · 2.ª parte",
       "titulo": "Presentaciones y juegos con IA: Gamma y Genially",
-      "tema": "Tema 4",
       "presentacion": {
         "url": "https://view.genially.com/6b2281b0b3fe66129a9d4131",
         "titulo": "Crear con Gamma, Genially, Google Slides y Canva"
       },
+      "anclas": [
+        "clase-2026-12-16"
+      ],
+      "bloques": [
+        {
+          "titulo": "Juegos para probar",
+          "enlaces": [
+            {
+              "titulo": "La Gran Carrera Polar (el juego del trineo)",
+              "url": "https://view.genially.com/6b05f18db48d77e46069dda2",
+              "tipo": "actividad",
+              "nota": "El que te prometí para jugar luego en el aula. Es de mi calendario de juegos."
+            },
+            {
+              "titulo": "Batalla de nieve: gastronomía internacional",
+              "url": "https://view.genially.com/6b22b3b4f9041891dbba846c",
+              "tipo": "actividad",
+              "nota": "El que adaptamos con IA en directo durante la clase."
+            }
+          ]
+        },
+        {
+          "titulo": "Herramientas y tutoriales",
+          "enlaces": [
+            {
+              "titulo": "Gamma",
+              "url": "https://gamma.app",
+              "tipo": "herramienta",
+              "nota": "Presentaciones generadas con IA a partir de un texto."
+            },
+            {
+              "titulo": "Genially",
+              "url": "https://genially.com/es/",
+              "tipo": "herramienta",
+              "nota": "Presentaciones interactivas, juegos, locuciones e IA."
+            },
+            {
+              "titulo": "Tutoriales de Genially (lista de reproducción)",
+              "url": "https://www.youtube.com/playlist?list=PLamjxZYYhXX0ouIHxcARVKbfEeuRCZ7VA",
+              "tipo": "video",
+              "nota": "Para practicar a tu ritmo lo que vimos."
+            },
+            {
+              "titulo": "Google Slides",
+              "url": "https://slides.new",
+              "tipo": "herramienta",
+              "nota": "Se abre una presentación nueva. Aquí puedes seguir editando lo que exportes de Gamma."
+            },
+            {
+              "titulo": "Canva para Educación",
+              "url": "https://www.canva.com/es_es/educacion/",
+              "tipo": "herramienta",
+              "nota": "Gratis para docentes. Sus diseños se pueden importar a Genially."
+            }
+          ]
+        }
+      ],
       "resumen": [
         "Vimos en directo cómo hacer la misma presentación, sobre el modelo Flipped Classroom, con Gamma y con Genially. Canva y Google Slides ya los conocíais; los tienes como guía en la presentación de la clase.",
         "Gamma: escribes lo que quieres, respondes sobre el público y la interacción, revisas el esquema con sus fuentes y en 3 o 4 minutos tienes la presentación. Se edita después y tiene vista del presentador con notas. Muy útil si tienes que dar algo de un día para otro.",
@@ -54,68 +93,107 @@
         "Juegos sin programar: en Componentes › Actividades tienes el ahorcado o el rosco de palabras, y con «Editar con IA» les cambias el tema, el idioma o el estilo.",
         "Truco para ahorrar créditos: adaptar con IA una plantilla de juego cuesta 100, pero reutilizar un juego que alguien ya ha adaptado no cuesta nada (en los tres puntitos, «Reutilizar»).",
         "Modo ranking: compartes el enlace o el QR, el alumnado juega desde su dispositivo y veis la clasificación. Lo probamos con los dos juegos que tienes aquí abajo."
-      ],
-      "enlaces": [
-        {
-          "titulo": "La Gran Carrera Polar (el juego del trineo)",
-          "url": "https://view.genially.com/6b05f18db48d77e46069dda2",
-          "tipo": "actividad",
-          "nota": "El que te prometí para jugar luego en el aula. Es de mi calendario de juegos."
-        },
-        {
-          "titulo": "Batalla de nieve: gastronomía internacional",
-          "url": "https://view.genially.com/6b22b3b4f9041891dbba846c",
-          "tipo": "actividad",
-          "nota": "El que adaptamos con IA en directo durante la clase."
-        },
-        {
-          "titulo": "@mrcuarter en Instagram: más juegos",
-          "url": "https://www.instagram.com/mrcuarter/",
-          "tipo": "perfil",
-          "nota": "Si quieres más juegos, en diciembre comparto uno nuevo cada día, hechos con Genially y gratis."
-        },
-        {
-          "titulo": "Gamma",
-          "url": "https://gamma.app",
-          "tipo": "herramienta",
-          "nota": "Presentaciones generadas con IA a partir de un texto."
-        },
-        {
-          "titulo": "Genially",
-          "url": "https://genially.com/es/",
-          "tipo": "herramienta",
-          "nota": "Presentaciones interactivas, juegos, locuciones e IA."
-        },
-        {
-          "titulo": "Tutoriales de Genially (lista de reproducción)",
-          "url": "https://www.youtube.com/playlist?list=PLamjxZYYhXX0ouIHxcARVKbfEeuRCZ7VA",
-          "tipo": "video",
-          "nota": "Para practicar a tu ritmo lo que vimos."
-        },
-        {
-          "titulo": "Google Slides",
-          "url": "https://slides.new",
-          "tipo": "herramienta",
-          "nota": "Se abre una presentación nueva. Aquí puedes seguir editando lo que exportes de Gamma."
-        },
-        {
-          "titulo": "Canva para Educación",
-          "url": "https://www.canva.com/es_es/educacion/",
-          "tipo": "herramienta",
-          "nota": "Gratis para docentes. Sus diseños se pueden importar a Genially."
-        }
       ]
     },
     {
-      "fecha": "2026-12-14",
-      "titulo": "Evaluar en Infantil (Tema 5): rúbricas, porfolios y ClassDojo",
-      "tema": "Tema 5",
+      "id": "tema-5",
+      "etiqueta": "Tema 5",
+      "titulo": "Evaluar en Infantil: rúbricas, porfolios y ClassDojo",
       "presentacion": {
         "url": "https://view.genially.com/6b18fb95f5b7161bbe341aa0",
         "titulo": "Tema 5 · Evaluar en Infantil"
       },
+      "anclas": [
+        "clase-2026-12-14"
+      ],
+      "podcast": "2026-12-14",
+      "bloques": [
+        {
+          "titulo": "Actividades de clase",
+          "enlaces": [
+            {
+              "titulo": "Quiz del Tema 5 (Neural Quiz)",
+              "url": "https://neuralquiz.mistercuarter.es/j/4AN7S",
+              "tipo": "actividad",
+              "nota": "25 preguntas para repasar rúbricas y porfolios. Abierto hasta el 21 de diciembre."
+            },
+            {
+              "titulo": "Padlet · Rúbricas en Infantil",
+              "url": "https://padlet.com/mutecdUNIR/rubricas-en-infantil-s026dj1gr4in9d5xg76f",
+              "tipo": "actividad",
+              "nota": "Comparte aquí tus dos rúbricas de la práctica (la de la maestra y la del niño). No hace falta cuenta: pulsa «+» y pega tus enlaces, compartidos para que cualquiera con el enlace pueda verlos."
+            }
+          ]
+        },
+        {
+          "titulo": "Herramientas",
+          "enlaces": [
+            {
+              "titulo": "ClassDojo",
+              "url": "https://www.classdojo.com/es-es/",
+              "tipo": "herramienta",
+              "nota": "Gratis para docentes. Clase, familias y porfolio digital en el móvil."
+            },
+            {
+              "titulo": "Rubistar",
+              "url": "https://rubistar.4teachers.org/index.php?skin=es&lang=es",
+              "tipo": "herramienta",
+              "nota": "Banco veterano de rúbricas ya hechas para adaptar."
+            },
+            {
+              "titulo": "CoRubrics",
+              "url": "https://corubrics-es.tecnocentres.org/",
+              "tipo": "herramienta",
+              "nota": "Complemento de Hojas de cálculo de Google para rúbricas con autoevaluación y coevaluación (mejor en cursos mayores)."
+            },
+            {
+              "titulo": "ARASAAC",
+              "url": "https://arasaac.org/",
+              "tipo": "herramienta",
+              "nota": "Pictogramas gratuitos para la rúbrica del niño o la niña."
+            },
+            {
+              "titulo": "Wakelet",
+              "url": "https://wakelet.com/",
+              "tipo": "herramienta",
+              "nota": "Alternativa para porfolios con colecciones de enlaces, más propia de cursos mayores."
+            },
+            {
+              "titulo": "iDoceo",
+              "url": "https://www.idoceo.net/",
+              "tipo": "herramienta",
+              "nota": "Cuaderno de notas del profesorado, con rúbricas. Para iPad y Mac."
+            },
+            {
+              "titulo": "Additio",
+              "url": "https://additioapp.com/",
+              "tipo": "herramienta",
+              "nota": "Cuaderno de notas del profesorado, con rúbricas."
+            }
+          ]
+        },
+        {
+          "titulo": "Vídeos",
+          "enlaces": [
+            {
+              "titulo": "ClassDojo Portfolios (vídeo)",
+              "url": "https://www.youtube.com/watch?v=jN7RKzlPSn4",
+              "tipo": "video",
+              "nota": "Cómo funciona el porfolio: el alumnado sube foto, vídeo o dibujo y la maestra lo aprueba."
+            },
+            {
+              "titulo": "El portafolio digital (vídeo)",
+              "url": "https://www.youtube.com/watch?v=zHtzdfd-98A",
+              "tipo": "video",
+              "nota": "Qué es un e-porfolio y para qué sirve."
+            }
+          ]
+        }
+      ],
       "resumen": [
         "Una rúbrica tiene criterios, niveles y descriptores. Sin descriptores no es una rúbrica: es una nota camuflada.",
+        "Hay distintos momentos y tipos de evaluación (inicial, continua, formativa, sumativa, global e informal) y puede evaluar la maestra, el propio niño o la niña, sus compañeros o la familia.",
+        "Para registrar valen fotos, audios o vídeos, siempre con el consentimiento de las familias y nunca con tu móvil personal. Para la autoevaluación en Infantil funcionan los emojis, las dianas, el termómetro con pinzas o el semáforo.",
         "Como mucho, cuatro criterios y cuatro niveles, centrados en un aspecto concreto. Mejor cuatro niveles que tres, para no caer en el término medio. Lo demás (cómo coge la cera, la postura) va aparte, como anotación o lista de cotejo.",
         "Descriptores observables: nada de «bien», «regular», «adecuado», «bonito» o «feo».",
         "Dos rúbricas para lo mismo. La de la maestra: de tres a cinco criterios, lenguaje técnico y observable, para ver el progreso y decidir el siguiente paso. La del niño o la niña: de dos a cuatro filas, en primera persona, con pictogramas de ARASAAC, caritas, colores, pinzas o gomets, y se usa al final, en la asamblea.",
@@ -127,73 +205,110 @@
         "Porfolio y e-porfolio, y sus tipos: de evaluación, de reflexión, de muestra y de transición. En Infantil funcionan muy bien los porfolios manipulativos.",
         "ClassDojo, en directo: crear la clase, invitar a las familias con PDF o QR, publicar, dar puntos y llenar el porfolio. Cada niño o niña escanea su QR, hace una foto de su trabajo y la maestra la aprueba antes de que la vean las familias. Es la opción más sencilla para Infantil. Padlet, Wakelet o Google Sites piden más ayuda adulta y encajan mejor en 5.º y 6.º.",
         "Para el examen (escrito): las preguntas se aplican a un aula de Infantil. Por ejemplo, qué tipos de porfolio conoces, cuál usarías en tu aula y por qué.",
-        "Cerramos con un quiz de 25 preguntas en Neural Quiz, que se puede hacer como deberes hasta el 21 de diciembre."
-      ],
-      "enlaces": [
-        {
-          "titulo": "Quiz del Tema 5 (Neural Quiz)",
-          "url": "https://neuralquiz.mistercuarter.es/j/4AN7S",
-          "tipo": "actividad",
-          "nota": "25 preguntas para repasar rúbricas y porfolios. Abierto hasta el 21 de diciembre."
-        },
-        {
-          "titulo": "Padlet · Rúbricas en Infantil",
-          "url": "https://padlet.com/mutecdUNIR/rubricas-en-infantil-s026dj1gr4in9d5xg76f",
-          "tipo": "actividad",
-          "nota": "Comparte aquí tus dos rúbricas de la práctica (la de la maestra y la del niño). No hace falta cuenta: pulsa «+» y pega tus enlaces, compartidos para que cualquiera con el enlace pueda verlos."
-        },
-        {
-          "titulo": "ClassDojo",
-          "url": "https://www.classdojo.com/es-es/",
-          "tipo": "herramienta",
-          "nota": "Gratis para docentes. Clase, familias y porfolio digital en el móvil."
-        },
-        {
-          "titulo": "ClassDojo Portfolios (vídeo)",
-          "url": "https://www.youtube.com/watch?v=jN7RKzlPSn4",
-          "tipo": "video",
-          "nota": "Cómo funciona el porfolio: el alumnado sube foto, vídeo o dibujo y la maestra lo aprueba."
-        },
-        {
-          "titulo": "El portafolio digital (vídeo)",
-          "url": "https://www.youtube.com/watch?v=zHtzdfd-98A",
-          "tipo": "video",
-          "nota": "Qué es un e-porfolio y para qué sirve."
-        },
-        {
-          "titulo": "Rubistar",
-          "url": "https://rubistar.4teachers.org/index.php?skin=es&lang=es",
-          "tipo": "herramienta",
-          "nota": "Banco veterano de rúbricas ya hechas para adaptar."
-        },
-        {
-          "titulo": "CoRubrics",
-          "url": "https://corubrics-es.tecnocentres.org/",
-          "tipo": "herramienta",
-          "nota": "Complemento de Hojas de cálculo de Google para rúbricas con autoevaluación y coevaluación (mejor en cursos mayores)."
-        },
-        {
-          "titulo": "ARASAAC",
-          "url": "https://arasaac.org/",
-          "tipo": "herramienta",
-          "nota": "Pictogramas gratuitos para la rúbrica del niño o la niña."
-        },
-        {
-          "titulo": "Wakelet",
-          "url": "https://wakelet.com/",
-          "tipo": "herramienta",
-          "nota": "Alternativa para porfolios con colecciones de enlaces, más propia de cursos mayores."
-        }
+        "Para repasar, tienes un quiz de 25 preguntas en Neural Quiz, que se puede hacer como deberes hasta el 21 de diciembre."
       ]
     },
     {
-      "fecha": "2026-12-09",
-      "titulo": "Gamificación (Tema 6) y la Actividad 2, paso a paso",
-      "tema": "Tema 6",
+      "id": "tema-6",
+      "etiqueta": "Tema 6",
+      "titulo": "Gamificación, ABJ y la Actividad 2",
       "presentacion": {
         "url": "https://view.genially.com/6b17b073f5b7161bbe4020b6",
         "titulo": "Tema 6 · Gamificación, motivación y narrativa"
       },
+      "anclas": [
+        "clase-2026-12-09",
+        "clase-2026-12-17",
+        "actividad-2"
+      ],
+      "bloques": [
+        {
+          "titulo": "La Actividad 2",
+          "enlaces": [
+            {
+              "titulo": "Actividad 2 · Crea tu gamificación: la explicación paso a paso",
+              "url": "https://view.genially.com/6b17b07453d7027baa186b8c",
+              "tipo": "actividad",
+              "nota": "Entrega: 14 de enero de 2027, a las 23:59. Pasa el ratón (o toca) por cada apartado para ver los ejemplos."
+            },
+            {
+              "titulo": "Enunciado de la Actividad 2",
+              "url": "https://docs.google.com/document/d/e/2PACX-1vT2Odqi34PSTAQ0SFzw0yDMPret7vq0sDIjRfXmkUyCR3cyU-N2ZNgTg8HzCAJ8Sw/pub",
+              "tipo": "lectura",
+              "nota": "Lo que manda es el enunciado: revisa los 6 criterios punto por punto antes de entregar."
+            },
+            {
+              "titulo": "Ejemplo resuelto: «El bosque que perdió sus colores» (PDF)",
+              "url": "https://mrcuarter.github.io/clases-unir/tic2/ejemplo-resuelto-actividad-2.pdf",
+              "tipo": "ejemplo",
+              "nota": "Una gamificación completa para 5 años, con la plantilla de la UNIR y en 4 páginas. Es un modelo: la tuya tiene que ser tuya."
+            }
+          ]
+        },
+        {
+          "titulo": "Juegos digitales que vimos",
+          "enlaces": [
+            {
+              "titulo": "Gimkit",
+              "url": "https://www.gimkit.com/",
+              "tipo": "herramienta",
+              "nota": "Concursos de preguntas en directo, con informe de resultados. La versión gratuita es limitada."
+            },
+            {
+              "titulo": "Blooket",
+              "url": "https://www.blooket.com/",
+              "tipo": "herramienta",
+              "nota": "Concursos de preguntas en directo o como deberes con fecha. La cuenta gratuita admite a más estudiantes."
+            },
+            {
+              "titulo": "Los 5 sentidos (Genially)",
+              "url": "https://view.genially.com/6b0802a9ddf205635ebf0b28",
+              "tipo": "actividad",
+              "nota": "Escucha y explota el globo correcto. Juégalo y reutilízalo para tu aula."
+            },
+            {
+              "titulo": "Clasificación de alimentos (Genially)",
+              "url": "https://view.genially.com/6b23a551b72e384eb68c4ea4",
+              "tipo": "actividad",
+              "nota": "El juego que hicimos con IA en clase."
+            }
+          ]
+        },
+        {
+          "titulo": "Para crear tu narrativa y tus imágenes con IA",
+          "enlaces": [
+            {
+              "titulo": "Google Gemini: plan para estudiantes",
+              "url": "https://gemini.google/es/students/?hl=es",
+              "tipo": "herramienta",
+              "nota": "Solicítalo con tu correo de Comunidad UNIR. Sirve para la historia, las imágenes y el vídeo."
+            },
+            {
+              "titulo": "ElevenLabs",
+              "url": "https://elevenlabs.io/app/home",
+              "tipo": "herramienta",
+              "nota": "Voz con IA para tu personaje. Crea la cuenta gratuita y busca en tu perfil el programa de estudiantes."
+            },
+            {
+              "titulo": "leonardo.ai",
+              "url": "https://leonardo.ai/",
+              "tipo": "herramienta",
+              "nota": "Imágenes con IA: 150 créditos al día en la cuenta gratuita."
+            }
+          ]
+        },
+        {
+          "titulo": "Vídeos",
+          "enlaces": [
+            {
+              "titulo": "Serendipia · El despertar: tráiler de un proyecto gamificado",
+              "url": "https://youtu.be/cdKUfnNAZjs",
+              "tipo": "video",
+              "nota": "El vídeo que vimos en clase: así arranca la narrativa de un proyecto gamificado de 5.º de primaria."
+            }
+          ]
+        }
+      ],
       "resumen": [
         "Gamificar no es jugar a un juego: es crear un entorno lúdico, con una historia que continúa, que envuelve las tareas de siempre. Jugar a la oca para contar del 1 al 6 es aprendizaje basado en el juego (ABJ); si la oca forma parte de una historia que avanza semana a semana, es gamificación.",
         "Dar solo puntos (gomets, ClassDojo…) no es gamificar, y empuja a competir, algo poco deseable en Infantil.",
@@ -201,34 +316,17 @@
         "Truco para clasificar: si una palabra suelta es ambigua, conviértela en frase. «Insignia» es un componente; «si completáis la misión, ganáis la insignia» es una mecánica; «me esfuerzo para conseguirla» es una dinámica.",
         "Un escape room o un breakout son gamificación solo si forman parte de una narrativa continua; sueltos, son ABJ.",
         "Ejemplo real: el arranque de Serendipia, un proyecto gamificado de 5.º de primaria. Con IA, hoy un tráiler así se hace en minutos.",
+        "El ABJ es un juego que empieza y acaba, y casi cualquiera sirve si lo adaptas a tus objetivos: la oca, hundir la flota para las coordenadas, un Jenga con preguntas numeradas, juegos de cartas para la atención o Pueblo duerme. La gamificación es un proyecto que continúa, más parecido a un videojuego.",
+        "Juegos digitales que probamos en directo: Gimkit y Blooket. Los dos te dan un informe al acabar (la pregunta más fallada y cómo ha ido cada persona). La versión gratuita de Gimkit es bastante limitada; Blooket deja más margen y también se puede poner como deberes con fecha.",
+        "En Genially jugamos a los cinco sentidos y creamos con IA un juego de clasificar alimentos. Para cambiar los dibujos puedes generarlos con IA (gasta créditos) o poner GIFs, que no gastan. Para imágenes con IA, leonardo.ai da 150 créditos al día en su cuenta gratuita.",
+        "Cómo hacer la narrativa con IA: 1) pide el plan de estudiantes de Google Gemini con tu correo de Comunidad UNIR; 2) escribe con Gemini la historia en primera persona, contada por tu personaje, y crea su imagen y su vídeo; 3) ponle voz con ElevenLabs, que también tiene programa de estudiantes. El vídeo con avatar gasta muchos créditos: prueba primero con algo corto.",
         "La Actividad 2, apartado por apartado: contextualización, narrativa digital, dinámicas, mecánicas y componentes, actividad digital e insignia. Máximo 4 páginas con la plantilla de la UNIR; las capturas pueden ir en un anexo.",
         "La narrativa tiene que ser digital: un vídeo, un audio, una presentación, un cómic o un póster que se abra con un clic. Si solo la escribes en el documento, no cuenta como digital.",
         "Mejor un personaje inventado (con IA está chupado) que uno con derechos de autor, como la Patrulla Canina. Y si usas IA, dilo: no es trampa.",
         "Consejo: piensa primero la dinámica que quieres despertar y después los componentes (tres como mucho). Funcionan muy bien las metas colectivas: el grupo avanza unido y no hay rankings.",
-        "Errores que más restan: hacer solo listas, no conectar con el currículo, enlaces privados (compruébalos en una ventana de incógnito), una insignia suelta que no tiene que ver con la historia y citar sin referencia (con dos referencias en APA basta).",
-        "La próxima clase: cómo crear la actividad digital y la insignia, con muchos ejemplos; terminamos gamificación y vemos el ABJ manual y digital."
+        "Errores que más restan: hacer solo listas, no conectar con el currículo, enlaces privados (compruébalos en una ventana de incógnito), una insignia suelta que no tiene que ver con la historia y citar sin referencia (con dos referencias en APA basta)."
       ],
-      "enlaces": [
-        {
-          "titulo": "Actividad 2 · Crea tu gamificación (presentación)",
-          "url": "https://view.genially.com/6b17b07453d7027baa186b8c",
-          "tipo": "actividad",
-          "nota": "Con el ejemplo de Lumo, el duende del bosque, los errores más comunes y cómo se corrige."
-        },
-        {
-          "titulo": "Serendipia · El despertar: tráiler de un proyecto gamificado",
-          "url": "https://youtu.be/cdKUfnNAZjs",
-          "tipo": "video",
-          "nota": "El vídeo que vimos en clase: así arranca la narrativa de un proyecto gamificado de 5.º de primaria."
-        },
-        {
-          "titulo": "Ejemplo resuelto de la Actividad 2 (PDF)",
-          "url": "https://mrcuarter.github.io/clases-unir/tic2/ejemplo-resuelto-actividad-2.pdf",
-          "tipo": "ejemplo",
-          "nota": "«El bosque que perdió sus colores»: 5 semanas, un reto por semana, y cada reto devuelve un color al bosque."
-        }
-      ],
-      "relacionados_de": "Juegos y herramientas del Tema 6 (para el ABJ de la próxima clase)",
+      "relacionados_de": "Más juegos y herramientas para el aula",
       "relacionados": [
         {
           "titulo": "Quiz Show tipo Jeopardy, hecho con Flippity",
@@ -273,16 +371,6 @@
         {
           "titulo": "Educaplay",
           "url": "https://es.educaplay.com/",
-          "tipo": "herramienta"
-        },
-        {
-          "titulo": "Blooket",
-          "url": "https://www.blooket.com/",
-          "tipo": "herramienta"
-        },
-        {
-          "titulo": "Gimkit",
-          "url": "https://www.gimkit.com/",
           "tipo": "herramienta"
         }
       ]

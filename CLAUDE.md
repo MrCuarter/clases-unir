@@ -34,6 +34,8 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
    **TIC II (Grado en Infantil, PER 17316)** vive aquí, en GitHub Pages (10-dic): https://mrcuarter.github.io/clases-unir/tic2/.
    Es una sustitución hasta el 17-dic: presentación = genially de la clase (cuenta n.cuartero.10, carpeta «TIC 2»); el ejemplo
    resuelto de la Actividad 2 va como PDF en `public/tic2/`. La clase de las 17:00 del 9-dic (tanda B) no se grabó en local.
+   **TIC II va por temas, no por clases** (17-dic, lo dijo Norberto en clase: con dos grupos, por fechas se lían): `temas` en `datos/tic2.json`, cada uno con su
+   presentación, su actividad, sus recursos y lo visto. Lo de una clase nueva se añade dentro de su tema; los anclas antiguos `#clase-…` siguen en `anclas`.
    ⚠️ `node generar.mjs` reescribe también las páginas de CCD y DPG (cambia la fecha de «actualizada»): si no se publican, `git checkout` en esos repos.
    ⚠️ El disco del Mac no distingue mayúsculas: no crear un alias `per16450` (pisaría `PER16450`).
    Después, comprobar que la web publicada sirve la sección nueva.
