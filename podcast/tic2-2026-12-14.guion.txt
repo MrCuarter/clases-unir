@@ -1,5 +1,5 @@
 # TIC II · 14-dic-2026 · Evaluar en Infantil: rúbricas, porfolios y ClassDojo
-# Formato: una intervención por línea, «A:» (voz inventada-a) o «B:» (voz andres). Las líneas con # no se leen.
+# Formato: una intervención por línea, «A:» (voz inventada-a) o «B:» (voz narrador). Las líneas con # no se leen.
 # Fuente: el resumen de la clase (sin nombres, sin frases de nadie de la clase) y la página de resúmenes.
 A: Hola, y bienvenida, bienvenido a La clase en seis minutos, el resumen en audio de Tecnologías de la Información y la Comunicación Aplicadas a la Educación dos. Hoy repasamos la clase doble del catorce de diciembre, la del Tema cinco.
 B: Un tema muy práctico. Cómo evaluar en Infantil con rúbricas, con porfolios y con una herramienta que vimos en directo, ClassDojo.

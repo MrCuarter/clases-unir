@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Graba un guion de «La clase en seis minutos» con dos voces del motor local `voz` (gratis, sin red) y deja el MP3 en public/podcast/.
 
-Uso: python3 podcast/grabar.py podcast/<clave>-<fecha>.guion.txt [--voz-a inventada-a] [--voz-b andres] [--ritmo 0.97]
+Uso: python3 podcast/grabar.py podcast/<clave>-<fecha>.guion.txt [--voz-a inventada-a] [--voz-b narrador] [--ritmo 0.97]
 Guion: una intervención por línea, «A: …» o «B: …»; las líneas con # se ignoran.
 Salida: public/podcast/<clave>-<fecha>.mp3 (mono, 64 kbps, −16 LUFS) y su duración en segundos en <…>.json.
 Los trozos se guardan en podcast/_trozos/<nombre>/ y se reutilizan si el texto no cambia (para regrabar una sola línea).
@@ -41,7 +41,7 @@ def fidelidad(texto, wav):
 ap = argparse.ArgumentParser()
 ap.add_argument("guion")
 ap.add_argument("--voz-a", default="inventada-a")
-ap.add_argument("--voz-b", default="andres")
+ap.add_argument("--voz-b", default="narrador")
 ap.add_argument("--ritmo", default="0.97")
 ap.add_argument("--minimo", type=float, default=0.85, help="Fidelidad mínima con Whisper de cada intervención")
 a = ap.parse_args()

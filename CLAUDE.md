@@ -58,7 +58,7 @@ anuncio de una línea que enlaza a la sección (`…/ccd/#clase-AAAA-MM-DD`).
 ## Pódcast «La clase en seis minutos» (14-dic)
 Norberto: «¿Y si preparamos un resumen rollo podcast de la clase? Desde el prisma del estudiante, lo más útil, a recordar». Piloto
 aprobado («Sí, todas») y publicado en las 9 clases (CCD 3, DPG1 2, DPG2 4), de 2 a 5,5 minutos cada uno.
-- **Guion**: `podcast/<clave>-<fecha>.guion.txt`, una intervención por línea, `A:` (voz `inventada-a`) y `B:` (`andres`). Se escribe desde
+- **Guion**: `podcast/<clave>-<fecha>.guion.txt`, una intervención por línea, `A:` (voz `inventada-a`) y `B:` (`narrador` desde el 17-dic; antes `andres`). Se escribe desde
   la página (`datos/*.json`, manda) y el `resumen.md` de la grabación en `~/Claude/reuniones/resultados/` (nunca la transcripción).
   🔴 Sin nombres de nadie ni frases del alumnado, nada de promesas ni problemas de la clase, nada que no esté en las fuentes.
   Para la voz sintética: sin dos puntos, números en letra, sin símbolos ni URLs, y ojo a lo que suena ambiguo («sin cuenta» = «cincuenta»).
@@ -87,3 +87,8 @@ aprobado («Sí, todas») y publicado en las 9 clases (CCD 3, DPG1 2, DPG2 4), d
 - **14-dic-2026 · Anuncio anclado en las 3 aulas.** «Resumen clases + enlaces», fijado arriba en el foro Anuncios de CCD (f=53998),
   DPG1 (f=51190) y DPG2 (f=54004). Norberto pidió embeber la página: **Moodle de la UNIR quita los `<iframe>` de los mensajes de
   foro al guardar** (probado en DPG2), así que va como enlace. Las páginas sí se dejan embeber (no envían X-Frame-Options).
+
+## Criterios decididos por Nor
+- **17-dic-2026 · Segunda voz del pódcast: `narrador`** (hombre, voz inventada con la IA de Genially y clonada en local; referencia en
+  `~/Herramientas/AI-Lab/refs/es-ES/voces/narrador.wav`). Por qué: `andres` le sonaba mal y la inventada en local con VoiceDesign, latina aunque se
+  le pida acento de España. Regrabado el de TIC II; los de CCD, DPG1 y DPG2 ya publicados siguen con `andres` hasta que lo pida. Los nuevos salen con `narrador`.
